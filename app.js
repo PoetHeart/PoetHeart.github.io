@@ -82,7 +82,7 @@
     {
       id: "transter",
       repo: "transter",
-      portrait: "assets/crest-transter.jpg",
+      portrait: "assets/crest-transter.jpg?v=2",
       lang: "Swift 6",
       realm: "macOS 15+ (arm64)",
       defaultVersion: "v1.0.0",
@@ -124,7 +124,7 @@
     {
       id: "macisland",
       repo: "MacIsland",
-      portrait: "assets/crest-macisland.jpg",
+      portrait: "assets/crest-macisland.jpg?v=2",
       lang: "Swift",
       realm: "macOS 14+ (Universal)",
       defaultVersion: "v0.7.0",
@@ -166,7 +166,7 @@
     {
       id: "farmguard",
       repo: "farmguard-stardew",
-      portrait: "assets/crest-farmguard.jpg",
+      portrait: "assets/crest-farmguard.jpg?v=2",
       lang: "C# & Python",
       realm: "Stardew 1.6 (SMAPI 4)",
       defaultVersion: "v1.0.0",
@@ -208,7 +208,7 @@
     {
       id: "gpt-assistant",
       repo: "GPT-Assistant",
-      portrait: "assets/crest-dragon.jpg",
+      portrait: "assets/crest-dragon.jpg?v=2",
       lang: "Swift",
       realm: "macOS Native (60fps)",
       defaultVersion: "3 Editions",
@@ -250,7 +250,7 @@
     {
       id: "501busweb",
       repo: "501busweb",
-      portrait: "assets/crest-harbor.jpg",
+      portrait: "assets/crest-harbor.jpg?v=2",
       lang: "JavaScript",
       realm: "Web Live App",
       defaultVersion: "Live Web",
