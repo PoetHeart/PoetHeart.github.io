@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evan Wei (@PoetHeart) · 八方造物旅人志 — Native macOS &amp; AI Agents</title>
+  <meta name="description" content="Evan Wei (@PoetHeart) — 原生 macOS 桌面效率器物（Transter、MacIsland、GPT-Assistant）与状态驱动 AI 智能体（FarmGuard）独立造物旅人志。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Evan Wei (@PoetHeart) · 八方造物旅人志" />
+  <meta property="og:description" content="以零依赖原生框架铸器，以真实状态驱动灵智同行 —— Transter · MacIsland · FarmGuard · GPT-Assistant" />
+  <meta property="og:url" content="https://poetheart.github.io/" />
+  <meta property="og:image" content="https://poetheart.github.io/assets/hero-realm.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316120e'/%3E%3Cpolygon points='32,6 58,32 32,58 6,32' fill='%231f1913' stroke='%23d6af63' stroke-width='3'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f3dfb2' font-family='Georgia,serif' font-weight='bold' font-size='19'%3EEV%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Noto+Serif+SC:wght@500;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="ember-canvas" aria-hidden="true"></canvas>
+
+  <!-- Shared SVG definitions -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <radialGradient id="vignette-overlay" cx="50%" cy="45%" r="65%">
+        <stop offset="55%" stop-color="#000000" stop-opacity="0" />
+        <stop offset="100%" stop-color="#0e0a06" stop-opacity="0.92" />
+      </radialGradient>
+    </defs>
+  </svg>
+
+  <!-- Top Navigation -->
+  <header class="top-nav">
+    <a href="#top" class="brand-sigil">
+      <div class="sigil-diamond"><span>EV</span></div>
+      <div class="brand-title">
+        <strong>EVAN WEI</strong>
+        <small data-i18n="brandSub">八方造物旅人志</small>
+      </div>
+    </a>
+    <nav class="nav-actions">
+      <a href="#atlas" class="nav-link" data-i18n="navAtlas">八方器物图鉴</a>
+      <a href="#chronicle-tome" class="nav-link" data-i18n="navTome">旅人详录</a>
+      <a href="#waystones" class="nav-link" data-i18n="navWaystones">联动传送门</a>
+      <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="nav-link" data-i18n="navGithub">GitHub 圣殿</a>
+      <button type="button" id="lang-toggle" class="lang-toggle" data-i18n="langBtn">EN / 中文</button>
+    </nav>
+  </header>
+
+  <!-- SECTION I: Yoshitaka Amano × Octopath Traveler Hero Key Visual -->
+  <main id="top">
+    <section class="hero-realm">
+      <div class="hero-art-backdrop" role="img" aria-label="Traveler overlooking golden clouds and distant spire citadel"></div>
+      <div class="hero-parchment-veil"></div>
+      <div class="hero-filigree-frame"></div>
+
+      <div class="hero-container">
+        <div class="hero-copy">
+          <div class="chapter-rubric" data-i18n="heroRubric">CHAPTER I · 旅人序章 · 器物与灵智之卷</div>
+          <h1 class="hero-title">EVAN WEI</h1>
+
+          <div class="hero-handle-row">
+            <span class="wax-seal-badge">✦ @PoetHeart</span>
+            <span class="hero-epithet" data-i18n="heroEpithet">原生器物与智能体之旅人</span>
+          </div>
+
+          <div class="ornate-divider" aria-hidden="true">
+            <span class="gem"></span>
+            <span class="line"></span>
+          </div>
+
+          <p class="hero-manifesto" data-i18n="heroManifesto">
+            以零依赖原生框架铸器，以真实状态驱动灵智同行——游历于 macOS 桌面交互与 AI 智能体疆域的独立造物者。每一件作品皆追求轻盈、克制与开箱即用的直觉体验。
+          </p>
+
+          <div class="hero-discipline-pills">
+            <span class="discipline-pill">Swift 6 Strict Concurrency</span>
+            <span class="discipline-pill">AppKit &amp; SwiftUI</span>
+            <span class="discipline-pill">ScreenCaptureKit &amp; Vision</span>
+            <span class="discipline-pill">On-Device AI &amp; LLM Agents</span>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#atlas" class="octo-btn octo-btn-primary" data-i18n="ctaAtlas">✦ 踏入八方器物图鉴</a>
+            <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="octo-btn octo-btn-secondary" data-i18n="ctaGithub">前往 GitHub 主页 (@PoetHeart)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION II: Octopath Continent Map & Five Baroque Shield Crests -->
+    <section id="atlas" class="atlas-section">
+      <div class="atlas-map-bg"></div>
+      <div class="atlas-vignette"></div>
+
+      <div class="atlas-inner">
+        <div class="section-heading">
+          <div class="section-eyebrow" data-i18n="atlasEyebrow">OCTOPATH ATLAS · 器物纹章地图</div>
+          <h2 class="section-title" data-i18n="atlasTitle">八方造物 · 旅人纹章录</h2>
+          <p class="section-subtitle" data-i18n="atlasSub">点击任意纹章盾牌，展开该作品的固有能力、实时发行版本与直达下载传送门</p>
+        </div>
+
+        <!-- 5 Baroque Shield Medallions + Hexagonal Obsidian Nameplates -->
+        <div id="crest-grid" class="crest-grid" role="tablist" aria-label="Creations"></div>
+
+        <!-- Interactive Traveler's Chronicle Detail Stage -->
+        <article id="chronicle-tome" class="chronicle-tome-wrap" aria-live="polite">
+          <div class="tome-grid">
+            <div class="tome-left">
+              <div class="tome-portrait-card">
+                <img id="tome-portrait" src="assets/crest-transter.jpg" alt="Transter" />
+                <ul class="tome-stats-list">
+                  <li>
+                    <span class="stat-key" data-i18n="statLang">主语言</span>
+                    <span id="stat-lang-val" class="stat-val">Swift 6</span>
+                  </li>
+                  <li>
+                    <span class="stat-key" data-i18n="statRealm">运行疆域</span>
+                    <span id="stat-realm-val" class="stat-val">macOS 15+</span>
+                  </li>
+                  <li>
+                    <span class="stat-key" data-i18n="statVersion">当前版本</span>
+                    <span id="stat-ver-val" class="stat-val">v1.0.0</span>
+                  </li>
+                  <li>
+                    <span class="stat-key" data-i18n="statStars">星标共鸣</span>
+                    <span id="stat-stars-val" class="stat-val">★ Featured</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tome-right">
+              <div class="tome-header-row">
+                <span id="tome-job" class="tome-job-tag">译言学者 · Scholar</span>
+              </div>
+              <h3 id="tome-title" class="tome-title">Transter</h3>
+              <p id="tome-tagline" class="tome-tagline">macOS 菜单栏实时屏幕与系统音频双语翻译工具</p>
+              <blockquote id="tome-lore" class="tome-lore-quote"></blockquote>
+
+              <ul id="tome-highlights" class="tome-highlights"></ul>
+              <div id="tome-tags" class="tome-tags"></div>
+
+              <div class="tome-actions">
+                <a id="tome-primary-btn" href="https://github.com/PoetHeart/transter/releases/latest" target="_blank" rel="noopener" class="octo-btn octo-btn-gold">⬇️ 下载 Mac 安装包 (.dmg)</a>
+                <a id="tome-secondary-btn" href="https://github.com/PoetHeart/transter" target="_blank" rel="noopener" class="octo-btn octo-btn-dark">📜 查阅 GitHub 仓库与文档</a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION III: Cross-Realm Waystones (Direct Traffic Funneling) -->
+    <section id="waystones" class="waystone-section">
+      <div class="waystone-inner">
+        <div class="section-heading">
+          <div class="section-eyebrow" data-i18n="waystoneEyebrow">REALM WAYSTONES · 联动导流传送门</div>
+          <h2 class="section-title" data-i18n="waystoneTitle">双向传送 · 即刻启程</h2>
+          <p class="section-subtitle" data-i18n="waystoneSub">从主站直达安装包、在线应用与开源代码库</p>
+        </div>
+
+        <div class="waystone-cards">
+          <a href="https://github.com/PoetHeart/transter/releases/latest" target="_blank" rel="noopener" class="waystone-card">
+            <div>
+              <small data-i18n="ws1Sub">LATEST MAC RELEASE</small>
+              <h3 data-i18n="ws1Title">下载 Transter 实时翻译 (.dmg)</h3>
+              <p data-i18n="ws1Desc">0.22 秒零录屏悬停查词、⌘⇧T 屏幕区域实时覆盖翻译与系统音频流式双语字幕。</p>
+            </div>
+            <span class="waystone-go" data-i18n="ws1Go">直达 GitHub Releases 下载 →</span>
+          </a>
+
+          <a href="https://github.com/PoetHeart/MacIsland/releases/latest" target="_blank" rel="noopener" class="waystone-card">
+            <div>
+              <small data-i18n="ws2Sub">LATEST MAC RELEASE</small>
+              <h3 data-i18n="ws2Title">下载 MacIsland 灵动岛分屏 (.dmg)</h3>
+              <p data-i18n="ws2Desc">拖拽窗口至屏幕顶部即刻预览分屏，菜单栏三合一电量·Wi-Fi·音量图标与蓝牙控制面板。</p>
+            </div>
+            <span class="waystone-go" data-i18n="ws2Go">直达 GitHub Releases 下载 →</span>
+          </a>
+
+          <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="waystone-card">
+            <div>
+              <small data-i18n="ws3Sub">GITHUB SANCTUARY</small>
+              <h3 data-i18n="ws3Title">访问 Evan Wei 的 GitHub 圣殿</h3>
+              <p data-i18n="ws3Desc">查阅全部开源源码、Swift 6 严格并发架构设计、版本演进日志与提交 Issue 反馈。</p>
+            </div>
+            <span class="waystone-go" data-i18n="ws3Go">前往 github.com/PoetHeart →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="guild-footer">
+    <p>
+      <span data-i18n="footerText">铸造者：Evan Wei (@PoetHeart) · 原生 macOS 器物与智能体交互 · 基于 GitHub Pages 驱动</span>
+      <br />
+      <a href="https://github.com/PoetHeart">GitHub</a> &nbsp;·&nbsp;
+      <a href="https://github.com/PoetHeart/transter">Transter</a> &nbsp;·&nbsp;
+      <a href="https://github.com/PoetHeart/MacIsland">MacIsland</a> &nbsp;·&nbsp;
+      <a href="https://github.com/PoetHeart/farmguard-stardew">FarmGuard</a> &nbsp;·&nbsp;
+      <a href="https://github.com/PoetHeart/GPT-Assistant">GPT-Assistant</a> &nbsp;·&nbsp;
+      <a href="https://poetheart.github.io/501busweb/">501busweb Live</a>
+    </p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
