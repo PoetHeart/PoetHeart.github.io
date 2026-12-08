@@ -3,78 +3,78 @@
 
   const I18N = {
     zh: {
-      brandSub: "八方造物旅人志",
-      navAtlas: "八方器物图鉴",
-      navTome: "旅人详录",
-      navWaystones: "联动传送门",
-      navGithub: "GitHub 圣殿",
+      brandSub: "旅途与作品手记",
+      navAtlas: "作品图鉴",
+      navTome: "项目详情",
+      navWaystones: "快捷下载",
+      navGithub: "GitHub",
       langBtn: "EN / 中文",
-      heroRubric: "CHAPTER I · 旅人序章 · 器物与灵智之卷",
-      heroEpithet: "原生器物与智能体之旅人",
+      heroRubric: "FIELD NOTEBOOK · 旅途与作品手记",
+      heroEpithet: "独立开发者 · 旅途与作品手记",
       heroManifesto:
-        "以零依赖原生框架铸器，以真实状态驱动灵智同行——游历于 macOS 桌面交互与 AI 智能体疆域的独立造物者。每一件作品皆追求轻盈、克制与开箱即用的直觉体验。",
-      ctaAtlas: "✦ 踏入八方器物图鉴",
-      ctaGithub: "前往 GitHub 主页 (@PoetHeart)",
-      atlasEyebrow: "OCTOPATH ATLAS · 器物纹章地图",
-      atlasTitle: "八方造物 · 旅人纹章录",
-      atlasSub: "点击任意纹章盾牌，展开该作品的固有能力、实时发行版本与直达下载传送门",
-      statLang: "主语言",
-      statRealm: "运行疆域",
+        "这里放着一路做出来的几样东西：顺手的 Mac 桌面工具、陪你种地下矿的游戏伙伴，还有日常通勤用的小网页。每一件都从自己真正用得上开始。",
+      ctaAtlas: "✦ 浏览作品图鉴",
+      ctaGithub: "GitHub 主页 (@PoetHeart)",
+      atlasEyebrow: "SELECTED WORKS · 作品图鉴",
+      atlasTitle: "旅途作品录",
+      atlasSub: "点击任意纹章卡片，查看项目详情、最新版本与下载链接",
+      statLang: "技术栈",
+      statRealm: "运行平台",
       statVersion: "当前版本",
-      statStars: "开源契约",
-      waystoneEyebrow: "REALM WAYSTONES · 联动导流传送门",
-      waystoneTitle: "双向传送 · 即刻启程",
-      waystoneSub: "从主站直达安装包、在线应用与开源代码库",
-      ws1Sub: "LATEST MAC RELEASE",
-      ws1Title: "下载 Transter 实时翻译 (.dmg)",
-      ws1Desc: "0.22 秒零录屏悬停查词、⌘⇧T 屏幕区域实时覆盖翻译与系统音频流式双语字幕。",
-      ws1Go: "直达 GitHub Releases 下载 →",
-      ws2Sub: "LATEST MAC RELEASE",
-      ws2Title: "下载 MacIsland 灵动岛分屏 (.dmg)",
-      ws2Desc: "拖拽窗口至屏幕顶部即刻预览分屏，菜单栏三合一电量·Wi-Fi·音量图标与蓝牙控制面板。",
-      ws2Go: "直达 GitHub Releases 下载 →",
-      ws3Sub: "GITHUB SANCTUARY",
-      ws3Title: "访问 Evan Wei 的 GitHub 圣殿",
-      ws3Desc: "查阅全部开源源码、Swift 6 严格并发架构设计、版本演进日志与提交Issue反馈。",
-      ws3Go: "前往 github.com/PoetHeart →",
-      footerText: "铸造者：Evan Wei (@PoetHeart) · 原生 macOS 器物与智能体交互 · 基于 GitHub Pages 驱动"
+      statStars: "开源协议",
+      waystoneEyebrow: "QUICK ACCESS · 快捷入口",
+      waystoneTitle: "常用下载与主页",
+      waystoneSub: "直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码",
+      ws1Sub: "MACOS APP · DMG",
+      ws1Title: "下载 Transter 实时翻译",
+      ws1Desc: "0.22 秒零录屏悬停查词、⌘⇧T 屏幕区域覆盖翻译与系统音频实时双语字幕。",
+      ws1Go: "前往 Releases 下载 →",
+      ws2Sub: "MACOS APP · DMG",
+      ws2Title: "下载 MacIsland 灵动岛分屏",
+      ws2Desc: "拖动窗口到屏幕顶部即刻预览分屏，菜单栏一个图标查看电量、Wi-Fi 与音量。",
+      ws2Go: "前往 Releases 下载 →",
+      ws3Sub: "GITHUB PROFILE",
+      ws3Title: "前往 Evan Wei 的 GitHub 主页",
+      ws3Desc: "浏览全部开源仓库源码、版本更新记录，或通过 Issues 反馈使用问题。",
+      ws3Go: "打开 github.com/PoetHeart →",
+      footerText: "Evan Wei (@PoetHeart) · 独立开发者 · 旅途与作品手记"
     },
     en: {
-      brandSub: "Chronicles of Native Craft",
-      navAtlas: "Crest Atlas",
-      navTome: "Chronicle Tome",
-      navWaystones: "Waystones",
-      navGithub: "GitHub Sanctuary",
+      brandSub: "Field Notebook",
+      navAtlas: "Works",
+      navTome: "Details",
+      navWaystones: "Downloads",
+      navGithub: "GitHub",
       langBtn: "中文 / EN",
-      heroRubric: "CHAPTER I · THE ARTIFICER'S CHRONICLE",
-      heroEpithet: "Traveler of Native Craft & Arcane Agents",
+      heroRubric: "FIELD NOTEBOOK · SELECTED WORKS",
+      heroEpithet: "Independent Developer · Field Notebook",
       heroManifesto:
-        "Forging zero-bloat native macOS instruments and state-grounded AI companions across uncharted realms. Every creation is crafted for low-latency responsiveness, strict concurrency safety, and effortless daily flow.",
-      ctaAtlas: "✦ Enter the Crest Atlas",
-      ctaGithub: "Visit GitHub (@PoetHeart)",
-      atlasEyebrow: "OCTOPATH ATLAS · PATHS OF CREATION",
-      atlasTitle: "Crests of the Five Creations",
-      atlasSub: "Select any sculpted crest medallion to inspect its Path Actions, live release version, and direct download portals",
-      statLang: "Discipline",
-      statRealm: "Realm",
+        "Independent developer. A field notebook of small Mac apps, game companions, and everyday web tools—each built from something I genuinely wanted to use.",
+      ctaAtlas: "✦ Browse Works",
+      ctaGithub: "GitHub (@PoetHeart)",
+      atlasEyebrow: "SELECTED WORKS · ARCHIVE",
+      atlasTitle: "Works Along the Way",
+      atlasSub: "Select any crest card to view project highlights, release version, and direct downloads",
+      statLang: "Stack",
+      statRealm: "Platform",
       statVersion: "Release",
       statStars: "License",
-      waystoneEyebrow: "REALM WAYSTONES · DIRECT PORTALS",
-      waystoneTitle: "Cross-Realm Waystones",
-      waystoneSub: "Jump directly to prebuilt Mac installers, live web tools, and source repositories",
-      ws1Sub: "LATEST MAC RELEASE",
-      ws1Title: "Download Transter for Mac (.dmg)",
-      ws1Desc: "0.22s zero-recording hover word lookup, ⌘⇧T live screen-region overlay, and streaming system-audio bilingual subtitles.",
-      ws1Go: "Go to Latest Release →",
-      ws2Sub: "LATEST MAC RELEASE",
-      ws2Title: "Download MacIsland for Mac (.dmg)",
-      ws2Desc: "Top-edge notch window snapping with live preview, 3-in-1 battery/Wi-Fi/volume menu icon, and native Bluetooth control.",
-      ws2Go: "Go to Latest Release →",
-      ws3Sub: "GITHUB SANCTUARY",
-      ws3Title: "Explore Evan Wei on GitHub",
-      ws3Desc: "Browse full open-source repositories, Swift 6 concurrency architectures, changelogs, and issue trackers.",
+      waystoneEyebrow: "QUICK ACCESS · DOWNLOADS",
+      waystoneTitle: "Direct Downloads & GitHub",
+      waystoneSub: "Grab the latest prebuilt Mac installers or browse full source code on GitHub",
+      ws1Sub: "MACOS APP · DMG",
+      ws1Title: "Download Transter for Mac",
+      ws1Desc: "0.22s zero-recording hover lookup, ⌘⇧T live screen-region translation, and streaming system-audio bilingual subtitles.",
+      ws1Go: "Go to Releases →",
+      ws2Sub: "MACOS APP · DMG",
+      ws2Title: "Download MacIsland for Mac",
+      ws2Desc: "Drag windows to the top screen edge to snap with live preview, plus a 3-in-1 battery, Wi-Fi, and volume menu icon.",
+      ws2Go: "Go to Releases →",
+      ws3Sub: "GITHUB PROFILE",
+      ws3Title: "Visit Evan Wei on GitHub",
+      ws3Desc: "Browse open-source repositories, release changelogs, and issue trackers.",
       ws3Go: "Open github.com/PoetHeart →",
-      footerText: "Crafted by Evan Wei (@PoetHeart) · Native macOS Utilities & Interactive AI Agents"
+      footerText: "Evan Wei (@PoetHeart) · Independent Developer · Field Notebook"
     }
   };
 
@@ -90,34 +90,34 @@
       tags: ["Swift 6", "ScreenCaptureKit", "Vision OCR", "AXUIElement", "SpeechAnalyzer", "Ollama / LLM"],
       zh: {
         name: "Transter",
-        job: "译言学者 · Scholar",
+        job: "macOS 翻译工具",
         brief: "菜单栏实时屏幕与音频翻译",
         tagline: "macOS 菜单栏实时屏幕与系统音频双语翻译工具",
-        lore: "「驻足词句之上不过须臾，异邦之言便化作耳畔与眼前的母语低语，且不惊动任何录屏印记。」",
+        lore: "把鼠标停在英文单词上就能看释义，框一块屏幕就能实时看译文，播视频或开会时屏幕底部直接出双语字幕。",
         highlights: [
-          "全局悬停即指即译：0.22 秒极速响应，优先通过 AXUIElement 零录屏读取控件文本，图片与视频自动无缝回退双语 Vision OCR，支持按住 ⌘ 就地翻译整行。",
-          "屏幕区域实时覆盖（⌘⇧T）：支持原位覆盖与选区旁防遮挡卡片两种布局，帧序号去重 + 9×8 感知哈希让静态画面接近 0% CPU 占用。",
-          "系统音频流式双语字幕 + 双引擎：直接内录扬声器/耳机输出生成悬浮黄白双语字幕；内置 Apple 离线翻译与本地 Ollama / OpenAI / DeepSeek 无缝回退。"
+          "全局悬停查词：停顿约 0.22 秒即弹出释义，优先用 AXUIElement 直接读取控件文字（不触发系统录屏指示点），图片和视频自动回退双语 Vision OCR；按住 ⌘ 可翻整行。",
+          "屏幕区域实时翻译（⌘⇧T）：支持原位覆盖与选区旁自适应卡片两种布局，通过帧序号去重与 9×8 差异哈希让静态画面接近 0% CPU 占用。",
+          "系统音频双语字幕 + 双引擎：直接采集扬声器/耳机声音实时转写翻译；内置 Apple 离线翻译与本地 Ollama / OpenAI / DeepSeek，超时自动回退离线引擎。"
         ],
         primaryLabel: "✦ 下载 Mac 安装包 (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/transter/releases/latest",
-        secondaryLabel: "◈ 查阅 GitHub 仓库与文档",
+        secondaryLabel: "◈ 查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/transter"
       },
       en: {
         name: "Transter",
-        job: "Scholar of Tongues",
+        job: "macOS Translator",
         brief: "Live Screen & Audio Translator",
         tagline: "Real-Time Hover Word, Screen-Region & System-Audio Bilingual Translator for macOS",
-        lore: "\"Pause upon any foreign glyph for a heartbeat, and meaning unfolds cleanly in place—without waking a single recording indicator.\"",
+        lore: "Hover over any English word for an instant definition, frame any screen region for live translation, or turn speaker audio directly into floating bilingual subtitles.",
         highlights: [
-          "0.22s Hybrid Hover Lookup: Extracts native UI text via AXUIElement with zero screen-recording dot, falling back to bilingual Vision OCR for images/canvas; hold ⌘ for full-line translation.",
-          "Live Screen-Region Overlay (⌘⇧T): In-place or adaptive side-card layout powered by persistent SCStream deduplication and 9×8 dHash (~0% CPU on static frames).",
-          "Streaming System-Audio Subtitles & Dual Engines: Captures speaker output directly into floating bilingual subtitles; pairs Apple on-device translation with local Ollama / OpenAI / DeepSeek."
+          "0.22s Hybrid Hover Lookup: Reads UI text directly via AXUIElement without triggering the macOS screen-recording indicator, falling back to Vision OCR for images; hold ⌘ for full-line translation.",
+          "Live Screen-Region Overlay (⌘⇧T): Supports in-place overlay or adaptive side cards, using SCStream frame deduplication and 9×8 dHash for ~0% CPU on static screens.",
+          "System-Audio Subtitles & Dual Engines: Streams speaker audio into live bilingual subtitles; pairs Apple on-device offline translation with local Ollama, OpenAI, and DeepSeek."
         ],
         primaryLabel: "✦ Download Mac Installer (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/transter/releases/latest",
-        secondaryLabel: "◈ View Repository & Architecture",
+        secondaryLabel: "◈ View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/transter"
       }
     },
@@ -129,33 +129,33 @@
       realm: "macOS 14+ (Universal)",
       defaultVersion: "v0.7.0",
       defaultStars: "MIT License",
-      tags: ["Swift", "SwiftUI", "AppKit", "Dynamic Island", "CoreWLAN", "IOBluetooth"],
+      tags: ["Swift", "SwiftUI", "AppKit", "Window Snapping", "CoreWLAN", "IOBluetooth"],
       zh: {
         name: "MacIsland",
-        job: "星盘领航 · Navigator",
+        job: "macOS 窗口与连接",
         brief: "灵动岛分屏与原生连接面板",
         tagline: "屏幕顶部灵动岛窗口整理栏 · 三合一状态图标与无线连接控制",
-        lore: "「将散乱的视窗牵引至天穹边缘，风向、雷电与声息皆凝聚于方寸星盘之中。」",
+        lore: "把窗口拖到屏幕顶部即可分屏；菜单栏里一个图标就能查看电量、Wi-Fi 和音量，左键还能直接管理蓝牙设备。",
         highlights: [
-          "顶部灵动岛分屏：拖动窗口标题栏至刘海或屏幕顶部中央即展开整理栏，松手前实时预览左半屏、居中或右半屏布局，再次点击一键还原原始尺寸。",
-          "三合一动态菜单栏图标：一个图标同时呈现外圈电量弧线（含充放电状态）、中间 Wi-Fi 信号强度与底部输出音量亮点。",
-          "原生无线连接面板：左键即开原生面板，直接开关 Wi-Fi 或一键连接/断开已配对蓝牙外设（断开键鼠前带安全防误触确认）。"
+          "顶部窗口整理栏：把窗口拖到刘海或屏幕顶部中央即展开布局栏，松手前可预览左半屏、居中或右半屏位置，再点一次即可恢复原尺寸。",
+          "三合一动态状态图标：在菜单栏单个图标里同时呈现外圈电量弧线、中间 Wi-Fi 信号强度与底部音量亮点，自动适配深浅色菜单栏。",
+          "原生连接控制面板：左键打开面板即可开关 Wi-Fi，或一键连接、断开已配对的蓝牙设备（断开鼠标和键盘前会先确认，防止误触）。"
         ],
         primaryLabel: "✦ 下载 Mac 通用版 (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/MacIsland/releases/latest",
-        secondaryLabel: "◈ 查阅 GitHub 仓库源码",
+        secondaryLabel: "◈ 查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/MacIsland"
       },
       en: {
         name: "MacIsland",
-        job: "Astrolabe Navigator",
+        job: "macOS Utility",
         brief: "Notch Window Snap & Connectivity",
-        tagline: "Dynamic Island Window Snapping, Trio Status Icon & Native Wi-Fi / Bluetooth Panel",
-        lore: "\"Draw any wandering window toward the celestial ridge to snap it into harmony, while battery, wind, and chime converge in a single sigil.\"",
+        tagline: "Top-Edge Window Snapping, Trio Status Icon & Native Wi-Fi / Bluetooth Panel",
+        lore: "Drag any window to the top of the screen to snap it into place. In the menu bar, one compact icon shows battery, Wi-Fi, and volume—with Bluetooth controls a click away.",
         highlights: [
-          "Top-Edge Island Window Snapping: Drag or hover near the notch/top screen edge to snap left, center, right, or maximize with live ghost preview and one-click restore.",
-          "3-in-1 Adaptive Menu Bar Sigil: Encodes battery ring & charging state, Wi-Fi signal strength, and output volume dots inside one crisp dark/light-aware icon.",
-          "Native Connectivity Control: Left-click to toggle Wi-Fi or connect/disconnect paired Bluetooth devices with confirmation guards for active mice and keyboards."
+          "Top-Edge Window Snapping: Drag or hover near the notch or top center to snap left, center, right, or maximize with live preview and one-click restore.",
+          "3-in-1 Menu Bar Icon: Displays battery ring and charging state, Wi-Fi signal strength, and output volume dots in one adaptive icon.",
+          "Native Connectivity Panel: Left-click to toggle Wi-Fi or connect/disconnect paired Bluetooth devices, with safety prompts before disconnecting active input devices."
         ],
         primaryLabel: "✦ Download Universal DMG",
         primaryUrl: "https://github.com/PoetHeart/MacIsland/releases/latest",
@@ -171,37 +171,37 @@
       realm: "Stardew 1.6 (SMAPI 4)",
       defaultVersion: "v1.0.0",
       defaultStars: "MIT License",
-      tags: ["C#", "Python", "SMAPI 4.x", "LLM Agent", "World-State Grounding", "DeepSeek / OpenAI"],
+      tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
       zh: {
         name: "FarmGuard",
-        job: "丰饶守望 · Warden",
-        brief: "星露谷状态驱动 AI 伙伴",
-        tagline: "大肥鱼 ×《星露谷物语 1.6》真实存档状态校验 LLM 共斗队友 Mod",
-        lore: "「真正的同行者从不凭空臆断——她知晓谷仓的余粮、商铺的晨昏，也愿陪你深入幽暗矿脉。」",
+        job: "星露谷 AI 模组",
+        brief: "星露谷存档驱动 AI 队友",
+        tagline: "大肥鱼 ×《星露谷物语 1.6》基于真实存档状态校验的 AI 队友 Mod",
+        lore: "比如你说「帮我买 20 个防风草种子」，她会先看当前存档里皮埃尔的店开没开门、金币够不够，校验通过才真正动手。",
         highlights: [
-          "真实存档状态锚定：C# Mod 实时提取作物、动物、机器、箱子与商店营业快照交由 Python 大脑规划，彻底杜绝大模型脱离存档胡乱承诺。",
-          "双重前置条件校验与自愈：每个动作执行前严格核验金币、库存与营业时间；若校验未通过自动把失败原因交回模型重规划，仍不满足则优雅汇报原因。",
-          "全天候农场与冒险协力：支持自主农耕收纳、畜牧照料、机器白名单自动补料、蓝鲸海钓增益与矿洞战斗随行护航。"
+          "读取真实世界状态：C# Mod 实时采集农场作物、动物、机器、箱子与商店状态交给 Python 后端，避免模型脱离存档胡乱答应。",
+          "前置条件校验与重试：每个动作执行前都会核对存档条件；不满足时把原因交回模型重试一次，仍不通过就清楚说明原因并跳过。",
+          "日常农活与出门随行：支持自动照料农作物与动物、按白名单给机器补料、海钓增益以及下矿战斗护航。"
         ],
-        primaryLabel: "✦ 下载 v1.0.0 开箱即用版",
+        primaryLabel: "✦ 下载 v1.0.0 正式版",
         primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
-        secondaryLabel: "◈ 查阅架构与 Mod 源码",
+        secondaryLabel: "◈ 查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
       },
       en: {
         name: "FarmGuard",
-        job: "Warden of Harvest",
-        brief: "State-Grounded Stardew AI Mod",
-        tagline: "World-State Grounded LLM Co-Op Companion Mod for Stardew Valley 1.6",
-        lore: "\"A true companion never hallucinates a harvest—she reads the granary ledger, respects shop hours, and guards your lantern in the mines.\"",
+        job: "Stardew AI Mod",
+        brief: "Save-Grounded Stardew Companion",
+        tagline: "Save-State Verified LLM Co-Op Companion Mod for Stardew Valley 1.6",
+        lore: "Ask her to buy 20 parsnip seeds and she checks your actual save file first—whether Pierre's shop is open and whether you have enough gold—before acting.",
         highlights: [
-          "Live Save-State Grounding: C# SMAPI mod streams structured snapshots of crops, livestock, chests, and shop state to a Python planning brain.",
-          "Precondition Verification & Retry Loop: Validates gold, inventory, and store hours before executing actions, feeding rejection reasons back for one self-healing retry.",
-          "Autonomous Homestead & Escort: Handles farming, animal care, whitelist machine refilling, blue-whale fishing buffs, and mine combat escort."
+          "Real Save-State Extraction: C# SMAPI mod sends live snapshots of crops, animals, chests, machines, and stores to a local Python planning backend.",
+          "Precondition Checks & Retry: Verifies every planned action against game state, feeding failure reasons back for one retry instead of hallucinating results.",
+          "Autonomous Farm Work & Escort: Helps tend crops and livestock, refills machines via configurable rules, grants fishing buffs, and escorts you in the mines."
         ],
         primaryLabel: "✦ Download v1.0.0 Release",
         primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
-        secondaryLabel: "◈ View Mod & Brain Source",
+        secondaryLabel: "◈ View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
       }
     },
@@ -213,37 +213,37 @@
       realm: "macOS Native (60fps)",
       defaultVersion: "3 Editions",
       defaultStars: "Scoped MIT",
-      tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor", "60fps Zero-Drop"],
+      tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor", "60fps"],
       zh: {
         name: "GPT-Assistant",
-        job: "龙裔机关 · Artificer",
-        brief: "Codex 状态联动小龙娘桌宠",
-        tagline: "跟随 Codex 工作状态实时互动的 macOS 60fps 原生小龙娘桌面伴侣",
-        lore: "「炉火旁的小龙娘随你的思绪一同敲击机关；当你停笔沉吟，她便托腮抬眼静候佳音。」",
+        job: "macOS 桌面伴侣",
+        brief: "跟随 Codex 状态的小龙娘桌宠",
+        tagline: "跟随 Codex 工作状态实时互动的 macOS 60fps 原生桌面伴侣",
+        lore: "跑任务时持续认真敲键盘，停下来等你确认时托腮抬眼看着你，闲着的时候偶尔眨眼走动。",
         highlights: [
-          "Codex 任务状态实时感知：AI 编码执行期间持续专注敲键，等待你确认回答时托腮抬眼凝视，闲暇时自然眨眼漫步。",
-          "三形态 × 30 组高清动作：提供原版、舰装版与 Q 版三套独立应用，按 Retina 2× 物理像素点对点导出图集并结合部件去重与光流补帧。",
-          "极致流畅帧率与低内存：基于 Core Animation 分层动态帧率驱动，实测窗口回调稳定 16.67ms（60fps 零丢帧），舰装版常驻内存仅 ~108 MiB。"
+          "工作状态联动：自动感知本机 Codex 任务进度，把「执行中 / 等待回答 / 空闲待机」自然映射到桌面角色的动作节奏上。",
+          "三套版本 × 30 组动作：提供原版、舰装版与 Q 版三个独立应用，均按 Retina 2× 物理像素导出高清图集并做部件级贴图去重。",
+          "稳定 60 帧低占用：基于 Core Animation 分层驱动，实测窗口刷新中位间隔 16.67ms 零丢帧，舰装版常驻内存约 108 MiB。"
         ],
-        primaryLabel: "✦ 前往仓库获取三形态应用",
+        primaryLabel: "✦ 前往仓库获取应用",
         primaryUrl: "https://github.com/PoetHeart/GPT-Assistant",
-        secondaryLabel: "◈ 查看图集工具与实测数据",
+        secondaryLabel: "◈ 查看图集工具与实测说明",
         secondaryUrl: "https://github.com/PoetHeart/GPT-Assistant#readme"
       },
       en: {
         name: "GPT-Assistant",
-        job: "Dragon-Kin Artificer",
-        brief: "Codex-Aware macOS Companion",
-        tagline: "60fps Native macOS Dragon-Maiden Companion Synced with Live Codex Activity",
-        lore: "\"Beside the alchemist's desk she types in rhythm with active tasks, resting her chin to look up the moment your counsel is awaited.\"",
+        job: "Desktop Companion",
+        brief: "Codex-Synced macOS Companion",
+        tagline: "60fps Native macOS Dragon-Maiden Desktop Pet Synced with Codex Status",
+        lore: "Types away while tasks are running, rests her chin and looks up when waiting for your answer, and blinks or wanders quietly while idle.",
         highlights: [
-          "Live Codex State Awareness: Types energetically while tasks run, rests her chin awaiting your prompt reply, and wanders or blinks gently while idle.",
-          "Three Editions × 30 Retina Animations: Ships Original, Fleet-Rig, and Chibi Q apps backed by deduplicated 2× Retina sprite atlases and optical-flow interpolation.",
-          "Locked 60fps Core Animation Engine: Measured 16.67ms median frame interval with zero dropped frames and ~108–157 MiB RSS footprint."
+          "Live Task Sync: Monitors local Codex state and maps active work, input-waiting, and idle moments into natural character animations.",
+          "Three Editions × 30 Animations: Includes Original, Fleet, and Chibi Q standalone apps built on deduplicated 2× Retina sprite atlases.",
+          "Smooth 60fps Core Animation: Measured 16.67ms median frame interval with zero dropped frames and ~108–157 MiB memory footprint."
         ],
         primaryLabel: "✦ Open GitHub Repository",
         primaryUrl: "https://github.com/PoetHeart/GPT-Assistant",
-        secondaryLabel: "◈ Read Performance Benchmarks",
+        secondaryLabel: "◈ Read Benchmarks & Details",
         secondaryUrl: "https://github.com/PoetHeart/GPT-Assistant#readme"
       }
     },
@@ -258,32 +258,32 @@
       tags: ["Vanilla JS", "DATA.GOV.HK API", "Citybus B3A", "Zero-Dependency", "Mobile Ready"],
       zh: {
         name: "501busweb",
-        job: "港湾驿使 · Wayfarer",
-        brief: "城巴 B3A 深圳湾实时看板",
+        job: "实时通勤网页",
+        brief: "城巴 B3A 深圳湾实时到站看板",
         tagline: "香港城巴 B3A（山景邨 → 深圳湾口岸）零依赖实时到站预测看板",
-        lore: "「跨海长桥与口岸驿站之间，分秒皆有据可循，令每一次启程从容不迫。」",
+        lore: "打开网页就能看所选车站接下来三班 B3A 还有几分钟到站，不用装依赖，也不用填任何 API 密钥。",
         highlights: [
-          "官方实时 ETA 直连：无需密钥与第三方框架，直接读取香港政府开放数据平台（DATA.GOV.HK / 城巴官方接口）接下来三班车实时到站分钟数。",
-          "贴心通勤交互：全线站点搜索、自动记忆上次乘车站、一键跳转 Google 地图站牌定位，每 30 秒自动刷新并具备数据过期与断网提示。",
-          "即点即用跨端适配：已在 GitHub Pages 部署在线版，手机与桌面浏览器均可秒开查看。"
+          "直连官方实时接口：直接读取香港政府开放数据平台（DATA.GOV.HK / 城巴官方 ETA 接口），每 30 秒自动刷新并提示数据更新时间。",
+          "顺手的通勤小细节：支持全线车站搜索、自动记住上次选过的上车站，并附带 Google 地图站牌位置一键跳转。",
+          "手机与电脑即开即用：已部署在 GitHub Pages，出门前手机点开链接就能直接看班次。"
         ],
         primaryLabel: "✦ 在线打开实时到站看板",
         primaryUrl: "https://poetheart.github.io/501busweb/",
-        secondaryLabel: "◈ 查阅 GitHub 仓库源码",
+        secondaryLabel: "◈ 查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/501busweb"
       },
       en: {
         name: "501busweb",
-        job: "Harbor Wayfarer",
+        job: "Live Transit Web",
         brief: "Citybus B3A Live ETA Board",
         tagline: "Zero-Dependency Real-Time Arrival Board for Hong Kong Citybus B3A to Shenzhen Bay",
-        lore: "\"Across misty harbor bridges and border post stations, every approaching carriage is tracked to the minute.\"",
+        lore: "Open the page to check arrival minutes for the next three B3A buses at your stop—no dependencies to install and no API keys required.",
         highlights: [
-          "Official Live Government ETA Feed: Queries Hong Kong DATA.GOV.HK / Citybus real-time APIs directly in the browser with zero API keys or build steps.",
-          "Commuter-First UX: Full-route stop search, persistent favorite stop memory, Google Maps stop pin links, 30s auto-refresh, and stale-data warnings.",
-          "Instant Web Access: Hosted live on GitHub Pages with responsive mobile and desktop layouts."
+          "Official Live ETA Feed: Queries Hong Kong DATA.GOV.HK / Citybus real-time APIs directly in the browser with 30-second auto-refresh.",
+          "Practical Commuter Details: Full-route stop search, automatic last-selected stop memory, stale-data alerts, and Google Maps stop pin links.",
+          "Instant Mobile & Desktop Access: Hosted on GitHub Pages so you can check upcoming buses right from your phone before heading out."
         ],
-        primaryLabel: "✦ Launch Live ETA Web App",
+        primaryLabel: "✦ Open Live ETA Board",
         primaryUrl: "https://poetheart.github.io/501busweb/",
         secondaryLabel: "◈ View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/501busweb"
@@ -303,7 +303,6 @@
     const clipId = "shield-clip-" + idx;
     const gradId = "brass-grad-" + idx;
     const innerGradId = "inner-rim-" + idx;
-    /* Classic Octopath scalloped baroque shield path in 220x280 viewBox */
     const outerPath =
       "M 110 6 " +
       "C 134 6, 152 15, 166 26 " +
@@ -477,7 +476,6 @@
     renderTome();
   });
 
-  /* Hydrate live star count & latest release tag from GitHub public API */
   async function hydrateFromGitHub() {
     try {
       const res = await fetch("https://api.github.com/users/PoetHeart/repos?per_page=30");
@@ -489,11 +487,10 @@
       });
       renderTome();
     } catch (_) {
-      /* Graceful fallback to pre-baked metadata */
+      /* Graceful fallback to static metadata */
     }
   }
 
-  /* Handle URL hash deep-linking (e.g. poetheart.github.io/#transter) */
   function checkHashRoute() {
     const raw = (window.location.hash || "").replace(/^#/, "").toLowerCase();
     const matched = PROJECTS.find((p) => p.id === raw || p.repo.toLowerCase() === raw);
@@ -508,7 +505,6 @@
     }
   }
 
-  /* Subtle HD-2D Golden Ember Particle Drift */
   function initEmbers() {
     const canvas = document.getElementById("ember-canvas");
     if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
