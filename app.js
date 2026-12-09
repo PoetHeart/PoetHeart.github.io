@@ -22,6 +22,8 @@
       statRealm: "运行平台",
       statVersion: "当前版本",
       statStars: "开源协议",
+      previewSectionTitle: "真实界面与动图预览 · APP PREVIEW",
+      previewZoomHint: "点击放大查看高清界面",
       waystoneEyebrow: "QUICK ACCESS · 快捷入口",
       waystoneTitle: "常用下载与主页",
       waystoneSub: "直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码",
@@ -59,6 +61,8 @@
       statRealm: "Platform",
       statVersion: "Release",
       statStars: "License",
+      previewSectionTitle: "APP UI & ANIMATED PREVIEW",
+      previewZoomHint: "Click to enlarge",
       waystoneEyebrow: "QUICK ACCESS · DOWNLOADS",
       waystoneTitle: "Direct Downloads & GitHub",
       waystoneSub: "Grab the latest prebuilt Mac installers or browse full source code on GitHub",
@@ -88,6 +92,32 @@
       defaultVersion: "v1.0.0",
       defaultStars: "MIT License",
       tags: ["Swift 6", "ScreenCaptureKit", "Vision OCR", "AXUIElement", "SpeechAnalyzer", "Ollama / LLM"],
+      previews: [
+        {
+          src: "assets/previews/transter-overlays.jpg",
+          isGif: false,
+          zh: {
+            tab: "三大实时浮层",
+            caption: "悬停 0.22s 零录屏词典气泡、⌘⇧T 屏幕区域译文卡片与底部系统音频黄白双语字幕"
+          },
+          en: {
+            tab: "Live Overlays",
+            caption: "0.22s zero-recording hover tooltip, ⌘⇧T screen-region translation card, and bottom bilingual audio subtitles"
+          }
+        },
+        {
+          src: "assets/previews/transter-settings.jpg",
+          isGif: false,
+          zh: {
+            tab: "原生设置与权限面板",
+            caption: "macOS 原生引擎配置（内置 Ollama / OpenAI / DeepSeek 预设与连接测速）及「一键申请权限」引导窗口"
+          },
+          en: {
+            tab: "Native Settings & Permissions",
+            caption: "Native macOS engine settings (Ollama / OpenAI / DeepSeek presets with latency check) and guided permission checker"
+          }
+        }
+      ],
       zh: {
         name: "Transter",
         job: "macOS 翻译工具",
@@ -130,6 +160,32 @@
       defaultVersion: "v0.7.0",
       defaultStars: "MIT License",
       tags: ["Swift", "SwiftUI", "AppKit", "Window Snapping", "CoreWLAN", "IOBluetooth"],
+      previews: [
+        {
+          src: "assets/previews/macisland-panel.jpg",
+          isGif: false,
+          zh: {
+            tab: "原生连接与防误触面板",
+            caption: "菜单栏三合一状态图标展开面板：直接开关 Wi-Fi、查看电量与音量，断开当前鼠标/键盘前自动弹出防误触确认"
+          },
+          en: {
+            tab: "Connectivity & Safety Popover",
+            caption: "Menu-bar trio icon popover with Wi-Fi toggle, battery/volume readout, and safety confirmation before disconnecting active mice/keyboards"
+          }
+        },
+        {
+          src: "assets/previews/macisland-snap.jpg",
+          isGif: false,
+          zh: {
+            tab: "顶部灵动岛分屏栏",
+            caption: "将窗口拖至刘海或屏幕顶部中央即展开整理栏，松手前实时预览左半屏、居中或右半屏布局"
+          },
+          en: {
+            tab: "Top-Edge Island Snap Bar",
+            caption: "Drag any window toward the notch or top screen edge to preview and snap left, center, right, or fullscreen"
+          }
+        }
+      ],
       zh: {
         name: "MacIsland",
         job: "macOS 窗口与连接",
@@ -172,6 +228,32 @@
       defaultVersion: "v1.0.0",
       defaultStars: "MIT License",
       tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
+      previews: [
+        {
+          src: "assets/previews/farmguard-anim.gif",
+          isGif: true,
+          zh: {
+            tab: "四向行走与对话立绘",
+            caption: "游戏内 HD 像素小人四向行走帧动画，以及大肥鱼四套对话表情立绘与采购应答示例"
+          },
+          en: {
+            tab: "4-Way Walk & Portraits",
+            caption: "In-game HD pixel companion 4-directional walk cycle alongside 4 dialogue expression portraits"
+          }
+        },
+        {
+          src: "assets/previews/farmguard-state.jpg",
+          isGif: false,
+          zh: {
+            tab: "存档状态校验流程",
+            caption: "C# Mod 导出存档实时快照 → Python 后端核对营业时间、金币与箱内库存 → 校验通过后执行或自愈重规划"
+          },
+          en: {
+            tab: "Save-State Verification Flow",
+            caption: "C# SMAPI snapshot extraction → Python precondition verification (shop hours, gold, chest items) → grounded execution or self-healing retry"
+          }
+        }
+      ],
       zh: {
         name: "FarmGuard",
         job: "星露谷 AI 模组",
@@ -214,6 +296,44 @@
       defaultVersion: "3 Editions",
       defaultStars: "Scoped MIT",
       tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor", "60fps"],
+      previews: [
+        {
+          src: "assets/previews/gpt-action.gif",
+          isGif: true,
+          zh: {
+            tab: "桌面实机动作演示",
+            caption: "macOS 桌面悬浮实机动作演示：根据 Codex 任务状态在持续敲键、托腮等待与闲时互动之间平滑切换"
+          },
+          en: {
+            tab: "Live Desktop Action",
+            caption: "Live macOS floating companion transitioning smoothly between active typing, chin-resting input wait, and idle animations"
+          }
+        },
+        {
+          src: "assets/previews/gpt-three-editions.webp",
+          isGif: false,
+          zh: {
+            tab: "原版 / 舰装 / Q 版三形态",
+            caption: "仓库内置三套独立 macOS 应用（原版、舰装版、Q 版），均支持自由拖拽悬停与独立启动"
+          },
+          en: {
+            tab: "Three Standalone Editions",
+            caption: "Ships three standalone macOS apps—Original, Fleet-Rig, and Chibi Q—each supporting free desktop positioning"
+          }
+        },
+        {
+          src: "assets/previews/gpt-fleet-sheet.jpg",
+          isGif: false,
+          zh: {
+            tab: "30 组高清动作图集",
+            caption: "单形态完整 30 组 Retina 2× 动作规格总览（含 typing、waiting、review、reading、napping、tail-hug 等）"
+          },
+          en: {
+            tab: "30 Retina Animations",
+            caption: "Full 30-animation 2× Retina atlas specification including typing, waiting, review, reading, napping, and tail-hug"
+          }
+        }
+      ],
       zh: {
         name: "GPT-Assistant",
         job: "macOS 桌面伴侣",
@@ -256,6 +376,32 @@
       defaultVersion: "Live Web",
       defaultStars: "MIT License",
       tags: ["Vanilla JS", "DATA.GOV.HK API", "Citybus B3A", "Zero-Dependency", "Mobile Ready"],
+      previews: [
+        {
+          src: "assets/previews/busweb-eta.jpg",
+          isGif: false,
+          zh: {
+            tab: "实时三班车到站倒计时",
+            caption: "直连香港政府开放数据 / 城巴官方 ETA 接口：左侧支持全线 15 站检索，右侧实时展示接下来三班车到站分钟数"
+          },
+          en: {
+            tab: "Live 3-Bus ETA Countdown",
+            caption: "Connected live to Hong Kong DATA.GOV.HK / Citybus APIs: full 15-stop search on the left and real-time arrival minutes for the next 3 buses"
+          }
+        },
+        {
+          src: "assets/previews/busweb-overview.jpg",
+          isGif: false,
+          zh: {
+            tab: "过湾 BAYBOUND 主界面",
+            caption: "零依赖纯前端页面，打开即显示香港时间（HKT）、路线方向与深圳湾大桥视觉卡片，每 30 秒自动刷新"
+          },
+          en: {
+            tab: "Baybound Route Header",
+            caption: "Zero-dependency frontend showing live HKT clock, B3A route header, and automatic 30-second refresh"
+          }
+        }
+      ],
       zh: {
         name: "501busweb",
         job: "实时通勤网页",
@@ -293,6 +439,7 @@
 
   let currentLang = "zh";
   let activeId = "transter";
+  let activePreviewIdx = 0;
   const liveMeta = {};
 
   const crestGridEl = document.getElementById("crest-grid");
@@ -437,6 +584,45 @@
     const secondaryBtn = document.getElementById("tome-secondary-btn");
     secondaryBtn.textContent = copy.secondaryLabel;
     secondaryBtn.href = copy.secondaryUrl;
+
+    renderPreviews(project);
+  }
+
+  function renderPreviews(project) {
+    const slides = project.previews || [];
+    if (!slides.length) return;
+    if (activePreviewIdx >= slides.length) activePreviewIdx = 0;
+
+    const tabsEl = document.getElementById("preview-tabs");
+    tabsEl.innerHTML = slides
+      .map((s, idx) => {
+        const sc = s[currentLang];
+        const isAct = idx === activePreviewIdx;
+        const gifBadge = s.isGif ? '<span class="preview-gif-pill">GIF</span>' : "";
+        return `<button type="button" class="preview-tab ${isAct ? "is-active" : ""}" data-pidx="${idx}" aria-selected="${isAct}">${gifBadge}<span>${sc.tab}</span></button>`;
+      })
+      .join("");
+
+    tabsEl.querySelectorAll(".preview-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activePreviewIdx = Number(btn.getAttribute("data-pidx")) || 0;
+        renderPreviews(project);
+      });
+    });
+
+    const cur = slides[activePreviewIdx];
+    const curCopy = cur[currentLang];
+    const stageImg = document.getElementById("preview-stage-img");
+    stageImg.src = cur.src;
+    stageImg.alt = curCopy.tab;
+    document.getElementById("preview-caption").textContent = curCopy.caption;
+
+    const lb = document.getElementById("preview-lightbox");
+    if (lb && !lb.hidden) {
+      document.getElementById("lightbox-img").src = cur.src;
+      document.getElementById("lightbox-img").alt = curCopy.tab;
+      document.getElementById("lightbox-caption").textContent = curCopy.caption;
+    }
   }
 
   function applyStaticTranslations() {
@@ -452,6 +638,9 @@
 
   function selectProject(id, scrollIntoViewOnMobile) {
     if (!PROJECTS.some((p) => p.id === id)) return;
+    if (activeId !== id) {
+      activePreviewIdx = 0;
+    }
     activeId = id;
     if (history.replaceState) {
       history.replaceState(null, "", "#" + id);
@@ -496,6 +685,7 @@
     const matched = PROJECTS.find((p) => p.id === raw || p.repo.toLowerCase() === raw);
     if (matched) {
       activeId = matched.id;
+      activePreviewIdx = 0;
       renderCrests();
       renderTome();
       setTimeout(() => {
@@ -555,9 +745,51 @@
     requestAnimationFrame(frame);
   }
 
+  /* Lightbox interactions */
+  function initLightbox() {
+    const trigger = document.getElementById("preview-zoom-trigger");
+    const lb = document.getElementById("preview-lightbox");
+    const closeBtn = document.getElementById("lightbox-close");
+    if (!trigger || !lb || !closeBtn) return;
+
+    function openLightbox() {
+      const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
+      const cur = (project.previews || [])[activePreviewIdx];
+      if (!cur) return;
+      const curCopy = cur[currentLang];
+      document.getElementById("lightbox-img").src = cur.src;
+      document.getElementById("lightbox-img").alt = curCopy.tab;
+      document.getElementById("lightbox-caption").textContent = curCopy.caption;
+      lb.hidden = false;
+    }
+
+    function closeLightbox() {
+      lb.hidden = true;
+    }
+
+    trigger.addEventListener("click", openLightbox);
+    closeBtn.addEventListener("click", closeLightbox);
+    lb.addEventListener("click", (e) => {
+      if (e.target === lb) closeLightbox();
+    });
+    window.addEventListener("keydown", (e) => {
+      if (lb.hidden) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+        const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
+        const len = (project.previews || []).length;
+        if (len > 1) {
+          activePreviewIdx = (activePreviewIdx + (e.key === "ArrowRight" ? 1 : len - 1)) % len;
+          renderPreviews(project);
+        }
+      }
+    });
+  }
+
   applyStaticTranslations();
   renderCrests();
   renderTome();
+  initLightbox();
   checkHashRoute();
   window.addEventListener("hashchange", checkHashRoute);
   hydrateFromGitHub();

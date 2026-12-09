@@ -148,6 +148,25 @@
               </div>
             </div>
           </div>
+
+          <!-- Real App UI & Animated GIF Preview Gallery -->
+          <div class="app-preview-box">
+            <div class="app-preview-bar">
+              <div class="app-preview-heading">
+                <span class="preview-diamond"></span>
+                <span data-i18n="previewSectionTitle">真实界面与动图预览 · APP PREVIEW</span>
+              </div>
+              <div id="preview-tabs" class="preview-tabs" role="tablist" aria-label="App Previews"></div>
+            </div>
+
+            <figure class="preview-stage-wrap">
+              <button type="button" id="preview-zoom-trigger" class="preview-stage-btn" aria-label="Enlarge preview">
+                <img id="preview-stage-img" src="assets/previews/transter-overlays.jpg" alt="Transter UI Preview" loading="lazy" />
+                <span class="preview-zoom-hint" data-i18n="previewZoomHint">点击放大查看高清界面</span>
+              </button>
+              <figcaption id="preview-caption" class="preview-caption"></figcaption>
+            </figure>
+          </div>
         </article>
       </div>
     </section>
@@ -205,6 +224,15 @@
       <a href="https://poetheart.github.io/501busweb/">501busweb</a>
     </p>
   </footer>
+
+  <!-- Fullscreen Lightbox Modal for High-Res UI & GIF Inspection -->
+  <div id="preview-lightbox" class="preview-lightbox" hidden role="dialog" aria-modal="true" aria-label="App Preview Lightbox">
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close">✕</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+  </div>
 
   <script src="app.js"></script>
 </body>
