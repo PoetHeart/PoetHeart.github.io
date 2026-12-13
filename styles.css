@@ -184,8 +184,8 @@ body {
   background:
     linear-gradient(90deg,
       rgba(246, 238, 222, 0.96) 0%,
-      rgba(246, 238, 222, 0.89) 34%,
-      rgba(244, 233, 212, 0.54) 56%,
+      rgba(246, 238, 222, 0.92) 42%,
+      rgba(244, 233, 212, 0.54) 57%,
       rgba(244, 233, 212, 0.08) 80%,
       rgba(18, 14, 11, 0.18) 100%),
     linear-gradient(180deg,
@@ -314,6 +314,13 @@ body {
   line-height: 1.78;
   color: #2c2219;
   margin: 0 0 1.9rem;
+  text-wrap: pretty;
+}
+
+@media (min-width: 781px) {
+  .hero-manifesto {
+    max-width: min(42vw, 34rem);
+  }
 }
 
 .hero-discipline-pills {
