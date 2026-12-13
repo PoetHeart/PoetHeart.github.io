@@ -9,17 +9,17 @@
   <meta property="og:title" content="Alec (@PoetHeart) · 旅途与作品手记" />
   <meta property="og:description" content="Alec 的原生 macOS 应用与游戏 AI 项目 · Transter、FarmGuard、MacIsland、GPT-Assistant 和 B3A 到站看板" />
   <meta property="og:url" content="https://poetheart.github.io/" />
-  <meta property="og:image" content="https://poetheart.github.io/assets/hero-realm.jpg" />
+  <meta property="og:image" content="https://poetheart.github.io/assets/cloud-citadel.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316120e'/%3E%3Cpolygon points='32,6 58,32 32,58 6,32' fill='%231f1913' stroke='%23d6af63' stroke-width='3'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f3dfb2' font-family='Georgia,serif' font-weight='bold' font-size='19'%3EA%3C/text%3E%3C/svg%3E" />
+  <meta property="og:image:alt" content="云海上方的山城与日出 · A hilltop city above the clouds at sunrise" />
+  <link rel="preload" as="image" href="assets/cloud-citadel.jpg" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Noto+Serif+SC:wght@500;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=alec-2" />
+  <link rel="stylesheet" href="styles.css?v=citadel-1" />
 </head>
 <body>
-  <canvas id="ember-canvas" aria-hidden="true"></canvas>
-
   <!-- Shared SVG definitions -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
@@ -44,6 +44,12 @@
       <a href="#chronicle-tome" class="nav-link" data-i18n="navTome">项目详情</a>
       <a href="#waystones" class="nav-link" data-i18n="navWaystones">快捷下载</a>
       <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="nav-link" data-i18n="navGithub">GitHub</a>
+      <button type="button" id="motion-toggle" class="motion-toggle" aria-label="暂停动效" title="暂停动效">
+        <svg viewBox="0 0 20 20" width="17" height="17" fill="currentColor" aria-hidden="true">
+          <path class="pause" d="M4 3h4v14H4zm8 0h4v14h-4z"/>
+          <path class="play" d="M5 2.5V17.5L17 10z"/>
+        </svg>
+      </button>
       <button type="button" id="lang-toggle" class="lang-toggle" data-i18n="langBtn">EN / 中文</button>
     </nav>
   </header>
@@ -51,9 +57,11 @@
   <!-- SECTION I: Hero Key Visual -->
   <main id="top">
     <section class="hero-realm">
-      <div class="hero-art-backdrop" role="img" aria-label="Traveler overlooking golden clouds and distant spire citadel"></div>
+      <div class="hero-art-backdrop" role="img" aria-label="晨曦中的云海古城">
+        <canvas id="sky" aria-hidden="true"></canvas>
+      </div>
       <div class="hero-parchment-veil"></div>
-      <div class="hero-filigree-frame"></div>
+      <div class="hero-filigree-frame" aria-hidden="true"></div>
 
       <div class="hero-container">
         <div class="hero-copy">
@@ -83,7 +91,7 @@
 
           <div class="hero-cta-group">
             <a href="#atlas" class="octo-btn octo-btn-primary" data-i18n="ctaAtlas">✦ 浏览作品图鉴</a>
-            <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="octo-btn octo-btn-secondary" data-i18n="ctaGithub">GitHub 主页 (@PoetHeart)</a>
+            <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="octo-btn octo-btn-secondary" data-i18n="ctaGithub">GitHub 主页</a>
           </div>
         </div>
       </div>
@@ -101,7 +109,14 @@
           <p class="section-subtitle" data-i18n="atlasSub">点击任意纹章卡片，查看项目详情、最新版本与下载链接</p>
         </div>
 
-        <!-- 5 Baroque Shield Medallions + Hexagonal Obsidian Nameplates -->
+        <div class="atlas-route" aria-hidden="true">
+          <svg viewBox="0 0 1000 80" preserveAspectRatio="none">
+            <path d="M18 61 C178 70 168 4 298 24 S431 72 505 49 S650 3 714 29 S873 71 981 16"/>
+            <g transform="translate(505,49)">
+              <path d="M-11 0L-3 -3L0 -13L3 -3L11 0L3 3L0 13L-3 3Z"/>
+            </g>
+          </svg>
+        </div>
         <div id="crest-grid" class="crest-grid" role="group" aria-label="Projects"></div>
 
         <!-- Interactive Project Detail Stage -->
@@ -149,20 +164,20 @@
             </div>
           </div>
 
-          <!-- Real App UI & Animated GIF Preview Gallery -->
-          <div class="app-preview-box">
+          <!-- Illustrated demos and original project materials -->
+          <div id="gallery" class="app-preview-box">
             <div class="app-preview-bar">
               <div class="app-preview-heading">
                 <span class="preview-diamond"></span>
-                <span data-i18n="previewSectionTitle">界面与动图预览 · APP PREVIEW</span>
+                <span data-i18n="previewSectionTitle">项目预览 · PREVIEW</span>
               </div>
               <div id="preview-tabs" class="preview-tabs" role="group" aria-label="App Previews"></div>
             </div>
 
             <figure class="preview-stage-wrap">
               <button type="button" id="preview-zoom-trigger" class="preview-stage-btn" aria-label="Enlarge preview">
-                <img id="preview-stage-img" src="assets/previews/transter-overlays.jpg" alt="Transter UI Preview" loading="lazy" />
-                <span class="preview-zoom-hint" data-i18n="previewZoomHint">点击放大查看高清界面</span>
+                <img id="preview-stage-img" src="assets/previews/plates/transter.svg" alt="Transter 悬停查词及双语字幕示意" loading="lazy" />
+                <span class="preview-zoom-hint" data-i18n="previewZoomHint">点击放大</span>
               </button>
               <figcaption id="preview-caption" class="preview-caption"></figcaption>
             </figure>
@@ -229,11 +244,12 @@
   <div id="preview-lightbox" class="preview-lightbox" hidden role="dialog" aria-modal="true" aria-label="App Preview Lightbox">
     <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close">✕</button>
     <div class="lightbox-content">
-      <img id="lightbox-img" src="" alt="" />
+      <img id="lightbox-img" alt="" />
       <p id="lightbox-caption" class="lightbox-caption"></p>
     </div>
   </div>
 
-  <script src="app.js?v=alec-1"></script>
+  <script src="atmosphere.js?v=citadel-1"></script>
+  <script src="app.js?v=citadel-1"></script>
 </body>
 </html>

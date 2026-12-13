@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1152" height="576" viewBox="0 0 1152 576" role="img" aria-labelledby="title desc">
+<title id="title">501busweb · B3A    /    到站预报</title><desc id="desc">Illustrative arrival times only. The real board shows the next three Citybus B3A arrivals toward Shenzhen Bay Port.</desc>
+
+<defs>
+ <clipPath id="panel"><rect x="20" y="78" width="1112" height="478" rx="11"/></clipPath>
+ <linearGradient id="surface" x2=".45" y2="1"><stop stop-color="#263b54"/><stop offset="1" stop-color="#101c2d"/></linearGradient>
+ <linearGradient id="foil"><stop stop-color="#9c753c"/><stop offset=".3" stop-color="#f0d9a1"/><stop offset=".68" stop-color="#b89550"/><stop offset="1" stop-color="#efd8a1"/></linearGradient>
+ <filter id="shadow" x="-35%" y="-50%" width="180%" height="210%"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#09142c" flood-opacity=".35"/></filter>
+ <g id="cursor"><path d="M0 0L1 41L11 31L18 47L26 43L19 28L34 28Z" fill="#101924" stroke="white" stroke-width="3" stroke-linejoin="round"/></g>
+ <g id="dots"><circle r="6.5" fill="#f9685f"/><circle cx="22" r="6.5" fill="#f4bc48"/><circle cx="44" r="6.5" fill="#51c56f"/></g>
+
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6299b5"/><stop offset=".88" stop-color="#ffe6b2"/></linearGradient>
+<linearGradient id="water" x2="0" y2="1"><stop stop-color="#5e97a7"/><stop offset="1" stop-color="#1c475d"/></linearGradient>
+</defs>
+<style>
+ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}
+ .serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif}
+ .display{font-family:Cinzel,Georgia,"Times New Roman",serif}
+ .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+
+.bus{animation:cross 12s linear infinite}
+@keyframes cross{0%{transform:translateX(-363px)}100%{transform:translateX(460px)}}
+
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+ #still:target ~ g *{animation:none!important}
+</style>
+<rect id="still" width="1152" height="576" rx="21" fill="url(#surface)"/>
+<rect x="7" y="7" width="1138" height="562" rx="15" stroke="url(#foil)" stroke-width="1.8" fill="none"/>
+<text class="serif" x="37" y="54" font-size="26" letter-spacing="3.5" fill="#d8b974">05</text>
+<path d="M95 29V57" stroke="#b89550" stroke-width="1.6"/>
+<text x="120" y="55" class="display" font-size="35" letter-spacing="1" fill="#f3ebd8" font-weight="bold">501busweb</text>
+<text x="1115" y="52" font-size="22" text-anchor="end" font-weight="500" letter-spacing="2" fill="#e8d9b8">B3A    /    到站预报</text>
+<g clip-path="url(#panel)">
+
+<rect width="1152" height="576" fill="url(#sky)"/>
+<circle cx="861" cy="204" r="76" fill="#fff1bd"/>
+<path d="M0 368L373 232L634 344L740 299L791 330L933 252L982 277L1104 178L1191 210V425H0Z" fill="#74959a"/>
+<path d="M0 344Q293 292 500 330T802 360L952 318L991 335L1161 265V441H0" fill="#40677c"/>
+<rect y="421" width="1152" height="155" fill="url(#water)"/>
+<path d="M736 448H948M820 468H971M760 487H934M804 509H893M739 534H842" stroke="#e5d79c" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+<path d="M670 481L685 167H695L715 481M1120 467L1135 203" fill="none" stroke="#e8e1ce" stroke-width="13"/>
+<g fill="none" stroke="#f9edd8" stroke-width="2.8"><path d="M654 403L690 259L737 403"/><path d="M631 403L690 248L774 403"/><path d="M608 403L690 237L811 403"/><path d="M585 403L690 226L848 403"/><path d="M562 403L690 215L885 403"/><path d="M539 403L690 204L922 403"/><path d="M516 403L690 193L959 403"/><path d="M493 403L690 182L996 403"/><path d="M470 403L690 171L1033 403"/></g>
+<path d="M0 409H1152" stroke="#172438" stroke-width="23"/><path d="M0 405H1152" stroke="#e8d9b8" stroke-width="8"/>
+<g class="bus"><g transform="translate(765 323)">
+<rect width="145" height="73" rx="9" fill="#f8c24c" stroke="#47372b" stroke-width="3"/><path d="M0 32H145" stroke="#cc4b3c" stroke-width="6"/>
+<rect x="5" y="5" width="135" height="22" rx="4" fill="#192a3b"/><rect x="5" y="38" width="135" height="19" rx="4" fill="#23415a"/>
+<path d="M33 5V28M65 5V28M99 5V28M34 37V56M91 37V56" stroke="#d7d1c0" stroke-width="3"/><text x="105" y="22" fill="#ffce63" font-size="16" font-weight="bold">B3A</text>
+<path d="M1 62H144" stroke="#33679e" stroke-width="5"/><circle cx="24" cy="71" r="11" fill="#1c232c"/><circle cx="24" cy="71" r="4" fill="#b9c8ca"/><circle cx="57" cy="71" r="11" fill="#1c232c"/><circle cx="57" cy="71" r="4" fill="#b9c8ca"/><circle cx="117" cy="71" r="11" fill="#1c232c"/><circle cx="117" cy="71" r="4" fill="#b9c8ca"/></g></g>
+<g transform="translate(70 127)">
+ <rect width="488" height="377" rx="20" fill="#172438" stroke="#eed298" stroke-width="2" filter="url(#shadow)"/>
+ <text x="35" y="85" fill="#ffda83" font-size="63" font-weight="bold">B3A</text>
+ <text x="185" y="55" fill="#fff6df" font-size="28" font-weight="bold">往深圳湾口岸</text><text x="185" y="86" fill="#c6e2ed" font-size="21">Shenzhen Bay Port</text>
+ <path d="M36 118H452M36 280H452" stroke="#7b8c9c"/>
+ <text x="36" y="166" fill="#e8d9b8" font-size="23">接下来三班车   ·   分钟</text>
+ <text x="92" y="250" font-size="75" font-weight="bold" text-anchor="middle" fill="#ffda83">3</text><text x="237" y="250" font-size="75" font-weight="bold" text-anchor="middle" fill="#f3ebd8">12</text><text x="382" y="250" font-size="75" font-weight="bold" text-anchor="middle" fill="#f3ebd8">24</text>
+ <text x="36" y="337" fill="#b6d2e4" font-size="23">示例数据   /   Sample times</text>
+</g>
+</g>
+<rect x="20" y="78" width="1112" height="478" rx="11" stroke="#ddbb79" stroke-width="1.6" fill="none"/>
+</svg>

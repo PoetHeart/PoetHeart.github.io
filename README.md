@@ -14,4 +14,14 @@ I build native macOS apps in Swift and AI teammates in Python and C#. This bilin
 
 作品站运行于 GitHub Pages。打开有发行版的项目时，网站会从 GitHub Releases 读取版本号。请求失败时会显示最近记录的版本，下载链接仍指向最新正式版。
 
-[MIT License](LICENSE)
+## 画面与动效 · Artwork
+
+首页以云海古城为背景，GitHub 主页保留飞艇旅行者横幅。五个项目的首幅预览是独立的 SVG 功能示意图。后续标签保留项目截图、图集和流程说明。B3A 画面使用示例时间。
+
+导航栏可暂停自动播放的动效。开启系统的“减少动态效果”后，网页自动使用静态画面。单独引用 SVG 时，可在链接末尾加 `#still` 展示静帧。
+
+- 城市、农场小径与翠鸟插画由 AI 辅助生成。窗口和巴士示意图使用 SVG 绘制。
+- FarmGuard 的行走帧与对话立绘来自 [FarmGuardMod/assets](https://github.com/PoetHeart/farmguard-stardew/tree/main/FarmGuardMod/assets)。
+- GPT-Assistant 的敲键动作取自[原项目素材](https://github.com/PoetHeart/GPT-Assistant/tree/main/素材/动作)，使用原动画帧时长。角色素材沿用[原项目的授权说明](https://github.com/PoetHeart/GPT-Assistant/blob/main/素材/LICENSE.txt)。
+
+[MIT License](LICENSE) 适用于本站代码。引用的项目美术素材遵循各自的授权条款。

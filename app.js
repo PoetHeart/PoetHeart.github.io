@@ -14,7 +14,7 @@
       heroManifesto:
         "我在香港岭南大学读硕士，平时用 Swift 做 Mac 应用，也用 Python 和 C# 开发游戏里的 AI 队友。读英文时，我让译文跟着鼠标走。下矿前，我把农场交给大肥鱼。",
       ctaAtlas: "✦ 浏览作品图鉴",
-      ctaGithub: "GitHub 主页 (@PoetHeart)",
+      ctaGithub: "GitHub 主页",
       atlasEyebrow: "SELECTED WORKS · 作品图鉴",
       atlasTitle: "旅途作品录",
       atlasSub: "点击任意纹章卡片，查看项目详情、最新版本与下载链接",
@@ -22,8 +22,8 @@
       statRealm: "运行平台",
       statVersion: "版本",
       statStars: "开源协议",
-      previewSectionTitle: "界面与动图预览 · APP PREVIEW",
-      previewZoomHint: "点击放大查看高清界面",
+      previewSectionTitle: "项目预览 · PREVIEW",
+      previewZoomHint: "点击放大",
       waystoneEyebrow: "QUICK ACCESS · 快捷入口",
       waystoneTitle: "常用下载与主页",
       waystoneSub: "直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码",
@@ -53,7 +53,7 @@
       heroManifesto:
         "I’m a master’s student at Lingnan University in Hong Kong. I build Mac apps in Swift and AI teammates in Python and C#. Two of my projects help me read English documents and keep my Stardew Valley farm running while I explore the mines.",
       ctaAtlas: "✦ Browse Works",
-      ctaGithub: "GitHub (@PoetHeart)",
+      ctaGithub: "GitHub",
       atlasEyebrow: "SELECTED WORKS · ARCHIVE",
       atlasTitle: "Works Along the Way",
       atlasSub: "Select any crest card to view project highlights, release version, and direct downloads",
@@ -61,7 +61,7 @@
       statRealm: "Platform",
       statVersion: "Release",
       statStars: "License",
-      previewSectionTitle: "APP UI & ANIMATED PREVIEW",
+      previewSectionTitle: "PROJECT PREVIEWS",
       previewZoomHint: "Click to enlarge",
       waystoneEyebrow: "QUICK ACCESS · DOWNLOADS",
       waystoneTitle: "Direct Downloads & GitHub",
@@ -93,6 +93,12 @@
       defaultStars: "MIT License",
       tags: ["Swift 6", "ScreenCaptureKit", "Vision OCR", "AXUIElement", "SpeechAnalyzer", "Ollama / LLM"],
       previews: [
+        {
+          src: "assets/previews/plates/transter.svg",
+          illustrated: true,
+          zh: { tab: "场景示意", caption: "把鼠标移到 kingfisher 上查看「翠鸟」的释义。下方同时展示双语字幕的排版。" },
+          en: { tab: "Illustration", caption: "Hover over “kingfisher” to look it up. The two lines below illustrate the bilingual subtitle layout." }
+        },
         {
           src: "assets/previews/transter-overlays.jpg",
           isGif: false,
@@ -162,15 +168,21 @@
       tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
       previews: [
         {
+          src: "assets/previews/plates/farmguard.svg",
+          illustrated: true,
+          zh: { tab: "场景示意", caption: "大肥鱼在农场散步，接到采购请求后核对店铺营业时间和种子价格。场景与对话为示意，角色动作取自项目图集。" },
+          en: { tab: "Illustration", caption: "A walk to the farm shop and an example seed order. The walk cycle and portrait come from FarmGuard." }
+        },
+        {
           src: "assets/previews/farmguard-anim.gif",
           isGif: true,
           zh: {
             tab: "四向行走与对话立绘",
-            caption: "游戏内 HD 像素小人四向行走帧动画，以及大肥鱼四套对话表情立绘与采购应答示例"
+            caption: "大肥鱼的四向行走帧、四套对话表情和采购应答示例。"
           },
           en: {
             tab: "4-Way Walk & Portraits",
-            caption: "In-game HD pixel companion 4-directional walk cycle alongside 4 dialogue expression portraits"
+            caption: "FarmGuard’s four-direction walk cycle and four dialogue portraits."
           }
         },
         {
@@ -229,6 +241,12 @@
       defaultStars: "MIT License",
       tags: ["Swift", "SwiftUI", "AppKit", "Window Snapping", "CoreWLAN", "IOBluetooth"],
       previews: [
+        {
+          src: "assets/previews/plates/macisland.svg",
+          illustrated: true,
+          zh: { tab: "场景示意", caption: "把窗口拖到屏幕顶部，选中左半屏，松手后窗口贴合左侧。" },
+          en: { tab: "Illustration", caption: "Drag a window to the top edge, choose the left half, then release to snap it into place." }
+        },
         {
           src: "assets/previews/macisland-panel.jpg",
           isGif: false,
@@ -298,15 +316,21 @@
       tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor"],
       previews: [
         {
+          src: "assets/previews/plates/gpt-assistant.svg",
+          illustrated: true,
+          zh: { tab: "场景示意", caption: "Codex 开始工作时，桌宠跟着敲键。动作沿用 Q 版原始图集与帧时长。" },
+          en: { tab: "Illustration", caption: "The companion types while Codex works. This uses the original Chibi animation frames and timing." }
+        },
+        {
           src: "assets/previews/gpt-action.gif",
           isGif: true,
           zh: {
-            tab: "桌面实机动作演示",
-            caption: "macOS 桌面悬浮实机动作演示：根据 Codex 任务状态在持续敲键、托腮等待与闲时互动之间平滑切换"
+            tab: "桌宠动作合集",
+            caption: "项目原始动作合集，展示敲键、等待与闲时互动等动作。"
           },
           en: {
-            tab: "Live Desktop Action",
-            caption: "Live macOS floating companion transitioning smoothly between active typing, chin-resting input wait, and idle animations"
+            tab: "Animation gallery",
+            caption: "Original animation sheet with typing, waiting and idle poses."
           }
         },
         {
@@ -378,6 +402,12 @@
       tags: ["Vanilla JS", "DATA.GOV.HK API", "Citybus B3A", "Zero-Dependency", "Mobile Ready"],
       previews: [
         {
+          src: "assets/previews/plates/501busweb.svg",
+          illustrated: true,
+          zh: { tab: "场景示意", caption: "B3A 开往深圳湾口岸。图中的三班到站时间为示例，实时数据请打开看板查看。" },
+          en: { tab: "Illustration", caption: "Three sample arrivals on the B3A route to Shenzhen Bay Port. Open the board for current estimates." }
+        },
+        {
           src: "assets/previews/busweb-eta.jpg",
           isGif: false,
           zh: {
@@ -445,7 +475,56 @@
   const crestGridEl = document.getElementById("crest-grid");
   const langBtnEl = document.getElementById("lang-toggle");
 
-  /* Baroque Scalloped Octopath Shield SVG Template */
+  const motionBtn = document.getElementById("motion-toggle");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
+  let userPaused = false;
+  try { userPaused = localStorage.getItem("alec-still") === "yes"; } catch {}
+  const updateSky = startSky(document.getElementById("sky"));
+  const isStill = () => userPaused || reduced.matches;
+
+  function syncMotion() {
+    const paused = isStill();
+    document.documentElement.toggleAttribute("data-still", paused);
+    const label = currentLang === "zh"
+      ? (paused ? "播放动效" : "暂停动效")
+      : (paused ? "Play animations" : "Pause animations");
+    motionBtn.title = label;
+    motionBtn.setAttribute("aria-label", label);
+    document.querySelector(".hero-art-backdrop").setAttribute("aria-label",
+      currentLang === "zh" ? "晨曦中的云海古城" : "A hilltop city above the clouds at sunrise");
+    document.getElementById("preview-zoom-trigger").setAttribute("aria-label", currentLang === "zh" ? "放大预览" : "Enlarge preview");
+    document.getElementById("lightbox-close").setAttribute("aria-label", currentLang === "zh" ? "关闭" : "Close");
+    updateSky(paused);
+  }
+
+  function refreshMotion() {
+    syncMotion();
+    if (isStill()) {
+      document.querySelectorAll(".tome-right, #tome-portrait, #preview-stage-img").forEach((element) => {
+        element.getAnimations?.().forEach((animation) => animation.cancel());
+      });
+    }
+    renderPreviews(PROJECTS.find((p) => p.id === activeId));
+  }
+
+  motionBtn.addEventListener("click", () => {
+    userPaused = !userPaused;
+    try { localStorage.setItem("alec-still", userPaused ? "yes" : "no"); } catch {}
+    refreshMotion();
+  });
+  reduced.addEventListener?.("change", refreshMotion);
+
+  const route = document.querySelector(".atlas-route");
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      if (!isStill()) route.classList.add("tracing");
+    });
+    observer.observe(route);
+  }
+
+  /* Project shields on the atlas */
   function buildShieldSVG(project, idx) {
     const clipId = "shield-clip-" + idx;
     const gradId = "brass-grad-" + idx;
@@ -499,6 +578,11 @@
             <stop offset="50%" stop-color="#6e532b"/>
             <stop offset="100%" stop-color="#271d12"/>
           </linearGradient>
+          <linearGradient id="shine-${idx}">
+            <stop stop-color="#fff4d2" stop-opacity="0"/>
+            <stop offset=".58" stop-color="#fff4d2" stop-opacity=".42"/>
+            <stop offset="1" stop-color="#fff4d2" stop-opacity="0"/>
+          </linearGradient>
           <clipPath id="${clipId}">
             <path d="${innerPath}"/>
           </clipPath>
@@ -508,6 +592,9 @@
         <g clip-path="url(#${clipId})">
           <image href="${project.portrait}" x="8" y="10" width="204" height="262" preserveAspectRatio="xMidYMid slice"/>
           <rect x="8" y="10" width="204" height="262" fill="url(#vignette-overlay)" opacity="0.24"/>
+          <g class="glint">
+            <rect width="103" height="280" transform="skewX(-19)" fill="url(#shine-${idx})"/>
+          </g>
         </g>
         <path d="${innerPath}" fill="none" stroke="#f5e3b8" stroke-opacity="0.48" stroke-width="1.1"/>
       </svg>
@@ -549,6 +636,13 @@
     });
   }
 
+  function renderLicense(project, meta) {
+    document.getElementById("stat-stars-val").textContent =
+      typeof meta.stars === "number" && meta.stars > 0
+        ? `${project.defaultStars} · ★ ${meta.stars}`
+        : project.defaultStars;
+  }
+
   function renderTome() {
     const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
     const copy = project[currentLang];
@@ -568,10 +662,7 @@
       meta.releaseRequested = true;
       loadLatestRelease(project, meta);
     }
-    document.getElementById("stat-stars-val").textContent =
-      typeof meta.stars === "number" && meta.stars > 0
-        ? `${project.defaultStars} · ★ ${meta.stars}`
-        : project.defaultStars;
+    renderLicense(project, meta);
 
     document.getElementById("tome-highlights").innerHTML = copy.highlights
       .map((line) => `<li>${line}</li>`)
@@ -590,6 +681,33 @@
     secondaryBtn.href = copy.secondaryUrl;
 
     renderPreviews(project);
+  }
+
+  // Each illustration has a composed still frame. Legacy GIFs have no pause
+  // control, so use the browser's default frame for the still view.
+  const posters = new Map();
+  function showSlide(image, slide) {
+    const still = isStill();
+    // Separate the cache entries so the lightbox cannot inherit a running SVG.
+    const source = slide.src + (still && slide.illustrated ? "?view=static#still" : "");
+    const key = source + (still && slide.isGif ? "#poster" : "");
+    if (image.dataset.slide === key) return;
+    image.dataset.slide = key;
+    image.onload = null;
+    if (still && slide.isGif && !posters.has(source)) {
+      image.onload = () => {
+        if (image.dataset.slide !== key) return;
+        image.onload = null;
+        const canvas = document.createElement("canvas");
+        canvas.width = image.naturalWidth;
+        canvas.height = image.naturalHeight;
+        canvas.getContext("2d").drawImage(image, 0, 0);
+        posters.set(source, canvas.toDataURL());
+        image.src = posters.get(source);
+      };
+    }
+    image.src = still && posters.has(source) ? posters.get(source) : source;
+    if (!still) image.animate?.([{ opacity: .55 }, { opacity: 1 }], { duration: 300, easing: "ease-out" });
   }
 
   function renderPreviews(project) {
@@ -611,25 +729,28 @@
       btn.addEventListener("click", () => {
         activePreviewIdx = Number(btn.getAttribute("data-pidx")) || 0;
         renderPreviews(project);
+        tabsEl.querySelector(".is-active")?.focus({ preventScroll: true });
       });
     });
 
     const cur = slides[activePreviewIdx];
     const curCopy = cur[currentLang];
     const stageImg = document.getElementById("preview-stage-img");
-    stageImg.src = cur.src;
-    stageImg.alt = curCopy.tab;
+    showSlide(stageImg, cur);
+    stageImg.alt = project[currentLang].name + " · " + curCopy.tab;
     document.getElementById("preview-caption").textContent = curCopy.caption;
+    document.getElementById("preview-zoom-trigger").setAttribute("aria-description", curCopy.caption);
 
     const lb = document.getElementById("preview-lightbox");
     if (lb && !lb.hidden) {
-      document.getElementById("lightbox-img").src = cur.src;
+      showSlide(document.getElementById("lightbox-img"), cur);
       document.getElementById("lightbox-img").alt = curCopy.tab;
       document.getElementById("lightbox-caption").textContent = curCopy.caption;
     }
   }
 
   function applyStaticTranslations() {
+    syncMotion();
     const dict = I18N[currentLang];
     document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -640,22 +761,35 @@
     });
   }
 
-  function selectProject(id, scrollIntoViewOnMobile) {
+  function selectProject(id, scrollToDetails) {
     if (!PROJECTS.some((p) => p.id === id)) return;
-    if (activeId !== id) {
+    const changed = activeId !== id;
+    if (changed) {
       activePreviewIdx = 0;
     }
     activeId = id;
     if (history.replaceState) {
       history.replaceState(null, "", "#" + id);
     }
-    renderCrests();
+    crestGridEl.querySelectorAll(".crest-item").forEach((button) => {
+      const selected = button.dataset.project === activeId;
+      button.classList.toggle("is-active", selected);
+      button.setAttribute("aria-pressed", String(selected));
+    });
     renderTome();
-    if (scrollIntoViewOnMobile) {
+    if (changed && !isStill()) {
+      const pane = document.querySelector(".tome-right");
+      pane.animate?.([
+        { opacity: .42, transform: "perspective(1100px) rotateY(-4deg) translateX(10px)", transformOrigin: "left" },
+        { opacity: 1, transform: "none", transformOrigin: "left" }
+      ], { duration: 460, easing: "cubic-bezier(.22,.8,.25,1)" });
+      document.getElementById("tome-portrait").animate?.([{ opacity: .4 }, { opacity: 1 }], { duration: 420 });
+    }
+    if (scrollToDetails) {
       const tomeEl = document.getElementById("chronicle-tome");
       if (tomeEl) {
         const rect = tomeEl.getBoundingClientRect();
-        if (rect.top > window.innerHeight * 0.78 || rect.bottom < 120) {
+        if (rect.top > window.innerHeight * 0.45 || rect.top < 60) {
           tomeEl.scrollIntoView({ block: "start" });
         }
       }
@@ -695,7 +829,8 @@
         liveMeta[r.name] = liveMeta[r.name] || {};
         liveMeta[r.name].stars = r.stargazers_count;
       });
-      renderTome();
+      const selected = PROJECTS.find((p) => p.id === activeId);
+      renderLicense(selected, liveMeta[selected.repo] || {});
     } catch (_) {
       /* Graceful fallback to static metadata */
     }
@@ -703,67 +838,20 @@
 
   function checkHashRoute() {
     const raw = (window.location.hash || "").replace(/^#/, "").toLowerCase();
-    const matched = PROJECTS.find((p) => p.id === raw || p.repo.toLowerCase() === raw);
+    const wantPreview = raw.endsWith("-preview");
+    const key = raw.replace(/-preview$/, "");
+    const matched = PROJECTS.find((p) => p.id === key || p.repo.toLowerCase() === key);
     if (matched) {
       activeId = matched.id;
       activePreviewIdx = 0;
       renderCrests();
       renderTome();
       setTimeout(() => {
-        const el = document.getElementById("chronicle-tome");
+        if (window.location.hash.toLowerCase() !== "#" + raw) return;
+        const el = document.getElementById(wantPreview ? "gallery" : "chronicle-tome");
         if (el) el.scrollIntoView({ block: "start" });
       }, 150);
     }
-  }
-
-  function initEmbers() {
-    const canvas = document.getElementById("ember-canvas");
-    if (!canvas || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const ctx = canvas.getContext("2d");
-    let w = (canvas.width = window.innerWidth);
-    let h = (canvas.height = window.innerHeight);
-
-    window.addEventListener("resize", () => {
-      w = canvas.width = window.innerWidth;
-      h = canvas.height = window.innerHeight;
-    });
-
-    const particles = Array.from({ length: 34 }, () => ({
-      x: Math.random() * w,
-      y: Math.random() * h,
-      r: Math.random() * 2.1 + 0.7,
-      vx: (Math.random() - 0.35) * 0.28,
-      vy: -(Math.random() * 0.38 + 0.12),
-      alpha: Math.random() * 0.55 + 0.18,
-      phase: Math.random() * Math.PI * 2
-    }));
-
-    function frame() {
-      ctx.clearRect(0, 0, w, h);
-      for (const p of particles) {
-        p.x += p.vx;
-        p.y += p.vy;
-        p.phase += 0.02;
-        if (p.y < -10) {
-          p.y = h + 10;
-          p.x = Math.random() * w;
-        }
-        if (p.x < -10) p.x = w + 10;
-        if (p.x > w + 10) p.x = -10;
-
-        const glowAlpha = p.alpha * (0.65 + 0.35 * Math.sin(p.phase));
-        const grad = ctx.createRadialGradient(p.x, p.y, 0, p.x, p.y, p.r * 3.2);
-        grad.addColorStop(0, `rgba(246, 217, 146, ${glowAlpha})`);
-        grad.addColorStop(0.5, `rgba(214, 158, 72, ${glowAlpha * 0.45})`);
-        grad.addColorStop(1, "rgba(214, 158, 72, 0)");
-        ctx.fillStyle = grad;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, p.r * 3.2, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      requestAnimationFrame(frame);
-    }
-    requestAnimationFrame(frame);
   }
 
   /* Lightbox interactions */
@@ -778,14 +866,19 @@
       const cur = (project.previews || [])[activePreviewIdx];
       if (!cur) return;
       const curCopy = cur[currentLang];
-      document.getElementById("lightbox-img").src = cur.src;
+      showSlide(document.getElementById("lightbox-img"), cur);
       document.getElementById("lightbox-img").alt = curCopy.tab;
       document.getElementById("lightbox-caption").textContent = curCopy.caption;
       lb.hidden = false;
+      closeBtn.focus({ preventScroll: true });
     }
 
     function closeLightbox() {
       lb.hidden = true;
+      const large = document.getElementById("lightbox-img");
+      delete large.dataset.slide;
+      large.removeAttribute("src");
+      trigger.focus({ preventScroll: true });
     }
 
     trigger.addEventListener("click", openLightbox);
@@ -796,6 +889,10 @@
     window.addEventListener("keydown", (e) => {
       if (lb.hidden) return;
       if (e.key === "Escape") closeLightbox();
+      if (e.key === "Tab") {
+        e.preventDefault();
+        closeBtn.focus();
+      }
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
         const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
         const len = (project.previews || []).length;
@@ -814,5 +911,4 @@
   checkHashRoute();
   window.addEventListener("hashchange", checkHashRoute);
   hydrateFromGitHub();
-  initEmbers();
 })();
