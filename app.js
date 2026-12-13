@@ -10,9 +10,9 @@
       navGithub: "GitHub",
       langBtn: "EN / 中文",
       heroRubric: "FIELD NOTEBOOK · 旅途与作品手记",
-      heroEpithet: "独立开发者 · 旅途与作品手记",
+      heroEpithet: "独立开发者 · macOS 应用与 AI 智能体",
       heroManifesto:
-        "这里放着一路做出来的几样东西：顺手的 Mac 桌面工具、陪你种地下矿的游戏伙伴，还有日常通勤用的小网页。每一件都从自己真正用得上开始。",
+        "我在香港岭南大学读硕士，平时用 Swift 做 Mac 应用，也用 Python 和 C# 开发游戏里的 AI 队友。读英文时，我让译文跟着鼠标走。下矿前，我把农场交给大肥鱼。",
       ctaAtlas: "✦ 浏览作品图鉴",
       ctaGithub: "GitHub 主页 (@PoetHeart)",
       atlasEyebrow: "SELECTED WORKS · 作品图鉴",
@@ -20,26 +20,26 @@
       atlasSub: "点击任意纹章卡片，查看项目详情、最新版本与下载链接",
       statLang: "技术栈",
       statRealm: "运行平台",
-      statVersion: "当前版本",
+      statVersion: "版本",
       statStars: "开源协议",
-      previewSectionTitle: "真实界面与动图预览 · APP PREVIEW",
+      previewSectionTitle: "界面与动图预览 · APP PREVIEW",
       previewZoomHint: "点击放大查看高清界面",
       waystoneEyebrow: "QUICK ACCESS · 快捷入口",
       waystoneTitle: "常用下载与主页",
       waystoneSub: "直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码",
       ws1Sub: "MACOS APP · DMG",
       ws1Title: "下载 Transter 实时翻译",
-      ws1Desc: "0.22 秒零录屏悬停查词、⌘⇧T 屏幕区域覆盖翻译与系统音频实时双语字幕。",
+      ws1Desc: "悬停查词，按 ⌘⇧T 翻译屏幕选区，或把系统音频实时转成双语字幕。",
       ws1Go: "前往 Releases 下载 →",
       ws2Sub: "MACOS APP · DMG",
       ws2Title: "下载 MacIsland 灵动岛分屏",
       ws2Desc: "拖动窗口到屏幕顶部即刻预览分屏，菜单栏一个图标查看电量、Wi-Fi 与音量。",
       ws2Go: "前往 Releases 下载 →",
       ws3Sub: "GITHUB PROFILE",
-      ws3Title: "前往 Evan Wei 的 GitHub 主页",
+      ws3Title: "前往 Alec 的 GitHub 主页",
       ws3Desc: "浏览全部开源仓库源码、版本更新记录，或通过 Issues 反馈使用问题。",
       ws3Go: "打开 github.com/PoetHeart →",
-      footerText: "Evan Wei (@PoetHeart) · 独立开发者 · 旅途与作品手记"
+      footerText: "Alec (@PoetHeart) · 独立开发者 · macOS 应用与 AI 智能体"
     },
     en: {
       brandSub: "Field Notebook",
@@ -49,9 +49,9 @@
       navGithub: "GitHub",
       langBtn: "中文 / EN",
       heroRubric: "FIELD NOTEBOOK · SELECTED WORKS",
-      heroEpithet: "Independent Developer · Field Notebook",
+      heroEpithet: "Independent Developer · macOS & AI Agents",
       heroManifesto:
-        "Independent developer. A field notebook of small Mac apps, game companions, and everyday web tools—each built from something I genuinely wanted to use.",
+        "I’m a master’s student at Lingnan University in Hong Kong. I build Mac apps in Swift and AI teammates in Python and C#. Two of my projects help me read English documents and keep my Stardew Valley farm running while I explore the mines.",
       ctaAtlas: "✦ Browse Works",
       ctaGithub: "GitHub (@PoetHeart)",
       atlasEyebrow: "SELECTED WORKS · ARCHIVE",
@@ -68,17 +68,17 @@
       waystoneSub: "Grab the latest prebuilt Mac installers or browse full source code on GitHub",
       ws1Sub: "MACOS APP · DMG",
       ws1Title: "Download Transter for Mac",
-      ws1Desc: "0.22s zero-recording hover lookup, ⌘⇧T live screen-region translation, and streaming system-audio bilingual subtitles.",
+      ws1Desc: "Look up words on hover, translate a screen region with ⌘⇧T, or watch a video with live bilingual subtitles.",
       ws1Go: "Go to Releases →",
       ws2Sub: "MACOS APP · DMG",
       ws2Title: "Download MacIsland for Mac",
       ws2Desc: "Drag windows to the top screen edge to snap with live preview, plus a 3-in-1 battery, Wi-Fi, and volume menu icon.",
       ws2Go: "Go to Releases →",
       ws3Sub: "GITHUB PROFILE",
-      ws3Title: "Visit Evan Wei on GitHub",
+      ws3Title: "Visit Alec on GitHub",
       ws3Desc: "Browse open-source repositories, release changelogs, and issue trackers.",
       ws3Go: "Open github.com/PoetHeart →",
-      footerText: "Evan Wei (@PoetHeart) · Independent Developer · Field Notebook"
+      footerText: "Alec (@PoetHeart) · Independent Developer · macOS & AI Agents"
     }
   };
 
@@ -89,7 +89,7 @@
       portrait: "assets/crest-transter.jpg?v=2",
       lang: "Swift 6",
       realm: "macOS 15+ (arm64)",
-      defaultVersion: "v1.0.0",
+      defaultVersion: "v1.2.0",
       defaultStars: "MIT License",
       tags: ["Swift 6", "ScreenCaptureKit", "Vision OCR", "AXUIElement", "SpeechAnalyzer", "Ollama / LLM"],
       previews: [
@@ -98,11 +98,11 @@
           isGif: false,
           zh: {
             tab: "三大实时浮层",
-            caption: "悬停 0.22s 零录屏词典气泡、⌘⇧T 屏幕区域译文卡片与底部系统音频黄白双语字幕"
+            caption: "悬停查词、⌘⇧T 选区翻译与系统音频双语字幕的界面示意"
           },
           en: {
             tab: "Live Overlays",
-            caption: "0.22s zero-recording hover tooltip, ⌘⇧T screen-region translation card, and bottom bilingual audio subtitles"
+            caption: "Preview of word lookup, screen-region translation (⌘⇧T) and bilingual subtitles"
           }
         },
         {
@@ -125,9 +125,9 @@
         tagline: "macOS 菜单栏实时屏幕与系统音频双语翻译工具",
         lore: "把鼠标停在英文单词上就能看释义，框一块屏幕就能实时看译文，播视频或开会时屏幕底部直接出双语字幕。",
         highlights: [
-          "全局悬停查词：停顿约 0.22 秒即弹出释义，优先用 AXUIElement 直接读取控件文字（不触发系统录屏指示点），图片和视频自动回退双语 Vision OCR；按住 ⌘ 可翻整行。",
-          "屏幕区域实时翻译（⌘⇧T）：支持原位覆盖与选区旁自适应卡片两种布局，通过帧序号去重与 9×8 差异哈希让静态画面接近 0% CPU 占用。",
-          "系统音频双语字幕 + 双引擎：直接采集扬声器/耳机声音实时转写翻译；内置 Apple 离线翻译与本地 Ollama / OpenAI / DeepSeek，超时自动回退离线引擎。"
+          "默认悬停 0.22 秒后开始查词。Transter 优先通过辅助功能读取文字，遇到图片或视频时可用 Vision OCR 识别。",
+          "按 ⌘⇧T 框选屏幕区域，让译文覆盖原文或显示在旁边。画面不变时，应用会跳过重复识别。",
+          "系统音频可实时转写成双语字幕。翻译支持 Apple 离线引擎、本地 Ollama 和兼容 OpenAI 的服务。"
         ],
         primaryLabel: "✦ 下载 Mac 安装包 (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/transter/releases/latest",
@@ -138,17 +138,85 @@
         name: "Transter",
         job: "macOS Translator",
         brief: "Live Screen & Audio Translator",
-        tagline: "Real-Time Hover Word, Screen-Region & System-Audio Bilingual Translator for macOS",
+        tagline: "Word lookup, screen translation and live bilingual subtitles for macOS",
         lore: "Hover over any English word for an instant definition, frame any screen region for live translation, or turn speaker audio directly into floating bilingual subtitles.",
         highlights: [
-          "0.22s Hybrid Hover Lookup: Reads UI text directly via AXUIElement without triggering the macOS screen-recording indicator, falling back to Vision OCR for images; hold ⌘ for full-line translation.",
-          "Live Screen-Region Overlay (⌘⇧T): Supports in-place overlay or adaptive side cards, using SCStream frame deduplication and 9×8 dHash for ~0% CPU on static screens.",
-          "System-Audio Subtitles & Dual Engines: Streams speaker audio into live bilingual subtitles; pairs Apple on-device offline translation with local Ollama, OpenAI, and DeepSeek."
+          "Lookup starts after a default 0.22-second hover delay. Transter reads accessible text first and can use Vision OCR for images or video.",
+          "Press ⌘⇧T to translate a region in place or alongside the original text. Unchanged frames skip repeat recognition.",
+          "Transcribe system audio into live bilingual subtitles. Choose Apple’s offline translator, a local Ollama model, or an OpenAI-compatible service."
         ],
         primaryLabel: "✦ Download Mac Installer (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/transter/releases/latest",
         secondaryLabel: "◈ View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/transter"
+      }
+    },
+    {
+      id: "farmguard",
+      repo: "farmguard-stardew",
+      portrait: "assets/crest-farmguard.jpg?v=2",
+      lang: "C# & Python",
+      realm: "Stardew 1.6 (SMAPI 4)",
+      defaultVersion: "v1.0.0",
+      defaultStars: "MIT License",
+      tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
+      previews: [
+        {
+          src: "assets/previews/farmguard-anim.gif",
+          isGif: true,
+          zh: {
+            tab: "四向行走与对话立绘",
+            caption: "游戏内 HD 像素小人四向行走帧动画，以及大肥鱼四套对话表情立绘与采购应答示例"
+          },
+          en: {
+            tab: "4-Way Walk & Portraits",
+            caption: "In-game HD pixel companion 4-directional walk cycle alongside 4 dialogue expression portraits"
+          }
+        },
+        {
+          src: "assets/previews/farmguard-state.jpg",
+          isGif: false,
+          zh: {
+            tab: "存档状态校验流程",
+            caption: "C# Mod 导出存档实时快照 → Python 后端核对营业时间、金币与箱内库存 → 校验通过后执行，未通过则重试一次"
+          },
+          en: {
+            tab: "Save-State Verification Flow",
+            caption: "C# SMAPI snapshot extraction → Python precondition verification (shop hours, gold, chest items) → execution or one retry"
+          }
+        }
+      ],
+      zh: {
+        name: "FarmGuard",
+        job: "星露谷 AI 模组",
+        brief: "星露谷存档驱动 AI 队友",
+        tagline: "大肥鱼 ×《星露谷物语 1.6》基于真实存档状态校验的 AI 队友 Mod",
+        lore: "比如你说「帮我买 20 个防风草种子」，她会先看当前存档里皮埃尔的店开没开门、金币够不够，校验通过才真正动手。",
+        highlights: [
+          "C# 模组采集作物、机器、箱子和商店的当前状态。Python 后端把状态摘要和玩家指令交给语言模型生成计划。",
+          "执行购买前，后端核对营业时间、种子目录和金币。检查失败时，模型可以根据原因重新规划一次，仍不通过就跳过该动作。",
+          "日常农活与出门随行：支持自动照料农作物与动物、按白名单给机器补料、海钓增益以及下矿战斗护航。"
+        ],
+        primaryLabel: "✦ 下载最新发行版 (.zip)",
+        primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
+        secondaryLabel: "◈ 查看 GitHub 仓库",
+        secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
+      },
+      en: {
+        name: "FarmGuard",
+        job: "Stardew AI Mod",
+        brief: "Save-Grounded Stardew Companion",
+        tagline: "Save-State Verified LLM Co-Op Companion Mod for Stardew Valley 1.6",
+        lore: "Ask her to buy 20 parsnip seeds and she checks your actual save file first—whether Pierre's shop is open and whether you have enough gold—before acting.",
+        highlights: [
+          "A C# mod sends a snapshot of the farm and stores to a local Python service. A language model uses that snapshot and your request to plan actions.",
+          "Before buying seeds, the service checks store hours, stock and available gold. The model gets one chance to revise an invalid action before it is skipped.",
+          "Autonomous Farm Work & Escort: Helps tend crops and livestock, refills machines via configurable rules, grants fishing buffs, and escorts you in the mines."
+        ],
+        primaryLabel: "✦ Download Latest ZIP",
+        primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
+        secondaryLabel: "◈ View GitHub Repository",
+        secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
       }
     },
     {
@@ -220,82 +288,14 @@
       }
     },
     {
-      id: "farmguard",
-      repo: "farmguard-stardew",
-      portrait: "assets/crest-farmguard.jpg?v=2",
-      lang: "C# & Python",
-      realm: "Stardew 1.6 (SMAPI 4)",
-      defaultVersion: "v1.0.0",
-      defaultStars: "MIT License",
-      tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
-      previews: [
-        {
-          src: "assets/previews/farmguard-anim.gif",
-          isGif: true,
-          zh: {
-            tab: "四向行走与对话立绘",
-            caption: "游戏内 HD 像素小人四向行走帧动画，以及大肥鱼四套对话表情立绘与采购应答示例"
-          },
-          en: {
-            tab: "4-Way Walk & Portraits",
-            caption: "In-game HD pixel companion 4-directional walk cycle alongside 4 dialogue expression portraits"
-          }
-        },
-        {
-          src: "assets/previews/farmguard-state.jpg",
-          isGif: false,
-          zh: {
-            tab: "存档状态校验流程",
-            caption: "C# Mod 导出存档实时快照 → Python 后端核对营业时间、金币与箱内库存 → 校验通过后执行或自愈重规划"
-          },
-          en: {
-            tab: "Save-State Verification Flow",
-            caption: "C# SMAPI snapshot extraction → Python precondition verification (shop hours, gold, chest items) → grounded execution or self-healing retry"
-          }
-        }
-      ],
-      zh: {
-        name: "FarmGuard",
-        job: "星露谷 AI 模组",
-        brief: "星露谷存档驱动 AI 队友",
-        tagline: "大肥鱼 ×《星露谷物语 1.6》基于真实存档状态校验的 AI 队友 Mod",
-        lore: "比如你说「帮我买 20 个防风草种子」，她会先看当前存档里皮埃尔的店开没开门、金币够不够，校验通过才真正动手。",
-        highlights: [
-          "读取真实世界状态：C# Mod 实时采集农场作物、动物、机器、箱子与商店状态交给 Python 后端，避免模型脱离存档胡乱答应。",
-          "前置条件校验与重试：每个动作执行前都会核对存档条件；不满足时把原因交回模型重试一次，仍不通过就清楚说明原因并跳过。",
-          "日常农活与出门随行：支持自动照料农作物与动物、按白名单给机器补料、海钓增益以及下矿战斗护航。"
-        ],
-        primaryLabel: "✦ 下载 v1.0.0 正式版",
-        primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
-        secondaryLabel: "◈ 查看 GitHub 仓库",
-        secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
-      },
-      en: {
-        name: "FarmGuard",
-        job: "Stardew AI Mod",
-        brief: "Save-Grounded Stardew Companion",
-        tagline: "Save-State Verified LLM Co-Op Companion Mod for Stardew Valley 1.6",
-        lore: "Ask her to buy 20 parsnip seeds and she checks your actual save file first—whether Pierre's shop is open and whether you have enough gold—before acting.",
-        highlights: [
-          "Real Save-State Extraction: C# SMAPI mod sends live snapshots of crops, animals, chests, machines, and stores to a local Python planning backend.",
-          "Precondition Checks & Retry: Verifies every planned action against game state, feeding failure reasons back for one retry instead of hallucinating results.",
-          "Autonomous Farm Work & Escort: Helps tend crops and livestock, refills machines via configurable rules, grants fishing buffs, and escorts you in the mines."
-        ],
-        primaryLabel: "✦ Download v1.0.0 Release",
-        primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
-        secondaryLabel: "◈ View GitHub Repository",
-        secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
-      }
-    },
-    {
       id: "gpt-assistant",
       repo: "GPT-Assistant",
       portrait: "assets/crest-dragon.jpg?v=2",
       lang: "Swift",
-      realm: "macOS Native (60fps)",
+      realm: "macOS (Apple Silicon)",
       defaultVersion: "3 Editions",
       defaultStars: "Scoped MIT",
-      tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor", "60fps"],
+      tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor"],
       previews: [
         {
           src: "assets/previews/gpt-action.gif",
@@ -338,32 +338,32 @@
         name: "GPT-Assistant",
         job: "macOS 桌面伴侣",
         brief: "跟随 Codex 状态的小龙娘桌宠",
-        tagline: "跟随 Codex 工作状态实时互动的 macOS 60fps 原生桌面伴侣",
+        tagline: "跟随 Codex 工作状态切换动作的 macOS 桌宠",
         lore: "跑任务时持续认真敲键盘，停下来等你确认时托腮抬眼看着你，闲着的时候偶尔眨眼走动。",
         highlights: [
           "工作状态联动：自动感知本机 Codex 任务进度，把「执行中 / 等待回答 / 空闲待机」自然映射到桌面角色的动作节奏上。",
           "三套版本 × 30 组动作：提供原版、舰装版与 Q 版三个独立应用，均按 Retina 2× 物理像素导出高清图集并做部件级贴图去重。",
-          "稳定 60 帧低占用：基于 Core Animation 分层驱动，实测窗口刷新中位间隔 16.67ms 零丢帧，舰装版常驻内存约 108 MiB。"
+          "原版与舰装版的动画目标为 60 fps，Q 版使用逐帧精灵图。隐藏桌宠或屏幕休眠时会暂停动画。"
         ],
         primaryLabel: "✦ 前往仓库获取应用",
         primaryUrl: "https://github.com/PoetHeart/GPT-Assistant",
-        secondaryLabel: "◈ 查看图集工具与实测说明",
+        secondaryLabel: "◈ 查看安装与动画说明",
         secondaryUrl: "https://github.com/PoetHeart/GPT-Assistant#readme"
       },
       en: {
         name: "GPT-Assistant",
         job: "Desktop Companion",
         brief: "Codex-Synced macOS Companion",
-        tagline: "60fps Native macOS Dragon-Maiden Desktop Pet Synced with Codex Status",
+        tagline: "A macOS desktop pet that responds to Codex activity",
         lore: "Types away while tasks are running, rests her chin and looks up when waiting for your answer, and blinks or wanders quietly while idle.",
         highlights: [
           "Live Task Sync: Monitors local Codex state and maps active work, input-waiting, and idle moments into natural character animations.",
           "Three Editions × 30 Animations: Includes Original, Fleet, and Chibi Q standalone apps built on deduplicated 2× Retina sprite atlases.",
-          "Smooth 60fps Core Animation: Measured 16.67ms median frame interval with zero dropped frames and ~108–157 MiB memory footprint."
+          "The Original and Fleet editions target 60 fps. The Chibi edition uses timed sprite frames. Animations pause when the pet is hidden or the display sleeps."
         ],
         primaryLabel: "✦ Open GitHub Repository",
         primaryUrl: "https://github.com/PoetHeart/GPT-Assistant",
-        secondaryLabel: "◈ Read Benchmarks & Details",
+        secondaryLabel: "◈ Setup & Animation Guide",
         secondaryUrl: "https://github.com/PoetHeart/GPT-Assistant#readme"
       }
     },
@@ -552,7 +552,7 @@
   function renderTome() {
     const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
     const copy = project[currentLang];
-    const meta = liveMeta[project.repo] || {};
+    const meta = liveMeta[project.repo] ??= {};
 
     document.getElementById("tome-portrait").src = project.portrait;
     document.getElementById("tome-portrait").alt = copy.name;
@@ -564,6 +564,10 @@
     document.getElementById("stat-lang-val").textContent = project.lang;
     document.getElementById("stat-realm-val").textContent = project.realm;
     document.getElementById("stat-ver-val").textContent = meta.version || project.defaultVersion;
+    if (copy.primaryUrl.endsWith("/releases/latest") && !meta.releaseRequested) {
+      meta.releaseRequested = true;
+      loadLatestRelease(project, meta);
+    }
     document.getElementById("stat-stars-val").textContent =
       typeof meta.stars === "number" && meta.stars > 0
         ? `${project.defaultStars} · ★ ${meta.stars}`
@@ -599,7 +603,7 @@
         const sc = s[currentLang];
         const isAct = idx === activePreviewIdx;
         const gifBadge = s.isGif ? '<span class="preview-gif-pill">GIF</span>' : "";
-        return `<button type="button" class="preview-tab ${isAct ? "is-active" : ""}" data-pidx="${idx}" aria-selected="${isAct}">${gifBadge}<span>${sc.tab}</span></button>`;
+        return `<button type="button" class="preview-tab ${isAct ? "is-active" : ""}" data-pidx="${idx}" aria-pressed="${isAct}">${gifBadge}<span>${sc.tab}</span></button>`;
       })
       .join("");
 
@@ -652,7 +656,7 @@
       if (tomeEl) {
         const rect = tomeEl.getBoundingClientRect();
         if (rect.top > window.innerHeight * 0.78 || rect.bottom < 120) {
-          tomeEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          tomeEl.scrollIntoView({ block: "start" });
         }
       }
     }
@@ -664,6 +668,23 @@
     renderCrests();
     renderTome();
   });
+
+  // Fetch once per viewed project. Never replace a different project's version
+  // if the visitor switched cards while the request was in flight.
+  async function loadLatestRelease(project, meta) {
+    try {
+      const response = await fetch(`https://api.github.com/repos/PoetHeart/${project.repo}/releases/latest`);
+      if (!response.ok) return;
+      const { tag_name } = await response.json();
+      if (typeof tag_name !== "string" || !tag_name.trim()) return;
+      meta.version = tag_name.trim();
+      if (activeId === project.id) {
+        document.getElementById("stat-ver-val").textContent = meta.version;
+      }
+    } catch {
+      // The last known release and the direct GitHub download link still work.
+    }
+  }
 
   async function hydrateFromGitHub() {
     try {
@@ -690,7 +711,7 @@
       renderTome();
       setTimeout(() => {
         const el = document.getElementById("chronicle-tome");
-        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+        if (el) el.scrollIntoView({ block: "start" });
       }, 150);
     }
   }

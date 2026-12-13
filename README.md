@@ -1,15 +1,17 @@
-# Evan Wei (@PoetHeart) — 旅途与作品手记
+# Alec (@PoetHeart) · 旅途与作品手记
 
-👉 **个人主页**：[**https://poetheart.github.io**](https://poetheart.github.io)
+[**打开作品站 · Portfolio**](https://poetheart.github.io/)　·　[GitHub](https://github.com/PoetHeart)
 
-这里放着一路做出来的几样东西：顺手的 Mac 桌面工具、陪你种地下矿的游戏伙伴，还有日常通勤用的小网页。
+I build native macOS apps in Swift and AI teammates in Python and C#. This bilingual portfolio includes interface previews, animations, source code and downloads.
 
-- [**Transter**](https://poetheart.github.io/#transter) — macOS 菜单栏实时屏幕与系统音频翻译工具（[仓库](https://github.com/PoetHeart/transter) · [下载 DMG](https://github.com/PoetHeart/transter/releases/latest)）
-- [**MacIsland**](https://poetheart.github.io/#macisland) — macOS 顶部窗口分屏与原生连接状态面板（[仓库](https://github.com/PoetHeart/MacIsland) · [下载 DMG](https://github.com/PoetHeart/MacIsland/releases/latest)）
-- [**FarmGuard**](https://poetheart.github.io/#farmguard) — 《星露谷物语 1.6》真实存档状态校验 AI 队友 Mod（[仓库](https://github.com/PoetHeart/farmguard-stardew)）
-- [**GPT-Assistant**](https://poetheart.github.io/#gpt-assistant) — 跟随 Codex 工作状态的 macOS 原生 60fps 小龙娘桌宠（[仓库](https://github.com/PoetHeart/GPT-Assistant)）
-- [**501busweb**](https://poetheart.github.io/501busweb/) — 香港城巴 B3A 往深圳湾口岸实时到站看板（[仓库](https://github.com/PoetHeart/501busweb)）
+## 旅途作品录 · Selected Works
 
----
+- [**Transter**](https://poetheart.github.io/#transter) — 悬停查词、屏幕选区翻译和系统音频双语字幕。[源码](https://github.com/PoetHeart/transter) · [下载 DMG](https://github.com/PoetHeart/transter/releases/latest)
+- [**FarmGuard**](https://poetheart.github.io/#farmguard) — 《星露谷物语》AI 队友，执行前根据当前存档核对行动条件。[源码](https://github.com/PoetHeart/farmguard-stardew) · [下载 ZIP](https://github.com/PoetHeart/farmguard-stardew/releases/latest)
+- [**MacIsland**](https://poetheart.github.io/#macisland) — 在 Mac 屏幕顶部整理窗口，从菜单栏管理无线连接。[源码](https://github.com/PoetHeart/MacIsland) · [下载 DMG](https://github.com/PoetHeart/MacIsland/releases/latest)
+- [**GPT-Assistant**](https://poetheart.github.io/#gpt-assistant) — 根据 Codex 工作状态切换动作的 macOS 桌宠。[源码与应用](https://github.com/PoetHeart/GPT-Assistant)
+- [**501busweb**](https://poetheart.github.io/501busweb/) — 香港城巴 B3A 往深圳湾口岸实时到站看板。[源码](https://github.com/PoetHeart/501busweb)
 
-**[Evan Wei](https://github.com/PoetHeart)** · [MIT License](LICENSE)
+作品站运行于 GitHub Pages。打开有发行版的项目时，网站会从 GitHub Releases 读取版本号。请求失败时会显示最近记录的版本，下载链接仍指向最新正式版。
+
+[MIT License](LICENSE)

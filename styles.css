@@ -597,6 +597,7 @@ body {
    SECTION III — TRAVELER'S CHRONICLE DETAIL TOME (Selected Project Portal)
    ========================================================================== */
 .chronicle-tome-wrap {
+  scroll-margin-top: 5rem;
   margin-top: 3.1rem;
   position: relative;
   background:
@@ -656,6 +657,7 @@ body {
 }
 
 .stat-val {
+  overflow-wrap: anywhere;
   font-family: var(--font-display);
   font-size: 0.9rem;
   font-weight: 600;
@@ -1069,16 +1071,76 @@ body {
   }
 
   .tome-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
   }
 
   .tome-portrait-card {
-    max-width: 240px;
-    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 24% minmax(0, 1fr);
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .tome-stats-list {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stat-val {
+    font-size: 0.8rem;
+  }
+
+  .tome-actions .octo-btn {
+    width: 100%;
+    text-align: center;
+    padding-inline: 1.15rem;
+    letter-spacing: 0.035em;
   }
 
   .waystone-cards {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .atlas-section {
+    padding-inline: 1rem;
+  }
+
+  .hero-manifesto {
+    font-size: 1.08rem;
+  }
+
+  .hero-cta-group {
+    gap: 0.7rem;
+  }
+
+  .hero-cta-group .octo-btn {
+    width: 100%;
+    padding-inline: 1rem;
+  }
+
+  .crest-grid {
+    gap: 2rem 1rem;
+  }
+
+  .hex-nameplate {
+    padding-inline: 0.5rem;
+    gap: 0.2rem;
+  }
+
+  .hex-nameplate-label {
+    font-size: 0.92rem;
+    letter-spacing: 0.02em;
+  }
+
+  .crest-job-ribbon {
+    padding-inline: 0.35rem;
+    letter-spacing: 0;
   }
 }
 
