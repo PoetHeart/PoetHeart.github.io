@@ -11,25 +11,12 @@
   <meta property="og:url" content="https://poetheart.github.io/" />
   <meta property="og:image" content="https://poetheart.github.io/assets/skyrail-dawn.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316120e'/%3E%3Cpolygon points='32,6 58,32 32,58 6,32' fill='%231f1913' stroke='%23d6af63' stroke-width='3'/%3E%3Ctext x='32' y='38' text-anchor='middle' fill='%23f3dfb2' font-family='Georgia,serif' font-weight='bold' font-size='19'%3EA%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23ffda20' d='M0 0h40v32l-8 8H0Z'/%3E%3Cpath fill='%23121a18' fill-rule='evenodd' d='M4 32 19 8h11l4 24h-9l-.3-4h-9L13 32Zm15-10h5l-.7-7Z'/%3E%3C/svg%3E" />
   <meta property="og:image:alt" content="晨光照亮云海和山城上空的金色法阵，黄色列车驶过高架桥 · A yellow train crosses the clouds at sunrise beneath a golden ring above the mountain city" />
   <link rel="preload" as="image" href="assets/skyrail-dawn.jpg" fetchpriority="high" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&amp;family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Noto+Serif+SC:wght@500;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=skyrail-dawn-1" />
+  <link rel="stylesheet" href="styles.css?v=field-2" />
 </head>
 <body>
-  <!-- Shared SVG definitions -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <defs>
-      <radialGradient id="vignette-overlay" cx="50%" cy="45%" r="65%">
-        <stop offset="55%" stop-color="#000000" stop-opacity="0" />
-        <stop offset="100%" stop-color="#0e0a06" stop-opacity="0.92" />
-      </radialGradient>
-    </defs>
-  </svg>
-
   <!-- Top Navigation -->
   <header class="top-nav">
     <a href="#top" class="brand-sigil">
@@ -93,34 +80,39 @@
       </div>
     </section>
 
-    <!-- SECTION II: Continent Map & Five Baroque Shield Crests -->
-    <section id="atlas" class="atlas-section">
-      <div class="atlas-map-bg"></div>
-      <div class="atlas-vignette"></div>
-
+    <!-- Project index and selected project -->
+    <section id="atlas" class="atlas-section" aria-labelledby="works-title">
       <div class="atlas-inner">
         <div class="section-heading">
-          <div class="section-eyebrow" data-i18n="atlasEyebrow">SELECTED WORKS · 作品图鉴</div>
-          <h2 class="section-title" data-i18n="atlasTitle">旅途作品录</h2>
-          <p class="section-subtitle" data-i18n="atlasSub">点击任意纹章卡片，查看项目详情、最新版本与下载链接</p>
+          <div>
+            <div class="section-eyebrow" lang="en" data-i18n="atlasEyebrow">SELECTED WORKS</div>
+            <h2 id="works-title" class="section-title" data-i18n="atlasTitle">作品图鉴</h2>
+          </div>
+          <div class="atlas-route" aria-hidden="true">
+            <svg viewBox="0 0 600 66" preserveAspectRatio="none">
+              <path class="rail-bed" d="M0 51H142L186 7H336L373 44H503L534 13H600"/>
+              <path class="rail" d="M0 51H142L186 7H336L373 44H503L534 13H600"/>
+            </svg>
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <p class="section-subtitle" data-i18n="atlasSub">选择项目，查看预览、版本与下载</p>
         </div>
-
-        <div class="atlas-route" aria-hidden="true">
-          <svg viewBox="0 0 1000 80" preserveAspectRatio="none">
-            <path d="M18 61 C178 70 168 4 298 24 S431 72 505 49 S650 3 714 29 S873 71 981 16"/>
-            <g transform="translate(505,49)">
-              <path d="M-11 0L-3 -3L0 -13L3 -3L11 0L3 3L0 13L-3 3Z"/>
-            </g>
-          </svg>
-        </div>
-        <div id="crest-grid" class="crest-grid" role="group" aria-label="Projects"></div>
+        <div id="crest-grid" class="crest-grid" role="group" aria-labelledby="works-title"></div>
 
         <!-- Interactive Project Detail Stage -->
-        <article id="chronicle-tome" class="chronicle-tome-wrap" aria-live="polite">
+        <article id="chronicle-tome" class="chronicle-tome-wrap" aria-live="polite" aria-labelledby="tome-title">
+          <div class="project-bar">
+            <div class="section-eyebrow" lang="en">Project File</div>
+            <div class="project-switch">
+              <span id="project-position"></span>
+              <button type="button" id="prev-project" aria-label="上一个项目"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg></button>
+              <button type="button" id="next-project" aria-label="下一个项目"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></button>
+            </div>
+          </div>
           <div class="tome-grid">
             <div class="tome-left">
               <div class="tome-portrait-card">
-                <img id="tome-portrait" src="assets/crest-transter.jpg?v=2" alt="Transter" />
+                <img id="tome-portrait" src="assets/field/transter.jpg" alt="" width="800" height="800" />
                 <ul class="tome-stats-list">
                   <li>
                     <span class="stat-key" data-i18n="statLang">技术栈</span>
@@ -148,14 +140,14 @@
               </div>
               <h3 id="tome-title" class="tome-title">Transter</h3>
               <p id="tome-tagline" class="tome-tagline">macOS 菜单栏实时屏幕与系统音频双语翻译工具</p>
-              <blockquote id="tome-lore" class="tome-lore-quote"></blockquote>
+              <p id="tome-lore" class="tome-description"></p>
 
               <ul id="tome-highlights" class="tome-highlights"></ul>
               <div id="tome-tags" class="tome-tags"></div>
 
               <div class="tome-actions">
-                <a id="tome-primary-btn" href="https://github.com/PoetHeart/transter/releases/latest" target="_blank" rel="noopener" class="octo-btn octo-btn-gold">✦ 下载 Mac 安装包 (.dmg)</a>
-                <a id="tome-secondary-btn" href="https://github.com/PoetHeart/transter" target="_blank" rel="noopener" class="octo-btn octo-btn-dark">◈ 查看 GitHub 仓库</a>
+                <a id="tome-primary-btn" href="https://github.com/PoetHeart/transter/releases/latest" target="_blank" rel="noopener" class="project-action"><span>下载 Mac 安装包 (.dmg)</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v13m-6-6 6 6 6-6M3 15v6h18v-6"/></svg><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                <a id="tome-secondary-btn" href="https://github.com/PoetHeart/transter" target="_blank" rel="noopener" class="project-action"><span>查看 GitHub 仓库</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
               </div>
             </div>
           </div>
@@ -163,17 +155,14 @@
           <!-- Illustrated demos and original project materials -->
           <div id="gallery" class="app-preview-box">
             <div class="app-preview-bar">
-              <div class="app-preview-heading">
-                <span class="preview-diamond"></span>
-                <span data-i18n="previewSectionTitle">项目预览 · PREVIEW</span>
-              </div>
-              <div id="preview-tabs" class="preview-tabs" role="group" aria-label="App Previews"></div>
+              <h4 class="app-preview-heading" id="gallery-title" data-i18n="previewSectionTitle">项目预览</h4>
+              <div id="preview-tabs" class="preview-tabs" role="group" aria-labelledby="gallery-title"></div>
             </div>
 
             <figure class="preview-stage-wrap">
               <button type="button" id="preview-zoom-trigger" class="preview-stage-btn" aria-label="Enlarge preview">
-                <img id="preview-stage-img" src="assets/previews/plates/transter.svg" alt="Transter 悬停查词及双语字幕示意" loading="lazy" />
-                <span class="preview-zoom-hint" data-i18n="previewZoomHint">点击放大</span>
+                <img id="preview-stage-img" src="assets/previews/plates/transter.svg?v=field-2" alt="Transter 悬停查词及双语字幕示意" loading="lazy" />
+                <span class="preview-zoom-hint"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg><span data-i18n="previewZoomHint">点击放大</span></span>
               </button>
               <figcaption id="preview-caption" class="preview-caption"></figcaption>
             </figure>
@@ -186,8 +175,10 @@
     <section id="waystones" class="waystone-section">
       <div class="waystone-inner">
         <div class="section-heading">
-          <div class="section-eyebrow" data-i18n="waystoneEyebrow">QUICK ACCESS · 快捷入口</div>
-          <h2 class="section-title" data-i18n="waystoneTitle">常用下载与主页</h2>
+          <div>
+            <div class="section-eyebrow" lang="en" data-i18n="waystoneEyebrow">QUICK ACCESS</div>
+            <h2 class="section-title" data-i18n="waystoneTitle">下载与主页</h2>
+          </div>
           <p class="section-subtitle" data-i18n="waystoneSub">直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码</p>
         </div>
 
@@ -198,7 +189,7 @@
               <h3 data-i18n="ws1Title">下载 Transter 实时翻译</h3>
               <p data-i18n="ws1Desc">悬停查词，按 ⌘⇧T 翻译屏幕选区，或把系统音频实时转成双语字幕。</p>
             </div>
-            <span class="waystone-go" data-i18n="ws1Go">前往 Releases 下载 →</span>
+            <span class="waystone-go"><span data-i18n="ws1Go">前往 Releases 下载</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
           </a>
 
           <a href="https://github.com/PoetHeart/MacIsland/releases/latest" target="_blank" rel="noopener" class="waystone-card">
@@ -207,7 +198,7 @@
               <h3 data-i18n="ws2Title">下载 MacIsland 灵动岛分屏</h3>
               <p data-i18n="ws2Desc">拖动窗口到屏幕顶部即刻预览分屏，菜单栏一个图标查看电量、Wi-Fi 与音量。</p>
             </div>
-            <span class="waystone-go" data-i18n="ws2Go">前往 Releases 下载 →</span>
+            <span class="waystone-go"><span data-i18n="ws2Go">前往 Releases 下载</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
           </a>
 
           <a href="https://github.com/PoetHeart" target="_blank" rel="noopener" class="waystone-card">
@@ -216,29 +207,33 @@
               <h3 data-i18n="ws3Title">前往 Alec 的 GitHub 主页</h3>
               <p data-i18n="ws3Desc">浏览全部开源仓库源码、版本更新记录，或通过 Issues 反馈使用问题。</p>
             </div>
-            <span class="waystone-go" data-i18n="ws3Go">打开 github.com/PoetHeart →</span>
+            <span class="waystone-go"><span data-i18n="ws3Go">打开 github.com/PoetHeart</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></span>
           </a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="guild-footer">
-    <p>
-      <span data-i18n="footerText">Alec (@PoetHeart) · 独立开发者 · macOS 应用与 AI 智能体</span>
-      <br />
-      <a href="https://github.com/PoetHeart">GitHub</a> &nbsp;·&nbsp;
-      <a href="https://github.com/PoetHeart/transter">Transter</a> &nbsp;·&nbsp;
-      <a href="https://github.com/PoetHeart/farmguard-stardew">FarmGuard</a> &nbsp;·&nbsp;
-      <a href="https://github.com/PoetHeart/MacIsland">MacIsland</a> &nbsp;·&nbsp;
-      <a href="https://github.com/PoetHeart/GPT-Assistant">GPT-Assistant</a> &nbsp;·&nbsp;
-      <a href="https://poetheart.github.io/501busweb/">501busweb</a>
-    </p>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p data-i18n="footerText">Alec (@PoetHeart) · 独立开发者 · macOS 应用与 AI 智能体</p>
+        <nav class="footer-links">
+          <a href="https://github.com/PoetHeart">GitHub</a>
+          <a href="https://github.com/PoetHeart/transter">Transter</a>
+          <a href="https://github.com/PoetHeart/farmguard-stardew">FarmGuard</a>
+          <a href="https://github.com/PoetHeart/MacIsland">MacIsland</a>
+          <a href="https://github.com/PoetHeart/GPT-Assistant">GPT-Assistant</a>
+          <a href="https://poetheart.github.io/501busweb/">501busweb</a>
+        </nav>
+      </div>
+      <a href="#top" class="back-top"><span data-i18n="backTop">返回顶部</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
+    </div>
   </footer>
 
   <!-- Fullscreen Lightbox Modal for High-Res UI & GIF Inspection -->
   <div id="preview-lightbox" class="preview-lightbox" hidden role="dialog" aria-modal="true" aria-label="App Preview Lightbox">
-    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close">✕</button>
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 4l16 16M4 20 20 4"/></svg></button>
     <div class="lightbox-content">
       <img id="lightbox-img" alt="" />
       <p id="lightbox-caption" class="lightbox-caption"></p>
@@ -246,6 +241,6 @@
   </div>
 
   <script src="atmosphere.js?v=skyrail-dawn-1"></script>
-  <script src="app.js?v=skyrail-dawn-1"></script>
+  <script src="app.js?v=field-2"></script>
 </body>
 </html>

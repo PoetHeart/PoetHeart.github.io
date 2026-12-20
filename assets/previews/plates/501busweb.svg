@@ -2,9 +2,7 @@
 <title id="title">501busweb · B3A    /    到站预报</title><desc id="desc">Illustrative arrival times only. The real board shows the next three Citybus B3A arrivals toward Shenzhen Bay Port.</desc>
 
 <defs>
- <clipPath id="panel"><rect x="20" y="78" width="1112" height="478" rx="11"/></clipPath>
- <linearGradient id="surface" x2=".45" y2="1"><stop stop-color="#263b54"/><stop offset="1" stop-color="#101c2d"/></linearGradient>
- <linearGradient id="foil"><stop stop-color="#9c753c"/><stop offset=".3" stop-color="#f0d9a1"/><stop offset=".68" stop-color="#b89550"/><stop offset="1" stop-color="#efd8a1"/></linearGradient>
+ <clipPath id="panel"><rect x="20" y="78" width="1112" height="478"/></clipPath>
  <filter id="shadow" x="-35%" y="-50%" width="180%" height="210%"><feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#09142c" flood-opacity=".35"/></filter>
  <g id="cursor"><path d="M0 0L1 41L11 31L18 47L26 43L19 28L34 28Z" fill="#101924" stroke="white" stroke-width="3" stroke-linejoin="round"/></g>
  <g id="dots"><circle r="6.5" fill="#f9685f"/><circle cx="22" r="6.5" fill="#f4bc48"/><circle cx="44" r="6.5" fill="#51c56f"/></g>
@@ -14,8 +12,6 @@
 </defs>
 <style>
  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",Arial,sans-serif}
- .serif{font-family:"Cormorant Garamond",Georgia,"Times New Roman","Songti SC","Noto Serif SC",serif}
- .display{font-family:Cinzel,Georgia,"Times New Roman",serif}
  .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
 
 .bus{animation:cross 12s linear infinite}
@@ -24,12 +20,18 @@
  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
  #still:target ~ g *{animation:none!important}
 </style>
-<rect id="still" width="1152" height="576" rx="21" fill="url(#surface)"/>
-<rect x="7" y="7" width="1138" height="562" rx="15" stroke="url(#foil)" stroke-width="1.8" fill="none"/>
-<text class="serif" x="37" y="54" font-size="26" letter-spacing="3.5" fill="#d8b974">05</text>
-<path d="M95 29V57" stroke="#b89550" stroke-width="1.6"/>
-<text x="120" y="55" class="display" font-size="35" letter-spacing="1" fill="#f3ebd8" font-weight="bold">501busweb</text>
-<text x="1115" y="52" font-size="22" text-anchor="end" font-weight="500" letter-spacing="2" fill="#e8d9b8">B3A    /    到站预报</text>
+<rect id="still" width="1152" height="576" fill="#f7f9ef"/>
+<rect x=".5" y=".5" width="1151" height="575" fill="none" stroke="#121a18" stroke-opacity=".22"/>
+<g fill="#121a18">
+  <g transform="translate(20 29)">
+    <rect width="56" height="20" fill="#ffda20"/>
+    <path d="M0 20 11.5 0h6L6 20Zm13 0L24.5 0h6L19 20Zm13 0L37.5 0h6L32 20Zm13 0L50.5 0H56L45 20Z"/>
+  </g>
+  <text class="mono" x="94" y="48" font-size="24" font-weight="600" letter-spacing="1">05</text>
+  <path d="M143 26V52" stroke="#121a18" stroke-opacity=".32"/>
+  <text x="162" y="51" font-size="35" font-weight="800">501busweb</text>
+  <text class="mono" x="1132" y="47" font-size="22" text-anchor="end" font-weight="600" letter-spacing="1.5">B3A    /    到站预报</text>
+</g>
 <g clip-path="url(#panel)">
 
 <rect width="1152" height="576" fill="url(#sky)"/>
@@ -56,5 +58,5 @@
  <text x="36" y="337" fill="#b6d2e4" font-size="23">示例数据   /   Sample times</text>
 </g>
 </g>
-<rect x="20" y="78" width="1112" height="478" rx="11" stroke="#ddbb79" stroke-width="1.6" fill="none"/>
+<rect x="20" y="78" width="1112" height="478" stroke="#121a18" stroke-opacity=".2" fill="none"/>
 </svg>

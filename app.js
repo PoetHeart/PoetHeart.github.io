@@ -15,30 +15,31 @@
         "我在香港岭南大学读硕士，平时用 Swift 做 Mac 应用，也用 Python 和 C# 开发游戏里的 AI 队友。读英文时，我让译文跟着鼠标走。下矿前，我把农场交给大肥鱼。",
       ctaAtlas: "浏览作品图鉴",
       ctaGithub: "GitHub 主页",
-      atlasEyebrow: "SELECTED WORKS · 作品图鉴",
-      atlasTitle: "旅途作品录",
-      atlasSub: "点击任意纹章卡片，查看项目详情、最新版本与下载链接",
+      atlasEyebrow: "SELECTED WORKS",
+      atlasTitle: "作品图鉴",
+      atlasSub: "选择项目，查看预览、版本与下载",
       statLang: "技术栈",
       statRealm: "运行平台",
       statVersion: "版本",
       statStars: "开源协议",
-      previewSectionTitle: "项目预览 · PREVIEW",
+      previewSectionTitle: "项目预览",
       previewZoomHint: "点击放大",
-      waystoneEyebrow: "QUICK ACCESS · 快捷入口",
-      waystoneTitle: "常用下载与主页",
+      waystoneEyebrow: "QUICK ACCESS",
+      waystoneTitle: "下载与主页",
       waystoneSub: "直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码",
       ws1Sub: "MACOS APP · DMG",
       ws1Title: "下载 Transter 实时翻译",
       ws1Desc: "悬停查词，按 ⌘⇧T 翻译屏幕选区，或把系统音频实时转成双语字幕。",
-      ws1Go: "前往 Releases 下载 →",
+      ws1Go: "前往 Releases 下载",
       ws2Sub: "MACOS APP · DMG",
       ws2Title: "下载 MacIsland 灵动岛分屏",
       ws2Desc: "拖动窗口到屏幕顶部即刻预览分屏，菜单栏一个图标查看电量、Wi-Fi 与音量。",
-      ws2Go: "前往 Releases 下载 →",
+      ws2Go: "前往 Releases 下载",
       ws3Sub: "GITHUB PROFILE",
       ws3Title: "前往 Alec 的 GitHub 主页",
       ws3Desc: "浏览全部开源仓库源码、版本更新记录，或通过 Issues 反馈使用问题。",
-      ws3Go: "打开 github.com/PoetHeart →",
+      ws3Go: "打开 github.com/PoetHeart",
+      backTop: "返回顶部",
       footerText: "Alec (@PoetHeart) · 独立开发者 · macOS 应用与 AI 智能体"
     },
     en: {
@@ -54,30 +55,31 @@
         "I’m a master’s student at Lingnan University in Hong Kong. I build Mac apps in Swift and AI teammates in Python and C#. Two of my projects help me read English documents and keep my Stardew Valley farm running while I explore the mines.",
       ctaAtlas: "Browse Works",
       ctaGithub: "GitHub",
-      atlasEyebrow: "SELECTED WORKS · ARCHIVE",
-      atlasTitle: "Works Along the Way",
-      atlasSub: "Select any crest card to view project highlights, release version, and direct downloads",
+      atlasEyebrow: "PROJECT INDEX",
+      atlasTitle: "Selected Works",
+      atlasSub: "Select a project for previews, releases and downloads.",
       statLang: "Stack",
       statRealm: "Platform",
       statVersion: "Release",
       statStars: "License",
-      previewSectionTitle: "PROJECT PREVIEWS",
+      previewSectionTitle: "Project previews",
       previewZoomHint: "Click to enlarge",
-      waystoneEyebrow: "QUICK ACCESS · DOWNLOADS",
-      waystoneTitle: "Direct Downloads & GitHub",
+      waystoneEyebrow: "QUICK ACCESS",
+      waystoneTitle: "Downloads & GitHub",
       waystoneSub: "Grab the latest prebuilt Mac installers or browse full source code on GitHub",
       ws1Sub: "MACOS APP · DMG",
       ws1Title: "Download Transter for Mac",
       ws1Desc: "Look up words on hover, translate a screen region with ⌘⇧T, or watch a video with live bilingual subtitles.",
-      ws1Go: "Go to Releases →",
+      ws1Go: "Go to Releases",
       ws2Sub: "MACOS APP · DMG",
       ws2Title: "Download MacIsland for Mac",
       ws2Desc: "Drag windows to the top screen edge to snap with live preview, plus a 3-in-1 battery, Wi-Fi, and volume menu icon.",
-      ws2Go: "Go to Releases →",
+      ws2Go: "Go to Releases",
       ws3Sub: "GITHUB PROFILE",
       ws3Title: "Visit Alec on GitHub",
       ws3Desc: "Browse open-source repositories, release changelogs, and issue trackers.",
-      ws3Go: "Open github.com/PoetHeart →",
+      ws3Go: "Open github.com/PoetHeart",
+      backTop: "Back to top",
       footerText: "Alec (@PoetHeart) · Independent Developer · macOS & AI Agents"
     }
   };
@@ -86,7 +88,6 @@
     {
       id: "transter",
       repo: "transter",
-      portrait: "assets/crest-transter.jpg?v=2",
       lang: "Swift 6",
       realm: "macOS 15+ (arm64)",
       defaultVersion: "v1.2.0",
@@ -135,9 +136,9 @@
           "按 ⌘⇧T 框选屏幕区域，让译文覆盖原文或显示在旁边。画面不变时，应用会跳过重复识别。",
           "系统音频可实时转写成双语字幕。翻译支持 Apple 离线引擎、本地 Ollama 和兼容 OpenAI 的服务。"
         ],
-        primaryLabel: "✦ 下载 Mac 安装包 (.dmg)",
+        primaryLabel: "下载 Mac 安装包 (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/transter/releases/latest",
-        secondaryLabel: "◈ 查看 GitHub 仓库",
+        secondaryLabel: "查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/transter"
       },
       en: {
@@ -151,16 +152,15 @@
           "Press ⌘⇧T to translate a region in place or alongside the original text. Unchanged frames skip repeat recognition.",
           "Transcribe system audio into live bilingual subtitles. Choose Apple’s offline translator, a local Ollama model, or an OpenAI-compatible service."
         ],
-        primaryLabel: "✦ Download Mac Installer (.dmg)",
+        primaryLabel: "Download Mac Installer (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/transter/releases/latest",
-        secondaryLabel: "◈ View GitHub Repository",
+        secondaryLabel: "View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/transter"
       }
     },
     {
       id: "farmguard",
       repo: "farmguard-stardew",
-      portrait: "assets/crest-farmguard.jpg?v=2",
       lang: "C# & Python",
       realm: "Stardew 1.6 (SMAPI 4)",
       defaultVersion: "v1.0.0",
@@ -209,9 +209,9 @@
           "执行购买前，后端核对营业时间、种子目录和金币。检查失败时，模型可以根据原因重新规划一次，仍不通过就跳过该动作。",
           "日常农活与出门随行：支持自动照料农作物与动物、按白名单给机器补料、海钓增益以及下矿战斗护航。"
         ],
-        primaryLabel: "✦ 下载最新发行版 (.zip)",
+        primaryLabel: "下载最新发行版 (.zip)",
         primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
-        secondaryLabel: "◈ 查看 GitHub 仓库",
+        secondaryLabel: "查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
       },
       en: {
@@ -225,16 +225,15 @@
           "Before buying seeds, the service checks store hours, stock and available gold. The model gets one chance to revise an invalid action before it is skipped.",
           "Autonomous Farm Work & Escort: Helps tend crops and livestock, refills machines via configurable rules, grants fishing buffs, and escorts you in the mines."
         ],
-        primaryLabel: "✦ Download Latest ZIP",
+        primaryLabel: "Download Latest ZIP",
         primaryUrl: "https://github.com/PoetHeart/farmguard-stardew/releases/latest",
-        secondaryLabel: "◈ View GitHub Repository",
+        secondaryLabel: "View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/farmguard-stardew"
       }
     },
     {
       id: "macisland",
       repo: "MacIsland",
-      portrait: "assets/crest-macisland.jpg?v=2",
       lang: "Swift",
       realm: "macOS 14+ (Universal)",
       defaultVersion: "v0.7.0",
@@ -283,9 +282,9 @@
           "三合一动态状态图标：在菜单栏单个图标里同时呈现外圈电量弧线、中间 Wi-Fi 信号强度与底部音量亮点，自动适配深浅色菜单栏。",
           "原生连接控制面板：左键打开面板即可开关 Wi-Fi，或一键连接、断开已配对的蓝牙设备（断开鼠标和键盘前会先确认，防止误触）。"
         ],
-        primaryLabel: "✦ 下载 Mac 通用版 (.dmg)",
+        primaryLabel: "下载 Mac 通用版 (.dmg)",
         primaryUrl: "https://github.com/PoetHeart/MacIsland/releases/latest",
-        secondaryLabel: "◈ 查看 GitHub 仓库",
+        secondaryLabel: "查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/MacIsland"
       },
       en: {
@@ -299,16 +298,15 @@
           "3-in-1 Menu Bar Icon: Displays battery ring and charging state, Wi-Fi signal strength, and output volume dots in one adaptive icon.",
           "Native Connectivity Panel: Left-click to toggle Wi-Fi or connect/disconnect paired Bluetooth devices, with safety prompts before disconnecting active input devices."
         ],
-        primaryLabel: "✦ Download Universal DMG",
+        primaryLabel: "Download Universal DMG",
         primaryUrl: "https://github.com/PoetHeart/MacIsland/releases/latest",
-        secondaryLabel: "◈ View GitHub Repository",
+        secondaryLabel: "View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/MacIsland"
       }
     },
     {
       id: "gpt-assistant",
       repo: "GPT-Assistant",
-      portrait: "assets/crest-dragon.jpg?v=2",
       lang: "Swift",
       realm: "macOS (Apple Silicon)",
       defaultVersion: "3 Editions",
@@ -369,9 +367,9 @@
           "三套版本 × 30 组动作：提供原版、舰装版与 Q 版三个独立应用，均按 Retina 2× 物理像素导出高清图集并做部件级贴图去重。",
           "原版与舰装版的动画目标为 60 fps，Q 版使用逐帧精灵图。隐藏桌宠或屏幕休眠时会暂停动画。"
         ],
-        primaryLabel: "✦ 前往仓库获取应用",
+        primaryLabel: "前往仓库获取应用",
         primaryUrl: "https://github.com/PoetHeart/GPT-Assistant",
-        secondaryLabel: "◈ 查看安装与动画说明",
+        secondaryLabel: "查看安装与动画说明",
         secondaryUrl: "https://github.com/PoetHeart/GPT-Assistant#readme"
       },
       en: {
@@ -385,16 +383,15 @@
           "Three Editions × 30 Animations: Includes Original, Fleet, and Chibi Q standalone apps built on deduplicated 2× Retina sprite atlases.",
           "The Original and Fleet editions target 60 fps. The Chibi edition uses timed sprite frames. Animations pause when the pet is hidden or the display sleeps."
         ],
-        primaryLabel: "✦ Open GitHub Repository",
+        primaryLabel: "Open GitHub Repository",
         primaryUrl: "https://github.com/PoetHeart/GPT-Assistant",
-        secondaryLabel: "◈ Setup & Animation Guide",
+        secondaryLabel: "Setup & Animation Guide",
         secondaryUrl: "https://github.com/PoetHeart/GPT-Assistant#readme"
       }
     },
     {
       id: "501busweb",
       repo: "501busweb",
-      portrait: "assets/crest-harbor.jpg?v=2",
       lang: "JavaScript",
       realm: "Web Live App",
       defaultVersion: "Live Web",
@@ -443,9 +440,9 @@
           "顺手的通勤小细节：支持全线车站搜索、自动记住上次选过的上车站，并附带 Google 地图站牌位置一键跳转。",
           "手机与电脑即开即用：已部署在 GitHub Pages，出门前手机点开链接就能直接看班次。"
         ],
-        primaryLabel: "✦ 在线打开实时到站看板",
+        primaryLabel: "在线打开实时到站看板",
         primaryUrl: "https://poetheart.github.io/501busweb/",
-        secondaryLabel: "◈ 查看 GitHub 仓库",
+        secondaryLabel: "查看 GitHub 仓库",
         secondaryUrl: "https://github.com/PoetHeart/501busweb"
       },
       en: {
@@ -459,9 +456,9 @@
           "Practical Commuter Details: Full-route stop search, automatic last-selected stop memory, stale-data alerts, and Google Maps stop pin links.",
           "Instant Mobile & Desktop Access: Hosted on GitHub Pages so you can check upcoming buses right from your phone before heading out."
         ],
-        primaryLabel: "✦ Open Live ETA Board",
+        primaryLabel: "Open Live ETA Board",
         primaryUrl: "https://poetheart.github.io/501busweb/",
-        secondaryLabel: "◈ View GitHub Repository",
+        secondaryLabel: "View GitHub Repository",
         secondaryUrl: "https://github.com/PoetHeart/501busweb"
       }
     }
@@ -524,117 +521,42 @@
     observer.observe(route);
   }
 
-  /* Project shields on the atlas */
-  function buildShieldSVG(project, idx) {
-    const clipId = "shield-clip-" + idx;
-    const gradId = "brass-grad-" + idx;
-    const innerGradId = "inner-rim-" + idx;
-    const outerPath =
-      "M 110 6 " +
-      "C 134 6, 152 15, 166 26 " +
-      "C 178 19, 194 22, 206 34 " +
-      "C 202 52, 204 72, 212 90 " +
-      "L 212 192 " +
-      "C 204 208, 201 225, 205 240 " +
-      "C 188 249, 168 255, 148 263 " +
-      "C 132 269, 120 273, 110 276 " +
-      "C 100 273, 88 269, 72 263 " +
-      "C 52 255, 32 249, 15 240 " +
-      "C 19 225, 16 208, 8 192 " +
-      "L 8 90 " +
-      "C 16 72, 18 52, 14 34 " +
-      "C 26 22, 42 19, 54 26 " +
-      "C 68 15, 86 6, 110 6 Z";
+  const number = value => String(value).padStart(2, "0");
+  const cover = project => "assets/field/" + project.id + ".jpg";
+  const prev = document.getElementById("prev-project");
+  const next = document.getElementById("next-project");
+  const projectIndex = () => PROJECTS.findIndex(p => p.id === activeId);
 
-    const innerPath =
-      "M 110 15 " +
-      "C 131 15, 148 23, 161 33 " +
-      "C 172 28, 185 30, 196 40 " +
-      "C 193 56, 195 75, 202 92 " +
-      "L 202 189 " +
-      "C 195 205, 192 220, 195 233 " +
-      "C 180 241, 162 247, 144 254 " +
-      "C 129 260, 119 264, 110 267 " +
-      "C 101 264, 91 260, 76 254 " +
-      "C 58 247, 40 241, 25 233 " +
-      "C 28 220, 25 205, 18 189 " +
-      "L 18 92 " +
-      "C 25 75, 27 56, 24 40 " +
-      "C 35 30, 48 28, 59 33 " +
-      "C 72 23, 89 15, 110 15 Z";
-
-    return `
-      <svg class="crest-svg" viewBox="0 0 220 280" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <defs>
-          <linearGradient id="${gradId}" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stop-color="#f2deb0"/>
-            <stop offset="28%" stop-color="#b89047"/>
-            <stop offset="55%" stop-color="#e5c888"/>
-            <stop offset="82%" stop-color="#7c5b22"/>
-            <stop offset="100%" stop-color="#cfa75c"/>
-          </linearGradient>
-          <linearGradient id="${innerGradId}" x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stop-color="#3b2d1d"/>
-            <stop offset="50%" stop-color="#6e532b"/>
-            <stop offset="100%" stop-color="#271d12"/>
-          </linearGradient>
-          <linearGradient id="shine-${idx}">
-            <stop stop-color="#fff4d2" stop-opacity="0"/>
-            <stop offset=".58" stop-color="#fff4d2" stop-opacity=".42"/>
-            <stop offset="1" stop-color="#fff4d2" stop-opacity="0"/>
-          </linearGradient>
-          <clipPath id="${clipId}">
-            <path d="${innerPath}"/>
-          </clipPath>
-        </defs>
-        <path d="${outerPath}" fill="url(#${gradId})" stroke="#2a1e11" stroke-width="2.2"/>
-        <path d="${innerPath}" fill="#1b1510" stroke="url(#${innerGradId})" stroke-width="3"/>
-        <g clip-path="url(#${clipId})">
-          <image href="${project.portrait}" x="8" y="10" width="204" height="262" preserveAspectRatio="xMidYMid slice"/>
-          <rect x="8" y="10" width="204" height="262" fill="url(#vignette-overlay)" opacity="0.24"/>
-          <g class="glint">
-            <rect width="103" height="280" transform="skewX(-19)" fill="url(#shine-${idx})"/>
-          </g>
-        </g>
-        <path d="${innerPath}" fill="none" stroke="#f5e3b8" stroke-opacity="0.48" stroke-width="1.1"/>
-      </svg>
-    `;
+  function stepProject(offset) {
+    const index = (projectIndex() + PROJECTS.length + offset) % PROJECTS.length;
+    selectProject(PROJECTS[index].id);
   }
+  prev.addEventListener("click", () => stepProject(-1));
+  next.addEventListener("click", () => stepProject(1));
 
   function renderCrests() {
-    crestGridEl.innerHTML = PROJECTS.map((p, idx) => {
-      const copy = p[currentLang];
-      const isActive = p.id === activeId;
+    crestGridEl.innerHTML = PROJECTS.map((project, index) => {
+      const copy = project[currentLang];
       return `
-        <button
-          type="button"
-          class="crest-item ${isActive ? "is-active" : ""}"
-          data-project="${p.id}"
-          aria-pressed="${isActive}"
-        >
-          <div class="crest-shield-wrap">
-            <span class="crest-job-ribbon">${copy.job}</span>
-            ${buildShieldSVG(p, idx)}
-          </div>
-          <div class="hex-nameplate">
-            <svg class="hex-border-svg" viewBox="0 0 200 44" preserveAspectRatio="none" aria-hidden="true">
-              <polygon points="16,2 184,2 198,22 184,42 16,42 2,22"/>
-            </svg>
-            <span class="hex-nameplate-label">${copy.name}</span>
-            <span class="hex-caret">▾</span>
-          </div>
-          <span class="crest-brief">${copy.brief}</span>
+        <button type="button" class="crest-item" data-project="${project.id}"
+                aria-pressed="${project.id === activeId}" aria-controls="chronicle-tome">
+          <span class="cover">
+            <img src="${cover(project)}" alt="" width="800" height="800" loading="lazy" />
+            <span class="cover-no" aria-hidden="true">${number(index + 1)}</span>
+          </span>
+          <span class="cover-info">
+            <span class="cover-title">${copy.name} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M5 19h14V5"/></svg></span>
+            <span class="cover-brief">${copy.brief}</span>
+          </span>
         </button>
       `;
     }).join("");
-
-    crestGridEl.querySelectorAll(".crest-item").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const id = btn.getAttribute("data-project");
-        selectProject(id, true);
-      });
-    });
   }
+
+  crestGridEl.addEventListener("click", event => {
+    const button = event.target.closest("[data-project]");
+    if (button) selectProject(button.dataset.project);
+  });
 
   function renderLicense(project, meta) {
     document.getElementById("stat-stars-val").textContent =
@@ -648,8 +570,10 @@
     const copy = project[currentLang];
     const meta = liveMeta[project.repo] ??= {};
 
-    document.getElementById("tome-portrait").src = project.portrait;
-    document.getElementById("tome-portrait").alt = copy.name;
+    const index = projectIndex();
+    document.getElementById("project-position").textContent = number(index + 1) + " / " + number(PROJECTS.length);
+    route.querySelectorAll("i").forEach((node, i) => node.classList.toggle("selected", index === i));
+    document.getElementById("tome-portrait").src = cover(project);
     document.getElementById("tome-job").textContent = copy.job;
     document.getElementById("tome-title").textContent = copy.name;
     document.getElementById("tome-tagline").textContent = copy.tagline;
@@ -673,11 +597,12 @@
       .join("");
 
     const primaryBtn = document.getElementById("tome-primary-btn");
-    primaryBtn.textContent = copy.primaryLabel;
+    primaryBtn.querySelector("span").textContent = copy.primaryLabel;
+    primaryBtn.classList.toggle("download", copy.primaryUrl.endsWith("/releases/latest"));
     primaryBtn.href = copy.primaryUrl;
 
     const secondaryBtn = document.getElementById("tome-secondary-btn");
-    secondaryBtn.textContent = copy.secondaryLabel;
+    secondaryBtn.querySelector("span").textContent = copy.secondaryLabel;
     secondaryBtn.href = copy.secondaryUrl;
 
     renderPreviews(project);
@@ -689,7 +614,9 @@
   function showSlide(image, slide) {
     const still = isStill();
     // Separate the cache entries so the lightbox cannot inherit a running SVG.
-    const source = slide.src + (still && slide.illustrated ? "?view=static#still" : "");
+    const source = slide.illustrated
+      ? slide.src + "?v=field-2" + (still ? "&view=static#still" : "")
+      : slide.src;
     const key = source + (still && slide.isGif ? "#poster" : "");
     if (image.dataset.slide === key) return;
     image.dataset.slide = key;
@@ -751,6 +678,9 @@
 
   function applyStaticTranslations() {
     syncMotion();
+    prev.setAttribute("aria-label", currentLang === "zh" ? "上一个项目" : "Previous project");
+    next.setAttribute("aria-label", currentLang === "zh" ? "下一个项目" : "Next project");
+    document.getElementById("preview-lightbox").setAttribute("aria-label", I18N[currentLang].previewSectionTitle);
     const dict = I18N[currentLang];
     document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -761,7 +691,7 @@
     });
   }
 
-  function selectProject(id, scrollToDetails) {
+  function selectProject(id) {
     if (!PROJECTS.some((p) => p.id === id)) return;
     const changed = activeId !== id;
     if (changed) {
@@ -773,27 +703,18 @@
     }
     crestGridEl.querySelectorAll(".crest-item").forEach((button) => {
       const selected = button.dataset.project === activeId;
-      button.classList.toggle("is-active", selected);
       button.setAttribute("aria-pressed", String(selected));
     });
     renderTome();
     if (changed && !isStill()) {
       const pane = document.querySelector(".tome-right");
       pane.animate?.([
-        { opacity: .42, transform: "perspective(1100px) rotateY(-4deg) translateX(10px)", transformOrigin: "left" },
+        { opacity: .42, transform: "translateY(6px)", transformOrigin: "left" },
         { opacity: 1, transform: "none", transformOrigin: "left" }
-      ], { duration: 460, easing: "cubic-bezier(.22,.8,.25,1)" });
-      document.getElementById("tome-portrait").animate?.([{ opacity: .4 }, { opacity: 1 }], { duration: 420 });
+      ], { duration: 240, easing: "cubic-bezier(.22,.8,.25,1)" });
+      document.getElementById("tome-portrait").animate?.([{ opacity: .4 }, { opacity: 1 }], { duration: 270 });
     }
-    if (scrollToDetails) {
-      const tomeEl = document.getElementById("chronicle-tome");
-      if (tomeEl) {
-        const rect = tomeEl.getBoundingClientRect();
-        if (rect.top > window.innerHeight * 0.45 || rect.top < 60) {
-          tomeEl.scrollIntoView({ block: "start" });
-        }
-      }
-    }
+    document.getElementById("chronicle-tome").scrollIntoView({ block: "start" });
   }
 
   langBtnEl.addEventListener("click", () => {
