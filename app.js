@@ -615,7 +615,7 @@
     const still = isStill();
     // Separate the cache entries so the lightbox cannot inherit a running SVG.
     const source = slide.illustrated
-      ? slide.src + "?v=field-2" + (still ? "&view=static#still" : "")
+      ? slide.src + "?v=lime-1" + (still ? "&view=static#still" : "")
       : slide.src;
     const key = source + (still && slide.isGif ? "#poster" : "");
     if (image.dataset.slide === key) return;

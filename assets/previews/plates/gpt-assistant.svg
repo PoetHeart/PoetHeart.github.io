@@ -22,11 +22,11 @@
  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
  #still:target ~ g *{animation:none!important}
 </style>
-<rect id="still" width="1152" height="576" fill="#f7f9ef"/>
+<rect id="still" width="1152" height="576" fill="#f8faf5"/>
 <rect x=".5" y=".5" width="1151" height="575" fill="none" stroke="#121a18" stroke-opacity=".22"/>
 <g fill="#121a18">
   <g transform="translate(20 29)">
-    <rect width="56" height="20" fill="#ffda20"/>
+    <rect width="56" height="20" fill="#b8e344"/>
     <path d="M0 20 11.5 0h6L6 20Zm13 0L24.5 0h6L19 20Zm13 0L37.5 0h6L32 20Zm13 0L50.5 0H56L45 20Z"/>
   </g>
   <text class="mono" x="94" y="48" font-size="24" font-weight="600" letter-spacing="1">04</text>
