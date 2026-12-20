@@ -7,7 +7,7 @@
   --line: #121a183a;
   --accent: #b8e344;
   --fill: #c2e95d;
-  --sky: #dff2a6;
+  --sky: #fcfbf9;
   --wash: #eff6d9;
   --cut: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
   --gutter: 5.4vw;
@@ -92,7 +92,7 @@ main { padding-top: var(--nav-height); }
   align-items: center;
   min-height: max(360px, 42.5vw);
   padding: 3.4vw 5.4vw;
-  background: var(--paper);
+  background: var(--sky);
 }
 
 .hero-art-backdrop {
@@ -107,10 +107,7 @@ main { padding-top: var(--nav-height); }
   content: "";
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(109deg, color-mix(in srgb, var(--sky) 62%, var(--paper)) 0%, transparent 60%),
-    linear-gradient(90deg, var(--sky) 0%, color-mix(in srgb, var(--sky) 65%, transparent) 23%,
-      color-mix(in srgb, var(--paper) 65%, transparent) 39%, transparent 60%);
+  background: linear-gradient(90deg, #fffdfaf0, #fffdfaca 22%, #fffdfaa1 38%, transparent 57%);
 }
 
 /* Keep the sunrise visible through the light area behind the title. */
@@ -201,8 +198,8 @@ main { padding-top: var(--nav-height); }
   min-height: max(44px, 4.05vw);
   padding: .5rem 1.85vw;
   color: inherit;
-  background: #ffffff83;
-  border: 1px solid #28313759;
+  background: #ffffffdc;
+  border: 1px solid #121a1866;
   font-size: clamp(.93rem, 1.32vw, 1.35rem);
   font-weight: 600;
   letter-spacing: .06em;
@@ -226,6 +223,10 @@ main { padding-top: var(--nav-height); }
 .hero-action:first-child {
   clip-path: polygon(0 0,100% 0,100% 73%,calc(100% - 14px) 100%,0 100%);
 }
+
+.hero-github { gap: .65em; }
+.hero-github img { width: 1.2em; height: 1.2em; }
+.hero-github:is(:hover, :focus-visible) { background: #fff; border-color: var(--ink); }
 
 .hero-action:hover { box-shadow: inset 0 0 0 1px currentColor; }
 .hero-action:focus-visible { outline-offset: -6px; }
@@ -253,8 +254,7 @@ main { padding-top: var(--nav-height); }
   .hero-art-backdrop { background-position-x: 76%; }
   .hero-copy { max-width: 49vw; }
   .hero-art-backdrop::after {
-    background: linear-gradient(90deg, var(--sky), color-mix(in srgb, var(--sky) 86%, transparent) 29%,
-      color-mix(in srgb, var(--paper) 74%, transparent) 49%, transparent 66%);
+    background: linear-gradient(90deg, var(--sky), #fffdfada 29%, #fffdface 46%, transparent 66%);
   }
 }
 
@@ -268,7 +268,6 @@ main { padding-top: var(--nav-height); }
 @media (max-width: 780px) {
   .hero-realm {
     --picture-height: 47vw;
-    background: linear-gradient(180deg, var(--sky) var(--picture-height), var(--paper) 96%);
     padding: calc(var(--picture-height) + 3vw) 6vw 6vw;
     min-height: auto;
   }
@@ -286,6 +285,7 @@ main { padding-top: var(--nav-height); }
   .hero-epithet { font-size: clamp(.88rem, 3.7vw, 1.15rem); letter-spacing: normal; }
   .hero-cta-group { gap: 3vw; margin-top: 5vw; }
   .hero-action { gap: 2vw; padding-inline: 3vw; font-size: clamp(.8rem, 3.6vw, 1rem); }
+  .hero-github { gap: .48em; }
   .hero-action:first-child { --icon-width: 3.24em; gap: 1.3em; padding-right: 1em; }
   .hero-action svg { width: 1em; }
 }
