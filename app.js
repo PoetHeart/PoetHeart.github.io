@@ -491,7 +491,7 @@
     motionBtn.title = label;
     motionBtn.setAttribute("aria-label", label);
     document.querySelector(".hero-art-backdrop").setAttribute("aria-label",
-      currentLang === "zh" ? "金色法阵下的白色山城与高架列车" : "A mountain city of white towers and an elevated train beneath a golden magic circle");
+      currentLang === "zh" ? "晨光照亮云海和山城上空的金色法阵，黄色列车驶过高架桥" : "A yellow train crosses the clouds at sunrise beneath a golden ring above the mountain city");
     document.getElementById("preview-zoom-trigger").setAttribute("aria-label", currentLang === "zh" ? "放大预览" : "Enlarge preview");
     document.getElementById("lightbox-close").setAttribute("aria-label", currentLang === "zh" ? "关闭" : "Close");
     updateSky(paused);

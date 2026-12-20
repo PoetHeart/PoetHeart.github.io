@@ -45,7 +45,7 @@ main { padding-top: var(--nav-height); }
 .octo-btn:focus-visible { outline-offset: -6px; }
 .octo-btn-gold:focus-visible { outline-color: var(--ink-deep); }
 
-/* Cloudworks navigation and entry */
+/* Skyrail navigation and entry */
 .top-nav, .hero-realm {
   --paper: #f7f9ef;
   --accent: #ffda20;
@@ -110,7 +110,7 @@ main { padding-top: var(--nav-height); }
   isolation: isolate;
   display: grid;
   align-items: center;
-  min-height: max(480px, 42.5vw);
+  min-height: max(360px, 42.5vw);
   padding: 3.4vw 5.4vw;
   background: var(--paper);
 }
@@ -119,7 +119,7 @@ main { padding-top: var(--nav-height); }
   position: absolute;
   inset: 0;
   pointer-events: none;
-  background: url("assets/cloudworks.jpg") 76% top / cover no-repeat;
+  background: url("assets/skyrail-dawn.jpg") 62% top / cover no-repeat;
   z-index: -1;
 }
 
@@ -130,7 +130,14 @@ main { padding-top: var(--nav-height); }
   background: linear-gradient(90deg, #f7f9efeb, #f7f9efca 27%, #f7f9efa3 41%, transparent 59%);
 }
 
-#sky { display: block; width: 100%; height: 100%; }
+/* Keep the sunrise visible through the light area behind the title. */
+@media (min-width: 961px) {
+  .hero-art-backdrop::after {
+    mask-image: radial-gradient(ellipse 14% 10% at 27% 50%, transparent 10%, black 95%);
+  }
+}
+
+#sky { position: relative; z-index: 1; display: block; width: 100%; height: 100%; }
 .hero-copy { max-width: 46vw; }
 
 .chapter-rubric {
@@ -248,20 +255,27 @@ main { padding-top: var(--nav-height); }
 @media (max-width: 960px) {
   .top-nav { padding-inline: 3vw; }
   .nav-actions { gap: .8rem; }
-  .hero-realm { min-height: 420px; }
+  .hero-art-backdrop { background-position-x: 76%; }
   .hero-copy { max-width: 49vw; }
   .hero-art-backdrop::after {
     background: linear-gradient(90deg, var(--paper), #f7f9efdf 36%, #f7f9efaa 51%, transparent 66%);
   }
 }
 
+/* Keep the engine and ring in frame as the biography makes the hero taller. */
+@media (min-width: 781px) and (max-width: 1360px) {
+  .hero-realm:has(.hero-about[open]) .hero-art-backdrop {
+    background-position-x: 85%;
+  }
+}
+
 @media (max-width: 780px) {
   .hero-realm {
-    --picture-height: 50vw;
+    --picture-height: 47vw;
     padding: calc(var(--picture-height) + 3vw) 6vw 6vw;
     min-height: auto;
   }
-  .hero-art-backdrop { height: var(--picture-height); background-position: 88% top; }
+  .hero-art-backdrop { height: var(--picture-height); background-position: 83% top; }
   .hero-art-backdrop::after {
     background: linear-gradient(0deg, var(--paper), transparent 26%);
   }

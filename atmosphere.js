@@ -4,9 +4,9 @@ function startSky(canvas) {
   const context = canvas.getContext("2d");
   if (!context) return () => {};
 
-  const tau = 2 * Math.PI;
   const { sin, cos, min, max } = Math;
-  let width, height, scale, left;
+  const clamp = n => min(1, max(0, n));
+  let width, height, scale, left, density, alignment;
   let frameId = 0;
   let last = 0;
   let time = 0;
@@ -43,36 +43,70 @@ function startSky(canvas) {
       y + 7 * cos(time * .32 + phase), 620 * size, 132 * size);
   }
 
-  // Each bird banks into the arc. The outer feathers lag the shoulder and
-  // briefly level out during a glide. Nearer birds fly in a looser formation.
-  const flock = [[0,0,1.04],[34,-17,.86],[60,8,.66],[81,-22,.74],[103,-5,.51],[150,-15,.43]];
-  function birds(age, size, offset) {
-    const u = (age % 26) / 26;
-    const fade = min(1, u * 6, (1 - u) * 5);
-    for (const [i, [dx, dy, depth]] of flock.entries()) {
-      const t = age + i * .39;
-      const phase = t * (8.7 + i * .27);
-      const strength = min(1, max(0, 1.15 + sin(t * 1.25)));
-      const lift = .26 + .5 * sin(phase) * strength;
-      const tip = .17 + .73 * sin(phase - .62) * strength;
-      const x = 1200 - 520 * u + dx * size;
-      const y = 204 + offset + 67 * u - sin(tau * u) * 54 + dy + 7 * cos(t * .94);
-      context.save();
-      context.translate(x, y);
-      context.rotate(.17 * cos(tau * u) - .085);
-      const span = size * depth * 14;
-      context.scale(span, span);
-      context.fillStyle = "#27383c";
-      context.globalAlpha = fade * (.42 + .43 * depth);
-      context.beginPath();
-      context.moveTo(-1.1, -tip);
-      context.quadraticCurveTo(-.50, -lift - .17, 0, -.045);
-      context.quadraticCurveTo(.43, -lift - .18, 1.06, -tip);
-      context.quadraticCurveTo(.5, -lift + .04, .09, .115);
-      context.lineTo(-.04, .17);
-      context.quadraticCurveTo(-.48, -lift + .04, -1.1, -tip);
-      context.fill();
-      context.restore();
+  // Angular delay along the flight path, height, relative wingspan, wingbeat phase.
+  const near = [
+    [0, 0, 1, 1.92], [.205, -.044, .82, 4.85], [.357, .041, .64, 3.75],
+    [.505, -.035, .69, 2.65], [.694, .019, .59, 5.7], [.94, -.012, .47, .02]
+  ];
+  const far = [[0, 0, .47, 4.7], [.169, .035, .392, 2], [.328, -.006, .36, 1.55]];
+
+  // Wingtips lag behind the upstroke. As the bird banks, the far wing foreshortens.
+  function bird(x, y, size, roll, yaw, beat, power, alpha) {
+    const wrist = .26 + .26 * sin(beat) * power;
+    const tip = .16 + .56 * sin(beat - .63) * power;
+    context.save();
+    context.translate(x, y + .065 * size * power * sin(beat - .05));
+    context.rotate(roll);
+    context.scale(size, size);
+    context.globalAlpha = alpha;
+    context.beginPath();
+    const reach = 1 - .18 * tip * tip;
+    const left = -(1 - .17 * yaw) * reach;
+    const right = (1 + .17 * yaw) * reach;
+    context.moveTo(left, -tip);
+    context.quadraticCurveTo(.8 * left, -.45 * wrist - .55 * tip, .58 * left, -wrist);
+    context.bezierCurveTo(.38 * left, -wrist - .08, .22 * left, -wrist, -.04, -.01);
+    context.quadraticCurveTo(.025 * yaw, -.075, .04, -.01);
+    context.bezierCurveTo(.22 * right, -wrist, .38 * right, -wrist - .08, .58 * right, -wrist);
+    context.quadraticCurveTo(.8 * right, -.45 * wrist - .55 * tip, right, -tip);
+    context.bezierCurveTo(.81 * right, .10 - tip, .65 * right, .105 - wrist, .48 * right, .092 - wrist);
+    context.quadraticCurveTo(.25 * right, .12 - wrist, .055, .12);
+    context.lineTo(.04 - .045 * yaw, .15);
+    context.lineTo(-.04 - .045 * yaw, .15);
+    context.lineTo(-.055, .12);
+    context.quadraticCurveTo(.25 * left, .12 - wrist, .48 * left, .092 - wrist);
+    context.bezierCurveTo(.65 * left, .105 - wrist, .81 * left, .10 - tip, left, -tip);
+    context.closePath();
+    context.fill();
+    context.restore();
+  }
+
+  function birds() {
+    // Reserve the left side of the desktop sky for the heading.
+    const inset = width > 780 ? width * .14 : 0;
+    const airspace = width - 2 * inset;
+    const mobile = width > 780 ? 0 : clamp((840 - width) / 410);
+    const span = airspace * (.0137 + .0115 * mobile);
+    context.fillStyle = "#442c20";
+    for (const group of [far, near]) {
+      const close = group === near;
+      const turn = close ? 1.868 + time * .203 : 5.42 + time * .139;
+      for (const [delay, heightOffset, relative, seed] of group) {
+        const phi = turn - delay * (1 + .19 * mobile);
+        const local = time * (.49 + relative * .09) + seed;
+        const depth = .805 + .195 * sin(phi);
+        const x = (close ? .493 : .518) + ((close ? .16 : .167) + .121 * mobile) * cos(phi);
+        const y = (close ? .272 : .303) + .075 * sin(phi) + .04 * sin(2 * phi)
+          + heightOffset * depth + .012 * sin(local) - .012 * cos(local * .71);
+        // A short flapping bout gives way to a long glide. No shared metronome.
+        const burst = clamp(.6 + 1.5 * cos(.94 * time + seed * 1.19 - 2.1));
+        const power = .085 + .915 * burst * burst * (3 - 2 * burst);
+        const beat = seed + (10.8 - 2.24 * relative) * time + .29 * sin(local - seed);
+        const bank = .295 * cos(phi) + .113 * sin(local * 1.4) + .05 * sin(2 * phi);
+        const radius = span * relative * depth * (close ? 1 : .97);
+        bird(inset + airspace * x, height * y, radius, bank, -sin(phi), beat, power,
+          (close ? .65 + relative * .27 : .66) * (.63 + .37 * depth));
+      }
     }
   }
 
@@ -85,19 +119,23 @@ function startSky(canvas) {
     mist(445, 559, 1.1, 3, .55);
     mist(907, 648, 1.11, 6, .68);
     mist(516, 719, 1.32, 1, .55);
-    birds(time + 9, 1, 33);
-    birds(time + 21, .55, -36);
     context.restore();
+    birds();
   }
 
   function resize() {
-    width = canvas.clientWidth;
-    height = canvas.clientHeight;
+    const w = canvas.clientWidth;
+    const h = canvas.clientHeight;
     const dpr = min(1.75, window.devicePixelRatio || 1);
+    const position = parseFloat(getComputedStyle(canvas.parentElement).backgroundPositionX);
+    if (w === width && h === height && dpr === density && position === alignment) return;
+    width = w;
+    height = h;
+    density = dpr;
+    alignment = position;
     canvas.width = Math.round(width * dpr);
     canvas.height = Math.round(height * dpr);
     context.setTransform(dpr, 0, 0, dpr, 0, 0);
-    const alignment = parseFloat(getComputedStyle(canvas.parentElement).backgroundPositionX);
     scale = max(width / 2042, height / 770);
     left = (width - 2042 * scale) * alignment / 100;
     paint();
@@ -105,7 +143,7 @@ function startSky(canvas) {
 
   function tick(now) {
     const dt = now - last;
-    if (dt >= 1000 / 30 - .5) {
+    if (dt >= 1000 / 40 - .5) {
       time += min(dt, 90) / 1000;
       last = now;
       paint();
