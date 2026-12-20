@@ -1,4 +1,4 @@
-// The city remains a still illustration. Project the sky onto its 2:1 coordinate
+// The city remains a still illustration. Project the sky onto the artwork’s coordinate
 // system, including the crop chosen by each responsive layout.
 function startSky(canvas) {
   const context = canvas.getContext("2d");
@@ -26,9 +26,9 @@ function startSky(canvas) {
       const y = 166 + 20 * sin(17 * u + seed) + 19 * sin(i * 59);
       const r = 48 + 27 * (1 + cos(9 * i + seed));
       const light = brush.createRadialGradient(x, y, 0, x, y, r);
-      light.addColorStop(0, "rgba(255,249,226,.29)");
-      light.addColorStop(.55, "rgba(255,239,208,.13)");
-      light.addColorStop(1, "rgba(255,232,192,0)");
+      light.addColorStop(0, "rgba(247,252,255,.29)");
+      light.addColorStop(.55, "rgba(235,246,249,.13)");
+      light.addColorStop(1, "rgba(222,237,244,0)");
       brush.fillStyle = light;
       brush.globalAlpha = sin(u * Math.PI);
       brush.fillRect(x - r, y - r, r * 2, r * 2);
@@ -55,14 +55,14 @@ function startSky(canvas) {
       const strength = min(1, max(0, 1.15 + sin(t * 1.25)));
       const lift = .26 + .5 * sin(phase) * strength;
       const tip = .17 + .73 * sin(phase - .62) * strength;
-      const x = 1370 - 674 * u + dx * size;
-      const y = 184 + offset + 87 * u - sin(tau * u) * 54 + dy + 7 * cos(t * .94);
+      const x = 1200 - 520 * u + dx * size;
+      const y = 204 + offset + 67 * u - sin(tau * u) * 54 + dy + 7 * cos(t * .94);
       context.save();
       context.translate(x, y);
       context.rotate(.17 * cos(tau * u) - .085);
       const span = size * depth * 14;
       context.scale(span, span);
-      context.fillStyle = "#41302a";
+      context.fillStyle = "#27383c";
       context.globalAlpha = fade * (.42 + .43 * depth);
       context.beginPath();
       context.moveTo(-1.1, -tip);
@@ -98,8 +98,8 @@ function startSky(canvas) {
     canvas.height = Math.round(height * dpr);
     context.setTransform(dpr, 0, 0, dpr, 0, 0);
     const alignment = parseFloat(getComputedStyle(canvas.parentElement).backgroundPositionX);
-    scale = max(width / 1774, height / 887);
-    left = (width - 1774 * scale) * alignment / 100;
+    scale = max(width / 2042, height / 770);
+    left = (width - 2042 * scale) * alignment / 100;
     paint();
   }
 

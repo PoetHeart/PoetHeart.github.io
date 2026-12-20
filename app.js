@@ -9,11 +9,11 @@
       navWaystones: "快捷下载",
       navGithub: "GitHub",
       langBtn: "EN / 中文",
-      heroRubric: "FIELD NOTEBOOK · 旅途与作品手记",
-      heroEpithet: "独立开发者 · macOS 应用与 AI 智能体",
+      about: "关于我",
+      heroEpithet: "独立开发者\u00a0· macOS 应用与 AI 智能体",
       heroManifesto:
         "我在香港岭南大学读硕士，平时用 Swift 做 Mac 应用，也用 Python 和 C# 开发游戏里的 AI 队友。读英文时，我让译文跟着鼠标走。下矿前，我把农场交给大肥鱼。",
-      ctaAtlas: "✦ 浏览作品图鉴",
+      ctaAtlas: "浏览作品图鉴",
       ctaGithub: "GitHub 主页",
       atlasEyebrow: "SELECTED WORKS · 作品图鉴",
       atlasTitle: "旅途作品录",
@@ -48,11 +48,11 @@
       navWaystones: "Downloads",
       navGithub: "GitHub",
       langBtn: "中文 / EN",
-      heroRubric: "FIELD NOTEBOOK · SELECTED WORKS",
-      heroEpithet: "Independent Developer · macOS & AI Agents",
+      about: "About me",
+      heroEpithet: "Independent Developer\u00a0· macOS & AI Agents",
       heroManifesto:
         "I’m a master’s student at Lingnan University in Hong Kong. I build Mac apps in Swift and AI teammates in Python and C#. Two of my projects help me read English documents and keep my Stardew Valley farm running while I explore the mines.",
-      ctaAtlas: "✦ Browse Works",
+      ctaAtlas: "Browse Works",
       ctaGithub: "GitHub",
       atlasEyebrow: "SELECTED WORKS · ARCHIVE",
       atlasTitle: "Works Along the Way",
@@ -491,7 +491,7 @@
     motionBtn.title = label;
     motionBtn.setAttribute("aria-label", label);
     document.querySelector(".hero-art-backdrop").setAttribute("aria-label",
-      currentLang === "zh" ? "晨曦中的云海古城" : "A hilltop city above the clouds at sunrise");
+      currentLang === "zh" ? "金色法阵下的白色山城与高架列车" : "A mountain city of white towers and an elevated train beneath a golden magic circle");
     document.getElementById("preview-zoom-trigger").setAttribute("aria-label", currentLang === "zh" ? "放大预览" : "Enlarge preview");
     document.getElementById("lightbox-close").setAttribute("aria-label", currentLang === "zh" ? "关闭" : "Close");
     updateSky(paused);
