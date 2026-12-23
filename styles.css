@@ -484,6 +484,8 @@ main { padding-top: var(--nav-height); }
 .stat-val { display: block; font-weight: 580; font-size: clamp(.88rem, 1.05vw, 1.03rem); }
 .tome-job-tag { display: inline-flex; align-items: center; gap: .6rem; font-size: .9rem; font-weight: 650; letter-spacing: .045em; }
 .tome-job-tag::before { content: ""; width: .65rem; height: .65rem; background: var(--accent); }
+.tome-heading { display: flex; align-items: center; gap: .72rem; }
+#tome-icon { flex: none; width: clamp(2.7rem, 5.5vw, 5.75rem); height: auto; }
 .tome-title {
   margin: .65rem 0 .7rem;
   font: 800 clamp(2.35rem, 4.2vw, 4.6rem)/1.08 var(--font-display);
@@ -653,6 +655,8 @@ body:has(.preview-lightbox:not([hidden])) { overflow: hidden; }
 }
 .waystone-card + .waystone-card { border-left: 1px solid var(--line); }
 .waystone-card small { font: 650 .775rem/1.5 var(--font-mono); letter-spacing: .13em; }
+.waystone-app { display: flex; align-items: center; justify-content: space-between; }
+.waystone-app img { margin: -.4rem -.2rem -.4rem 0; }
 .waystone-card h3 { margin: .7rem 0; font-size: clamp(1.16rem, 1.55vw, 1.62rem); font-weight: 670; line-height: 1.35; text-wrap: balance; }
 .waystone-card p { margin: 0; line-height: 1.7; font-size: .96rem; text-wrap: pretty; }
 .waystone-go {

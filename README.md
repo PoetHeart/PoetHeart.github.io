@@ -20,7 +20,7 @@ I build native macOS apps in Swift and AI teammates in Python and C#. This bilin
 
 导航栏可暂停自动播放的动效。开启系统的“减少动态效果”后，网页自动使用静态画面。单独引用 SVG 时，可在链接末尾加 `#still` 展示静帧。
 
-- 城市、五张项目封面、农场小径与翠鸟插画由 AI 辅助生成。封面是主题插画，项目预览中保留了实际截图和角色动作。窗口和巴士示意图使用 SVG 绘制。
+- 城市、五张项目封面、MacIsland 应用图标、农场小径与翠鸟插画由 AI 辅助生成。封面是主题插画，项目预览中保留了实际截图和角色动作。窗口和巴士示意图使用 SVG 绘制。
 - FarmGuard 的行走帧与对话立绘来自 [FarmGuardMod/assets](https://github.com/PoetHeart/farmguard-stardew/tree/main/FarmGuardMod/assets)。
 - GPT-Assistant 的敲键动作取自[原项目素材](https://github.com/PoetHeart/GPT-Assistant/tree/main/素材/动作)，使用原动画帧时长。角色素材沿用[原项目的授权说明](https://github.com/PoetHeart/GPT-Assistant/blob/main/素材/LICENSE.txt)。
 

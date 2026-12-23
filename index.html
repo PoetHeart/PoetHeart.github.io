@@ -14,7 +14,7 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%23b8e344' d='M0 0h40v32l-8 8H0Z'/%3E%3Cpath fill='%23121a18' fill-rule='evenodd' d='M4 32 19 8h11l4 24h-9l-.3-4h-9L13 32Zm15-10h5l-.7-7Z'/%3E%3C/svg%3E" />
   <meta property="og:image:alt" content="晨光照亮云海和山城上空的金色法阵，黄色列车驶过高架桥 · A yellow train crosses the clouds at sunrise beneath a golden ring above the mountain city" />
   <link rel="preload" as="image" href="assets/skyrail-dawn.jpg" fetchpriority="high" />
-  <link rel="stylesheet" href="styles.css?v=dawn-2" />
+  <link rel="stylesheet" href="styles.css?v=dawn-3" />
 </head>
 <body>
   <!-- Top Navigation -->
@@ -139,7 +139,10 @@
               <div class="tome-header-row">
                 <span id="tome-job" class="tome-job-tag">macOS 翻译工具</span>
               </div>
-              <h3 id="tome-title" class="tome-title">Transter</h3>
+              <div class="tome-heading">
+                <img id="tome-icon" width="64" height="64" alt="" hidden />
+                <h3 id="tome-title" class="tome-title">Transter</h3>
+              </div>
               <p id="tome-tagline" class="tome-tagline">macOS 菜单栏实时屏幕与系统音频双语翻译工具</p>
               <p id="tome-lore" class="tome-description"></p>
 
@@ -195,7 +198,10 @@
 
           <a href="https://github.com/PoetHeart/MacIsland/releases/latest" target="_blank" rel="noopener" class="waystone-card">
             <div>
-              <small data-i18n="ws2Sub">MACOS APP · DMG</small>
+              <small class="waystone-app">
+                <span data-i18n="ws2Sub">MACOS APP · DMG</span>
+                <img src="assets/macisland-icon.png" width="32" height="32" alt="" />
+              </small>
               <h3 data-i18n="ws2Title">下载 MacIsland 灵动岛分屏</h3>
               <p data-i18n="ws2Desc">拖动窗口到屏幕顶部即刻预览分屏，菜单栏一个图标查看电量、Wi-Fi 与音量。</p>
             </div>
@@ -242,6 +248,6 @@
   </div>
 
   <script src="atmosphere.js?v=skyrail-dawn-1"></script>
-  <script src="app.js?v=lime-1"></script>
+  <script src="app.js?v=lime-2"></script>
 </body>
 </html>

@@ -234,9 +234,10 @@
     {
       id: "macisland",
       repo: "MacIsland",
+      icon: "assets/macisland-icon.png",
       lang: "Swift",
       realm: "macOS 14+ (Universal)",
-      defaultVersion: "v0.7.0",
+      defaultVersion: "v0.7.1",
       defaultStars: "MIT License",
       tags: ["Swift", "SwiftUI", "AppKit", "Window Snapping", "CoreWLAN", "IOBluetooth"],
       previews: [
@@ -267,7 +268,7 @@
           },
           en: {
             tab: "Top-Edge Island Snap Bar",
-            caption: "Drag any window toward the notch or top screen edge to preview and snap left, center, right, or fullscreen"
+            caption: "Drag a window to the notch or top edge to preview a left, center, or right layout."
           }
         }
       ],
@@ -275,8 +276,8 @@
         name: "MacIsland",
         job: "macOS 窗口与连接",
         brief: "灵动岛分屏与原生连接面板",
-        tagline: "屏幕顶部灵动岛窗口整理栏 · 三合一状态图标与无线连接控制",
-        lore: "把窗口拖到屏幕顶部即可分屏；菜单栏里一个图标就能查看电量、Wi-Fi 和音量，左键还能直接管理蓝牙设备。",
+        tagline: "灵动岛分屏与无线连接管理",
+        lore: "把窗口拖到屏幕顶部即可分屏，点击菜单栏图标就能管理 Wi-Fi 和蓝牙。支持登录时自动启动。",
         highlights: [
           "顶部窗口整理栏：把窗口拖到刘海或屏幕顶部中央即展开布局栏，松手前可预览左半屏、居中或右半屏位置，再点一次即可恢复原尺寸。",
           "三合一动态状态图标：在菜单栏单个图标里同时呈现外圈电量弧线、中间 Wi-Fi 信号强度与底部音量亮点，自动适配深浅色菜单栏。",
@@ -291,10 +292,10 @@
         name: "MacIsland",
         job: "macOS Utility",
         brief: "Notch Window Snap & Connectivity",
-        tagline: "Top-Edge Window Snapping, Trio Status Icon & Native Wi-Fi / Bluetooth Panel",
-        lore: "Drag any window to the top of the screen to snap it into place. In the menu bar, one compact icon shows battery, Wi-Fi, and volume—with Bluetooth controls a click away.",
+        tagline: "Window snapping and wireless controls for Mac",
+        lore: "Drag a window to the top of the screen, preview the layout, then release to snap it into place. Click the menu bar icon to manage Wi-Fi and Bluetooth. You can also set MacIsland to launch at login.",
         highlights: [
-          "Top-Edge Window Snapping: Drag or hover near the notch or top center to snap left, center, right, or maximize with live preview and one-click restore.",
+          "Drag to snap left, center, or right. Hover over the notch for more options, including maximize. Click the same layout again to restore the window.",
           "3-in-1 Menu Bar Icon: Displays battery ring and charging state, Wi-Fi signal strength, and output volume dots in one adaptive icon.",
           "Native Connectivity Panel: Left-click to toggle Wi-Fi or connect/disconnect paired Bluetooth devices, with safety prompts before disconnecting active input devices."
         ],
@@ -575,6 +576,9 @@
     route.querySelectorAll("i").forEach((node, i) => node.classList.toggle("selected", index === i));
     document.getElementById("tome-portrait").src = cover(project);
     document.getElementById("tome-job").textContent = copy.job;
+    const icon = document.getElementById("tome-icon");
+    icon.hidden = !project.icon;
+    if (project.icon) icon.src = project.icon;
     document.getElementById("tome-title").textContent = copy.name;
     document.getElementById("tome-tagline").textContent = copy.tagline;
     document.getElementById("tome-lore").textContent = copy.lore;
