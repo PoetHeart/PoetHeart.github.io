@@ -1,8 +1,19 @@
-# Alec (@PoetHeart) · 旅途与作品手记
+# Alec (@PoetHeart) · 作品与学习
 
-[**打开作品站 · Portfolio**](https://poetheart.github.io/)　·　[GitHub](https://github.com/PoetHeart)
+[**个人主页**](https://poetheart.github.io/)　·　[作品](https://poetheart.github.io/works/)　·　[学习中心](https://poetheart.github.io/learn/)　·　[GitHub](https://github.com/PoetHeart)
 
 I build native macOS apps in Swift and AI teammates in Python and C#. This bilingual portfolio includes interface previews, animations, source code and downloads.
+
+## 学习手记 · Study notes
+
+- [CDT513 现代电子商务](https://poetheart.github.io/learn/#cdt513)
+- [CDT516 SaaS 与智能制造系统设计](https://poetheart.github.io/learn/#cdt516)
+- [CDT519 数据驱动的批判与分析性思维](https://poetheart.github.io/learn/#cdt519)
+- [机器学习与研究实践](https://poetheart.github.io/learn/#ml) · [Python 实验](learn/labs/README.md)
+
+课程选题依据[岭南大学研究生院科目简介](https://www.ln.edu.hk/sgs/f/page/114332/CDT_TPG.pdf)。这些中文学习手记和自测由 AI 辅助编写，为个人学习资料。机器学习是独立进阶路线。每本手记附分章 Markdown、JSON 与 PDF。题库与解析公开，学习进度与错题仅保存在当前浏览器。
+
+学习中心使用静态目录 [catalog.json](learn/books/catalog.json)，按需加载课程。每节使用稳定编号，例如 [cdt516-12](https://poetheart.github.io/learn/#cdt516-12)。可在编号后追加 /case、/demo 或 /quiz 直达相应部分。新增课程时更新目录、教材文件和封面，保留原编号。作品清单位于 app.js，首页保留旧项目链接的跳转。
 
 ## 作品图鉴 · Selected Works
 
@@ -16,7 +27,7 @@ I build native macOS apps in Swift and AI teammates in Python and C#. This bilin
 
 ## 画面与动效 · Artwork
 
-作品站首屏和 GitHub 主页横幅共用「云轨晨光」插画。清晨，黄色列车沿高架轨道驶出山城，飞鸟掠过云海。五个项目的首幅预览是独立的 SVG 功能示意图。后续标签保留项目截图、图集和流程说明。B3A 画面使用示例时间。
+个人主页首屏和 GitHub 主页横幅共用「云轨晨光」插画。清晨，黄色列车沿高架轨道驶出山城，飞鸟掠过云海。五个项目的首幅预览是独立的 SVG 功能示意图。后续标签保留项目截图、图集和流程说明。B3A 画面使用示例时间。
 
 导航栏可暂停自动播放的动效。开启系统的“减少动态效果”后，网页自动使用静态画面。单独引用 SVG 时，可在链接末尾加 `#still` 展示静帧。
 

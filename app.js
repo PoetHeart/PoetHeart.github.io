@@ -3,12 +3,12 @@
 
   const I18N = {
     zh: {
-      brandSub: "旅途与作品手记",
+      brandSub: "Alec 的手记",
       navAtlas: "作品图鉴",
       navTome: "项目详情",
       navWaystones: "快捷下载",
       navGithub: "GitHub",
-      langBtn: "EN / 中文",
+      langBtn: "EN", works: "作品", learn: "学习",
       about: "关于我",
       heroEpithet: "独立开发者\u00a0· macOS 应用与 AI 智能体",
       heroManifesto:
@@ -43,12 +43,12 @@
       footerText: "Alec (@PoetHeart) · 独立开发者 · macOS 应用与 AI 智能体"
     },
     en: {
-      brandSub: "Field Notebook",
+      brandSub: "Alec’s Notes",
       navAtlas: "Works",
       navTome: "Details",
       navWaystones: "Downloads",
       navGithub: "GitHub",
-      langBtn: "中文 / EN",
+      langBtn: "中文", works: "Works", learn: "Learn",
       about: "About me",
       heroEpithet: "Independent Developer\u00a0· macOS & AI Agents",
       heroManifesto:
@@ -95,13 +95,13 @@
       tags: ["Swift 6", "ScreenCaptureKit", "Vision OCR", "AXUIElement", "SpeechAnalyzer", "Ollama / LLM"],
       previews: [
         {
-          src: "assets/previews/plates/transter.svg",
+          src: "/assets/previews/plates/transter.svg",
           illustrated: true,
           zh: { tab: "场景示意", caption: "把鼠标移到 kingfisher 上查看「翠鸟」的释义。下方同时展示双语字幕的排版。" },
           en: { tab: "Illustration", caption: "Hover over “kingfisher” to look it up. The two lines below illustrate the bilingual subtitle layout." }
         },
         {
-          src: "assets/previews/transter-overlays.jpg",
+          src: "/assets/previews/transter-overlays.jpg",
           isGif: false,
           zh: {
             tab: "三大实时浮层",
@@ -113,7 +113,7 @@
           }
         },
         {
-          src: "assets/previews/transter-settings.jpg",
+          src: "/assets/previews/transter-settings.jpg",
           isGif: false,
           zh: {
             tab: "原生设置与权限面板",
@@ -168,13 +168,13 @@
       tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
       previews: [
         {
-          src: "assets/previews/plates/farmguard.svg",
+          src: "/assets/previews/plates/farmguard.svg",
           illustrated: true,
           zh: { tab: "场景示意", caption: "大肥鱼在农场散步，接到采购请求后核对店铺营业时间和种子价格。场景与对话为示意，角色动作取自项目图集。" },
           en: { tab: "Illustration", caption: "A walk to the farm shop and an example seed order. The walk cycle and portrait come from FarmGuard." }
         },
         {
-          src: "assets/previews/farmguard-anim.gif",
+          src: "/assets/previews/farmguard-anim.gif",
           isGif: true,
           zh: {
             tab: "四向行走与对话立绘",
@@ -186,7 +186,7 @@
           }
         },
         {
-          src: "assets/previews/farmguard-state.jpg",
+          src: "/assets/previews/farmguard-state.jpg",
           isGif: false,
           zh: {
             tab: "存档状态校验流程",
@@ -234,7 +234,7 @@
     {
       id: "macisland",
       repo: "MacIsland",
-      icon: "assets/macisland-icon.png",
+      icon: "/assets/macisland-icon.png",
       lang: "Swift",
       realm: "macOS 14+ (Universal)",
       defaultVersion: "v0.7.1",
@@ -242,13 +242,13 @@
       tags: ["Swift", "SwiftUI", "AppKit", "Window Snapping", "CoreWLAN", "IOBluetooth"],
       previews: [
         {
-          src: "assets/previews/plates/macisland.svg",
+          src: "/assets/previews/plates/macisland.svg",
           illustrated: true,
           zh: { tab: "场景示意", caption: "把窗口拖到屏幕顶部，选中左半屏，松手后窗口贴合左侧。" },
           en: { tab: "Illustration", caption: "Drag a window to the top edge, choose the left half, then release to snap it into place." }
         },
         {
-          src: "assets/previews/macisland-panel.jpg",
+          src: "/assets/previews/macisland-panel.jpg",
           isGif: false,
           zh: {
             tab: "原生连接与防误触面板",
@@ -260,7 +260,7 @@
           }
         },
         {
-          src: "assets/previews/macisland-snap.jpg",
+          src: "/assets/previews/macisland-snap.jpg",
           isGif: false,
           zh: {
             tab: "顶部灵动岛分屏栏",
@@ -315,13 +315,13 @@
       tags: ["Swift", "Core Animation", "Retina Sprite Atlas", "Codex Monitor"],
       previews: [
         {
-          src: "assets/previews/plates/gpt-assistant.svg",
+          src: "/assets/previews/plates/gpt-assistant.svg",
           illustrated: true,
           zh: { tab: "场景示意", caption: "Codex 开始工作时，桌宠跟着敲键。动作沿用 Q 版原始图集与帧时长。" },
           en: { tab: "Illustration", caption: "The companion types while Codex works. This uses the original Chibi animation frames and timing." }
         },
         {
-          src: "assets/previews/gpt-action.gif",
+          src: "/assets/previews/gpt-action.gif",
           isGif: true,
           zh: {
             tab: "桌宠动作合集",
@@ -333,7 +333,7 @@
           }
         },
         {
-          src: "assets/previews/gpt-three-editions.webp",
+          src: "/assets/previews/gpt-three-editions.webp",
           isGif: false,
           zh: {
             tab: "原版 / 舰装 / Q 版三形态",
@@ -345,7 +345,7 @@
           }
         },
         {
-          src: "assets/previews/gpt-fleet-sheet.jpg",
+          src: "/assets/previews/gpt-fleet-sheet.jpg",
           isGif: false,
           zh: {
             tab: "30 组高清动作图集",
@@ -400,13 +400,13 @@
       tags: ["Vanilla JS", "DATA.GOV.HK API", "Citybus B3A", "Zero-Dependency", "Mobile Ready"],
       previews: [
         {
-          src: "assets/previews/plates/501busweb.svg",
+          src: "/assets/previews/plates/501busweb.svg",
           illustrated: true,
           zh: { tab: "场景示意", caption: "B3A 开往深圳湾口岸。图中的三班到站时间为示例，实时数据请打开看板查看。" },
           en: { tab: "Illustration", caption: "Three sample arrivals on the B3A route to Shenzhen Bay Port. Open the board for current estimates." }
         },
         {
-          src: "assets/previews/busweb-eta.jpg",
+          src: "/assets/previews/busweb-eta.jpg",
           isGif: false,
           zh: {
             tab: "实时三班车到站倒计时",
@@ -418,7 +418,7 @@
           }
         },
         {
-          src: "assets/previews/busweb-overview.jpg",
+          src: "/assets/previews/busweb-overview.jpg",
           isGif: false,
           zh: {
             tab: "过湾 BAYBOUND 主界面",
@@ -466,6 +466,7 @@
   ];
 
   let currentLang = "zh";
+  try { if (localStorage.getItem("alec-lang")==="en") currentLang="en"; } catch {}
   let activeId = "transter";
   let activePreviewIdx = 0;
   const liveMeta = {};
@@ -477,7 +478,7 @@
   const reduced = window.matchMedia("(prefers-reduced-motion: reduce)");
   let userPaused = false;
   try { userPaused = localStorage.getItem("alec-still") === "yes"; } catch {}
-  const updateSky = startSky(document.getElementById("sky"));
+
   const isStill = () => userPaused || reduced.matches;
 
   function syncMotion() {
@@ -488,11 +489,9 @@
       : (paused ? "Play animations" : "Pause animations");
     motionBtn.title = label;
     motionBtn.setAttribute("aria-label", label);
-    document.querySelector(".hero-art-backdrop").setAttribute("aria-label",
-      currentLang === "zh" ? "晨光照亮云海和山城上空的金色法阵，黄色列车驶过高架桥" : "A yellow train crosses the clouds at sunrise beneath a golden ring above the mountain city");
     document.getElementById("preview-zoom-trigger").setAttribute("aria-label", currentLang === "zh" ? "放大预览" : "Enlarge preview");
     document.getElementById("lightbox-close").setAttribute("aria-label", currentLang === "zh" ? "关闭" : "Close");
-    updateSky(paused);
+
   }
 
   function refreshMotion() {
@@ -523,7 +522,7 @@
   }
 
   const number = value => String(value).padStart(2, "0");
-  const cover = project => "assets/field/" + project.id + ".jpg";
+  const cover = project => "/assets/field/" + project.id + ".jpg";
   const prev = document.getElementById("prev-project");
   const next = document.getElementById("next-project");
   const projectIndex = () => PROJECTS.findIndex(p => p.id === activeId);
@@ -723,6 +722,7 @@
 
   langBtnEl.addEventListener("click", () => {
     currentLang = currentLang === "zh" ? "en" : "zh";
+    try { localStorage.setItem("alec-lang",currentLang); } catch {}
     applyStaticTranslations();
     renderCrests();
     renderTome();

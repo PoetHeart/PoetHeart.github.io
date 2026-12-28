@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Alec 的交互学习手记。电子商务、SaaS 与智能制造、数据推理和机器学习的中文教材、分步实验、自测与下载。">
+<meta name="referrer" content="no-referrer">
+<title>学习中心 · Alec 的手记</title>
+<link rel="icon" href="ml.svg">
+<link rel="stylesheet" href="/styles.css?v=portal1">
+<link rel="stylesheet" href="learn.css">
+</head>
+<body class="school">
+<header class="top-nav">
+  <a class="brand-sigil" href="/" aria-label="Alec · 首页">
+    <svg aria-hidden="true" viewBox="0 0 28 28" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.35">
+      <circle cx="14" cy="14" r="10"/><path d="M14 1 17 11 27 14 17 17 14 27 11 17 1 14 11 11Z"/><path d="M14 7 15.5 12.5 21 14 15.5 15.5 14 21 12.5 15.5 7 14 12.5 12.5Z" fill="currentColor" stroke="none"/>
+    </svg><span>Alec 的手记</span>
+  </a>
+  <nav class="nav-actions">
+    <a class="nav-link mainlink" href="/">首页</a><a class="nav-link mainlink" href="/works/">作品</a>
+    <a class="nav-link mainlink" href="#" aria-current="page" id="home">学习</a>
+    <a class="nav-link" href="https://github.com/PoetHeart">GitHub ↗</a>
+    <button id="records" class="thin">学习记录</button>
+  </nav>
+</header>
+<main>
+  <p id="offline" role="status" hidden>浏览器存储不可用。仍可阅读和练习，刷新或离开后本次进度无法保留。</p>
+  <div id="app" tabindex="-1"><p class="loading">正在打开目录…</p></div>
+</main>
+<dialog id="review" aria-labelledby="record-title">
+  <form method="dialog"><button aria-label="关闭" class="close">×</button></form>
+  <h2 id="record-title">学习记录</h2>
+  <section id="history"></section>
+  <p class="privacy">仅在此浏览器中保存学完的知识点和待复习的题号。记录不会上传或跨设备同步。同一浏览器配置的使用者可能看到相同记录，同源页面共享存储空间。清除本站数据会删除记录。</p>
+  <button class="thin" id="clear">清空学习记录</button>
+  <div id="confirm" hidden><p>将删除四个模块的进度和错题，保留语言与动效偏好。</p><button class="thin" id="cancel">取消</button> <button class="solid" id="erase">确认清空</button></div>
+</dialog>
+<noscript>交互学习需要 JavaScript。也可直接下载 PDF 阅读教材。
+<a href="books/cdt513.pdf">CDT513</a> · <a href="books/cdt516.pdf">CDT516</a> · <a href="books/cdt519.pdf">CDT519</a> · <a href="books/ml.pdf">机器学习</a></noscript>
+<script src="learn.js" type="module"></script>
+</body></html>

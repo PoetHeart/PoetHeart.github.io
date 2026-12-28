@@ -1,0 +1,718 @@
+[
+  {
+    "id": "cdt513",
+    "title": "现代电子商务",
+    "en": "Modern Electronic Business",
+    "summary": "从一笔订单出发，核对转化、支付和履约数据，判断广告是否回本。",
+    "scope": "数字平台、网络营销、电子商务模式、数字供应链、电子支付系统、数据分析，以及数字化对业务流程、战略和客户参与的影响。",
+    "route": "先分清人次、人数与订单数。再沿营销、支付、配送追踪一次交易，最后比较增量收入与增量成本。",
+    "label": "校方简介列明的主题",
+    "source": "https://www.ln.edu.hk/sgs/f/page/114332/CDT_TPG.pdf#page=2",
+    "boundary": "本书为独立编写的预习材料。章节次序、细分概念、统计方法、软件、案例和自测均为自主设计。校方简介更新于 2025 年 4 月 29 日，未规定上述安排或考核权重。",
+    "dataNote": "除注明出处的资料和标明实测的实验外，所有算例、演示与练习均使用模拟数据。不同小节可采用独立假设。",
+    "chapters": [
+      {
+        "title": "数字交易与商业模式",
+        "file": "cdt513/01.md",
+        "lessons": [
+          {
+            "id": "cdt513-01",
+            "title": "电子商务与数字转型",
+            "en": "E-business & e-commerce",
+            "demo": false
+          },
+          {
+            "id": "cdt513-02",
+            "title": "平台的双边网络效应",
+            "en": "Two-sided network effects",
+            "demo": false
+          },
+          {
+            "id": "cdt513-03",
+            "title": "自营、撮合与单位贡献",
+            "en": "Marketplace unit economics",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "网络营销与增量价值",
+        "file": "cdt513/02.md",
+        "lessons": [
+          {
+            "id": "cdt513-04",
+            "title": "营销漏斗与转化率",
+            "en": "Conversion funnel",
+            "demo": true
+          },
+          {
+            "id": "cdt513-05",
+            "title": "客单价与退款",
+            "en": "Average order value",
+            "demo": false
+          },
+          {
+            "id": "cdt513-06",
+            "title": "获客成本与广告回报",
+            "en": "CAC & ROAS",
+            "demo": true
+          },
+          {
+            "id": "cdt513-07",
+            "title": "归因与增量",
+            "en": "Attribution & incrementality",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "支付、供应链与履约",
+        "file": "cdt513/03.md",
+        "lessons": [
+          {
+            "id": "cdt513-08",
+            "title": "电子支付的状态流转",
+            "en": "Payment lifecycle",
+            "demo": false
+          },
+          {
+            "id": "cdt513-09",
+            "title": "退款与对账",
+            "en": "Reconciliation",
+            "demo": false
+          },
+          {
+            "id": "cdt513-10",
+            "title": "数字供应链与库存",
+            "en": "Digital supply chains",
+            "demo": true
+          },
+          {
+            "id": "cdt513-11",
+            "title": "订单延迟与履约",
+            "en": "Order fulfillment",
+            "demo": true
+          }
+        ]
+      },
+      {
+        "title": "从交易数据到经营决策",
+        "file": "cdt513/04.md",
+        "lessons": [
+          {
+            "id": "cdt513-12",
+            "title": "订单数据的粒度与连接",
+            "en": "Data grain & joins",
+            "demo": false
+          },
+          {
+            "id": "cdt513-13",
+            "title": "分群留存与可视化",
+            "en": "Cohort retention",
+            "demo": false
+          },
+          {
+            "id": "cdt513-14",
+            "title": "经营方案的取舍",
+            "en": "Incremental contribution",
+            "demo": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cdt516",
+    "title": "SaaS 与智能制造系统设计",
+    "en": "SaaS and Smart Manufacturing System Design",
+    "summary": "拆解订阅收入和工厂产能，比较预警阈值带来的成本变化。",
+    "scope": "永久授权的局限、订阅式 SaaS、AI、物联网与大数据在智能制造中的应用，以及软件经营、生产系统转型、效率和可持续性。",
+    "route": "先画软件与生产两条流程。能从收入追到客户、从订单追到工位后，再评价维护成本和环境绩效。",
+    "label": "校方简介列明的主题",
+    "source": "https://www.ln.edu.hk/sgs/f/page/114332/CDT_TPG.pdf#page=3",
+    "boundary": "本书为独立编写的预习材料。章节次序、细分概念、统计方法、软件、案例和自测均为自主设计。校方简介更新于 2025 年 4 月 29 日，未规定上述安排或考核权重。",
+    "dataNote": "除注明出处的资料和标明实测的实验外，所有算例、演示与练习均使用模拟数据。不同小节可采用独立假设。",
+    "chapters": [
+      {
+        "title": "软件授权与服务设计",
+        "file": "cdt516/01.md",
+        "lessons": [
+          {
+            "id": "cdt516-01",
+            "title": "永久授权与订阅",
+            "en": "Perpetual licensing & subscription",
+            "demo": false
+          },
+          {
+            "id": "cdt516-02",
+            "title": "云服务与多租户",
+            "en": "Cloud services & multi-tenancy",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "订阅经营与客户价值",
+        "file": "cdt516/02.md",
+        "lessons": [
+          {
+            "id": "cdt516-03",
+            "title": "月度经常性收入",
+            "en": "Monthly recurring revenue",
+            "demo": true
+          },
+          {
+            "id": "cdt516-04",
+            "title": "流失与净收入留存",
+            "en": "Churn & net revenue retention",
+            "demo": true
+          },
+          {
+            "id": "cdt516-05",
+            "title": "客户价值与回收期",
+            "en": "Lifetime value & payback",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "智能工厂的信息流",
+        "file": "cdt516/03.md",
+        "lessons": [
+          {
+            "id": "cdt516-06",
+            "title": "企业系统与生产执行",
+            "en": "ERP & MES integration",
+            "demo": false
+          },
+          {
+            "id": "cdt516-07",
+            "title": "物联网与边缘处理",
+            "en": "Industrial IoT & edge computing",
+            "demo": false
+          },
+          {
+            "id": "cdt516-08",
+            "title": "工业数据与时间窗口",
+            "en": "Event-time windows",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "产能与设备决策",
+        "file": "cdt516/04.md",
+        "lessons": [
+          {
+            "id": "cdt516-09",
+            "title": "产线瓶颈与延迟",
+            "en": "Bottlenecks & throughput",
+            "demo": true
+          },
+          {
+            "id": "cdt516-10",
+            "title": "设备综合效率",
+            "en": "Overall equipment effectiveness",
+            "demo": true
+          },
+          {
+            "id": "cdt516-11",
+            "title": "预测性维护与提前量",
+            "en": "Predictive maintenance",
+            "demo": false
+          },
+          {
+            "id": "cdt516-12",
+            "title": "设备预警与分类阈值",
+            "en": "Cost-sensitive classification",
+            "demo": true
+          }
+        ]
+      },
+      {
+        "title": "可持续运营与服务创新",
+        "file": "cdt516/05.md",
+        "lessons": [
+          {
+            "id": "cdt516-13",
+            "title": "可持续性与能耗强度",
+            "en": "Energy intensity",
+            "demo": true
+          },
+          {
+            "id": "cdt516-14",
+            "title": "制造服务化与试点设计",
+            "en": "Servitization & pilot design",
+            "demo": false
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cdt519",
+    "title": "数据驱动的批判与分析性思维",
+    "en": "Data-driven Critical and Analytical Thinking",
+    "summary": "从描述统计走到随机实验，找出会让结论反转的数据偏差。",
+    "scope": "逻辑推理、批判性思维、数据分析与模式识别、证据解释、识别谬误与偏差，以及在研究和实际问题中据此决策。",
+    "route": "从可检验的主张开始。用分布和区间描述不确定性，再回到抽样、分组与研究设计，逐条写出证据允许的结论。",
+    "label": "校方简介列明的主题",
+    "source": "https://www.ln.edu.hk/sgs/f/page/114332/CDT_TPG.pdf#page=3",
+    "boundary": "本书为独立编写的预习材料。章节次序、细分概念、统计方法、软件、案例和自测均为自主设计。校方简介更新于 2025 年 4 月 29 日，未规定上述安排或考核权重。",
+    "dataNote": "除注明出处的资料和标明实测的实验外，所有算例、演示与练习均使用模拟数据。不同小节可采用独立假设。",
+    "chapters": [
+      {
+        "title": "让论证可检验",
+        "file": "cdt519/01.md",
+        "lessons": [
+          {
+            "id": "cdt519-01",
+            "title": "论点、证据与可反驳性",
+            "en": "Claim, evidence and warrant",
+            "demo": false
+          },
+          {
+            "id": "cdt519-02",
+            "title": "逻辑谬误与确认偏误",
+            "en": "Fallacies and confirmation bias",
+            "demo": false
+          },
+          {
+            "id": "cdt519-03",
+            "title": "指标定义与数据质量",
+            "en": "Operational definition and data quality",
+            "demo": false
+          },
+          {
+            "id": "cdt519-04",
+            "title": "抽样、失访与选择偏差",
+            "en": "Sampling and selection bias",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "从分布读数据",
+        "file": "cdt519/02.md",
+        "lessons": [
+          {
+            "id": "cdt519-05",
+            "title": "均值、中位数与四分位距",
+            "en": "Mean, median and IQR",
+            "demo": true
+          },
+          {
+            "id": "cdt519-06",
+            "title": "方差、标准差与标准误",
+            "en": "Variance, SD and SE",
+            "demo": true
+          },
+          {
+            "id": "cdt519-07",
+            "title": "图形与视觉误导",
+            "en": "Visual encoding and misleading axes",
+            "demo": false
+          },
+          {
+            "id": "cdt519-08",
+            "title": "条件概率与基准率",
+            "en": "Conditional probability and base rate",
+            "demo": true
+          }
+        ]
+      },
+      {
+        "title": "给推断标明误差",
+        "file": "cdt519/03.md",
+        "lessons": [
+          {
+            "id": "cdt519-09",
+            "title": "抽样分布与置信区间",
+            "en": "Sampling distribution and confidence interval",
+            "demo": true
+          },
+          {
+            "id": "cdt519-10",
+            "title": "假设检验与 p 值",
+            "en": "Hypothesis test and p-value",
+            "demo": false
+          },
+          {
+            "id": "cdt519-11",
+            "title": "效应量、功效与多重比较",
+            "en": "Effect size, power and multiplicity",
+            "demo": false
+          },
+          {
+            "id": "cdt519-12",
+            "title": "两组比例的比较",
+            "en": "Difference in proportions",
+            "demo": true
+          }
+        ]
+      },
+      {
+        "title": "从关联追问因果",
+        "file": "cdt519/04.md",
+        "lessons": [
+          {
+            "id": "cdt519-13",
+            "title": "相关与非线性",
+            "en": "Pearson correlation and nonlinearity",
+            "demo": false
+          },
+          {
+            "id": "cdt519-14",
+            "title": "回归与残差",
+            "en": "Least squares and residuals",
+            "demo": false
+          },
+          {
+            "id": "cdt519-15",
+            "title": "混杂与调整",
+            "en": "Confounding and adjustment",
+            "demo": true
+          },
+          {
+            "id": "cdt519-16",
+            "title": "辛普森悖论与标准化",
+            "en": "Simpson’s paradox and standardization",
+            "demo": true
+          }
+        ]
+      },
+      {
+        "title": "设计研究并作决策",
+        "file": "cdt519/05.md",
+        "lessons": [
+          {
+            "id": "cdt519-17",
+            "title": "随机实验与干扰",
+            "en": "Randomization and interference",
+            "demo": false
+          },
+          {
+            "id": "cdt519-18",
+            "title": "配对设计与前后比较",
+            "en": "Paired observations and time trends",
+            "demo": false
+          },
+          {
+            "id": "cdt519-19",
+            "title": "复核论文与稳健性",
+            "en": "Reproducibility and robustness",
+            "demo": false
+          },
+          {
+            "id": "cdt519-20",
+            "title": "订单延迟决策报告",
+            "en": "Decision analysis and sensitivity",
+            "demo": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ml",
+    "title": "机器学习与研究实践",
+    "en": "Machine Learning & Research Practice",
+    "summary": "推导模型、训练与评估，读懂 Transformer，并动手复算论文结果。",
+    "scope": "从矩阵运算和概率出发，学习经典算法、深度网络与语言模型。进阶部分包含论文精读、计算复核、研究设计与结论边界。",
+    "route": "先完成数学与编程，再做训练和评估。第 25 节检查先修知识，最后三节配有实测脚本。",
+    "label": "个人研究进阶",
+    "source": "",
+    "boundary": "本书为自主学习路线，与三门选修课的官方要求分开。实测采用 Python 3.14.7、NumPy 2.5.5、scikit-learn 1.10.0 及 macOS arm64 CPU。脚本、依赖和原始输出见实验包。",
+    "dataNote": "除注明出处的资料和标明实测的实验外，所有算例、演示与练习均使用模拟数据。不同小节可采用独立假设。",
+    "chapters": [
+      {
+        "title": "数学与编程",
+        "file": "ml/01.md",
+        "lessons": [
+          {
+            "id": "ml-01",
+            "title": "Python 与样本矩阵",
+            "en": "Arrays and supervised learning",
+            "demo": false
+          },
+          {
+            "id": "ml-02",
+            "title": "线性映射与投影",
+            "en": "Linear maps and projection",
+            "demo": false
+          },
+          {
+            "id": "ml-03",
+            "title": "链式法则与曲率",
+            "en": "Chain rule and curvature",
+            "demo": false
+          },
+          {
+            "id": "ml-04",
+            "title": "条件概率与贝叶斯",
+            "en": "Conditional probability and Bayes’ rule",
+            "demo": true
+          },
+          {
+            "id": "ml-05",
+            "title": "似然与交叉熵",
+            "en": "Likelihood and cross-entropy",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "估计与优化",
+        "file": "ml/02.md",
+        "lessons": [
+          {
+            "id": "ml-06",
+            "title": "线性回归与正规方程",
+            "en": "Least squares and normal equations",
+            "demo": false
+          },
+          {
+            "id": "ml-07",
+            "title": "凸性与梯度下降",
+            "en": "Convexity and gradient descent",
+            "demo": true
+          },
+          {
+            "id": "ml-08",
+            "title": "岭回归与泛化",
+            "en": "Ridge regression and generalization",
+            "demo": true
+          },
+          {
+            "id": "ml-09",
+            "title": "逻辑回归与梯度",
+            "en": "Logistic regression",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "训练与评估",
+        "file": "ml/03.md",
+        "lessons": [
+          {
+            "id": "ml-10",
+            "title": "时间划分与数据泄漏",
+            "en": "Temporal splits and data leakage",
+            "demo": false
+          },
+          {
+            "id": "ml-11",
+            "title": "交叉验证与调参",
+            "en": "Cross-validation and model selection",
+            "demo": false
+          },
+          {
+            "id": "ml-12",
+            "title": "分类阈值与决策成本",
+            "en": "Thresholds and expected cost",
+            "demo": true
+          },
+          {
+            "id": "ml-13",
+            "title": "排序与概率校准",
+            "en": "Ranking and probability calibration",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "经典算法",
+        "file": "ml/04.md",
+        "lessons": [
+          {
+            "id": "ml-14",
+            "title": "近邻与尺度",
+            "en": "k-nearest neighbors",
+            "demo": false
+          },
+          {
+            "id": "ml-15",
+            "title": "支持向量机与核",
+            "en": "Support vector machines and kernels",
+            "demo": false
+          },
+          {
+            "id": "ml-16",
+            "title": "决策树与随机森林",
+            "en": "Decision trees and random forests",
+            "demo": false
+          },
+          {
+            "id": "ml-17",
+            "title": "梯度提升",
+            "en": "Gradient boosting",
+            "demo": false
+          },
+          {
+            "id": "ml-18",
+            "title": "K 均值聚类",
+            "en": "K-means clustering",
+            "demo": true
+          },
+          {
+            "id": "ml-19",
+            "title": "主成分分析",
+            "en": "Principal component analysis",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "神经网络",
+        "file": "ml/05.md",
+        "lessons": [
+          {
+            "id": "ml-20",
+            "title": "多层感知机",
+            "en": "Multilayer perceptrons",
+            "demo": false
+          },
+          {
+            "id": "ml-21",
+            "title": "反向传播",
+            "en": "Backpropagation",
+            "demo": true
+          },
+          {
+            "id": "ml-22",
+            "title": "随机优化与 Adam",
+            "en": "Stochastic optimization and Adam",
+            "demo": false
+          },
+          {
+            "id": "ml-23",
+            "title": "卷积与感受野",
+            "en": "Convolution and receptive fields",
+            "demo": false
+          },
+          {
+            "id": "ml-24",
+            "title": "残差与归一化",
+            "en": "Residual connections and layer normalization",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "序列建模",
+        "file": "ml/06.md",
+        "lessons": [
+          {
+            "id": "ml-25",
+            "title": "Transformer 先修自检",
+            "en": "Readiness for Transformers",
+            "demo": false
+          },
+          {
+            "id": "ml-26",
+            "title": "分词与嵌入",
+            "en": "Tokenization and embeddings",
+            "demo": false
+          },
+          {
+            "id": "ml-27",
+            "title": "缩放点积注意力",
+            "en": "Scaled dot-product attention",
+            "demo": true
+          },
+          {
+            "id": "ml-28",
+            "title": "多头与位置编码",
+            "en": "Multi-head attention and position",
+            "demo": false
+          },
+          {
+            "id": "ml-29",
+            "title": "Transformer 与因果掩码",
+            "en": "Transformer blocks and causal masking",
+            "demo": true
+          }
+        ]
+      },
+      {
+        "title": "大语言模型",
+        "file": "ml/07.md",
+        "lessons": [
+          {
+            "id": "ml-30",
+            "title": "预训练与困惑度",
+            "en": "Pretraining and perplexity",
+            "demo": true
+          },
+          {
+            "id": "ml-31",
+            "title": "解码与缓存",
+            "en": "Decoding and KV caching",
+            "demo": true
+          },
+          {
+            "id": "ml-32",
+            "title": "微调与偏好学习",
+            "en": "Supervised fine-tuning and DPO",
+            "demo": false
+          },
+          {
+            "id": "ml-33",
+            "title": "检索与生成评测",
+            "en": "Retrieval-augmented generation",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "研究实践",
+        "file": "ml/08.md",
+        "lessons": [
+          {
+            "id": "ml-34",
+            "title": "精读注意力原论文",
+            "en": "Reading an ablation study",
+            "demo": false
+          },
+          {
+            "id": "ml-35",
+            "title": "配对比较与不确定性",
+            "en": "Paired bootstrap and uncertainty",
+            "demo": false
+          },
+          {
+            "id": "ml-36",
+            "title": "复现实验与结论边界",
+            "en": "Reproduction protocol and claim scope",
+            "demo": false
+          }
+        ]
+      },
+      {
+        "title": "实验室 · 三项实测",
+        "file": "ml/09.md",
+        "lessons": [
+          {
+            "id": "ml-37",
+            "title": "复算 Fisher 的线性判别方向",
+            "en": "Reproducing a discriminant direction",
+            "demo": false
+          },
+          {
+            "id": "ml-38",
+            "title": "下单时能否预报延迟",
+            "en": "Order delays and leakage controls",
+            "demo": false
+          },
+          {
+            "id": "ml-39",
+            "title": "用有限差分检查注意力梯度",
+            "en": "Attention gradient check",
+            "demo": false
+          }
+        ]
+      }
+    ]
+  }
+]

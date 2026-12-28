@@ -792,3 +792,41 @@ html[data-still] { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .motion-toggle { display: none; }
 }
+
+/* Portal destinations */
+.nav-link[aria-current] { box-shadow: 0 4px var(--accent); }
+.destinations { display:flex; gap:1.1rem; margin-top:2.65vw; }
+.ticket { display:flex; align-items:center; justify-content:space-between; width:clamp(156px,16vw,258px); background:linear-gradient(113deg,var(--fill) 75%,var(--accent) 75%); padding:1rem 1.3rem; text-decoration:none; clip-path:var(--cut); transition:transform .2s; }
+.ticket+ .ticket { background:linear-gradient(113deg,#192727 75%,#2a3939 75%); color:white; }
+.ticket:focus-visible { outline-offset:-6px; }
+.ticket:hover { transform:translateY(-4px) }
+.ticket small { display:block; font:600 .69rem var(--font-mono); letter-spacing:.09em }
+.ticket strong { display:block; font-size:clamp(1.24rem,1.6vw,1.64rem); margin-top:.33em; }
+.portal .hero-realm { min-height:max(485px,45vw) }
+.profile { background:var(--paper); border-top:1px solid var(--line); padding:3.1vw var(--gutter); display:grid; grid-template-columns:auto minmax(0,51rem) auto; gap:4vw; justify-content:space-between; align-items:baseline }
+.profile .hero-manifesto { line-height:1.9; margin-top:0 }
+.profile-link { display:inline-flex; align-items:center; gap:.65em; font-weight:600; text-underline-offset:5px; }
+@media(max-width:960px) {
+  .profile { grid-template-columns:1fr; padding-block:2rem }
+  .ticket { padding:1rem; }
+  .portfolio .nav-actions a[href="#chronicle-tome"] { display:none }
+}
+@media(max-width:780px) {
+  .nav-link.mainlink { display:inline; font-size:.89rem; }
+  .portal .hero-realm { min-height:auto }
+  .destinations { margin-top:6vw; gap:3vw }
+  .ticket { width:48%; }
+  .brand-sigil { gap:.25rem; font-size:.94rem; letter-spacing:0 }
+  .nav-actions { gap:.86rem }
+  .profile { padding-block:1.6rem }
+  .profile .chapter-rubric { font-size:.74rem }
+}
+@media(max-width:490px) {
+  .brand-sigil span { display:none }
+  .ticket { padding:.9rem .84rem; }
+  .ticket small { font-size:.6rem; letter-spacing:0 }
+}
+@media(max-width:370px) { .nav-actions {gap:.55rem} .ticket {padding:.8rem .55rem} }
+@media(prefers-reduced-motion:reduce){.ticket:hover{transform:none}}
+[data-still] .ticket:hover{ transform:none }
+#works-title,#tome-title,#crest-grid {scroll-margin-top:calc(var(--nav-height) + 1rem)}
