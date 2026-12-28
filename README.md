@@ -2,7 +2,7 @@
 
 [**个人主页**](https://poetheart.github.io/)　·　[作品](https://poetheart.github.io/works/)　·　[学习中心](https://poetheart.github.io/learn/)　·　[GitHub](https://github.com/PoetHeart)
 
-I build native macOS apps in Swift and AI teammates in Python and C#. This bilingual portfolio includes interface previews, animations, source code and downloads.
+Master’s Student at Lingnan University, Hong Kong (Computer Science Concentration) | Interested in AI Applications and Data Analytics | Technical Experience in Manufacturing
 
 ## 学习手记 · Study notes
 
@@ -10,6 +10,8 @@ I build native macOS apps in Swift and AI teammates in Python and C#. This bilin
 - [CDT516 SaaS 与智能制造系统设计](https://poetheart.github.io/learn/#cdt516)
 - [CDT519 数据驱动的批判与分析性思维](https://poetheart.github.io/learn/#cdt519)
 - [机器学习与研究实践](https://poetheart.github.io/learn/#ml) · [Python 实验](learn/labs/README.md)
+
+初学者可先用[六批模拟订单训练一个模型](https://poetheart.github.io/learn/#ml-01/start)，再读 39 节机器学习手记。每节附两篇深入讲解，链接末尾加 /deep-1 或 /deep-2 可直接定位。[实验包](https://poetheart.github.io/learn/labs.zip)收录九章 Jupyter Notebook、Python 脚本与参考输出。
 
 课程选题依据[岭南大学研究生院科目简介](https://www.ln.edu.hk/sgs/f/page/114332/CDT_TPG.pdf)。这些中文学习手记和自测由 AI 辅助编写，为个人学习资料。机器学习是独立进阶路线。每本手记附分章 Markdown、JSON 与 PDF。题库与解析公开，学习进度与错题仅保存在当前浏览器。
 

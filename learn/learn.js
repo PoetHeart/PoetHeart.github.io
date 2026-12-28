@@ -1,3 +1,4 @@
+import {explanations,trainingLab} from './reading.js';
 import {experiment} from './steps.js';
 
 const $=s=>document.querySelector(s);
@@ -94,9 +95,10 @@ function directory(b){
   <div class="book"><img src="${b.id}.svg" alt=""><div><div class="chapter-rubric">${b.id.toUpperCase()} · ${b.en}</div><h1>${b.title}</h1><p>${b.route}</p>
     <div class="actions"><a class="solid" href="#${(flat(b).find(d=>!state.done.includes(d.id))||flat(b)[0]).id}">${count(b)?'继续学习':'开始学习'} →</a>${downloads(b)}</div></div>
   </div>
+  ${b.primerFile?`<a class="first-lesson" href="#ml-01/start"><div><div class="kicker">从零开始　/　导学</div><strong>用六批订单训练第一个模型</strong><p>从一个车间问题出发，亲手调一条直线。训练时隐藏后两批的用时，再对照预测。</p></div><span aria-hidden="true">→</span></a>`:''}
   <div class="columns"><div><h2>章节目录</h2>${meter(b)}<p class="meta">▷　含分步实验</p><div class="toc">${toc(b)}</div></div>
   <aside class="scope"><h3>${b.label}</h3><p>${b.scope}</p><p>${b.boundary}</p><p>${b.dataNote}</p>
-  ${b.source?`<a href="${b.source}">核对校方简介 ↗</a>`:labLink}
+  ${b.source?`<a href="${b.source}">核对校方简介 ↗</a>`:labLink+'<p>内含九章 Jupyter Notebook、独立脚本和参考输出。点击正文中的“查看解题过程”即可核对推理题。只有节末自测计入学习进度。</p>'}
   <h3>试一试</h3>${flat(b).filter(d=>d.demo).map(d=>`<a class="demo-link" href="#${d.id}/demo">▷　${d.title}</a>`).join('')}</aside></div></div>`;
 }
 function quiz(d){
@@ -121,6 +123,16 @@ function quiz(d){
     out.innerHTML=`<strong>${picked===undefined?'答案':correct?'答对了，已标记学完':'再想一想，已加入错题'} · ${'ABC'[d.answer]}</strong><p>${escape(d.why)}</p><button class="thin retry">重新作答</button>`;
   };
 }
+function start(b,d){
+  app.innerHTML=`<div class="wrap beginner"><article class="paper">${crumbs(b)}
+  <div class="kicker">ML　/　从零开始　·　模拟案例</div>
+  <h1>用六批订单训练第一个模型</h1>
+  <p class="term">First model · Training, validation and testing</p>
+  <div class="jump"><a href="#ml-01/fit">调节预测线</a><a href="#ml-01">第一节 →</a><a href="books/ml.pdf" download>PDF ↓</a></div>
+  ${explanations(d,escape,true)}
+  <div class="turn"><a href="#ml">返回目录</a><a class="solid" href="#ml-01">第一节 · Python 与样本矩阵 →</a></div></article></div>`;
+  trainingLab($('#fit-lab'));
+}
 function read(b,d){
   const lessons=flat(b),i=lessons.findIndex(x=>x.id===d.id);
   const link=(x,label)=>x?`<a href="#${x.id}"><small>${label}</small>${x.title}</a>`:`<a href="#${b.id}">返回目录</a>`;
@@ -132,12 +144,14 @@ function read(b,d){
     <div class="kicker">${d.id.toUpperCase()}　/　${d.group}　<b data-badge="${d.id}"></b></div>
     <h1>${escape(d.title)}</h1><p class="term">${escape(d.en)}</p>
     <div class="jump"><a href="#${d.id}/case">算例</a>${hasDemo?`<a href="#${d.id}/demo">▷ 分步实验</a>`:''}<a href="#${d.id}/quiz">自测</a><a href="books/${b.id}.pdf" download>PDF ↓</a></div>
+    ${d.deep?`<nav class="reading-map" aria-label="本节详解">${d.primer?'<a href="#ml-01/start"><span>导学</span>用六批订单训练第一个模型</a>':''}${d.deep.map((v,i)=>`<a href="#${d.id}/deep-${i+1}"><span>详解 0${i+1}</span>${escape(v.title)}</a>`).join('')}</nav>`:''}
     <p class="lead">${escape(d.idea)}</p><h2>原理与条件</h2><p>${escape(d.theory)}</p>
     <section id="case" class="case"><h2>案例推演</h2><small>${d.lab?'本地实测 · 自主研究':['ml-34','cdt519-19'].includes(d.id)?'论文数据 · 来源见阅读依据':'自主练习 · 模拟数据，引用资料另注'}</small><p>${escape(d.case)}</p>
     ${d.code?`<pre><code>${escape(d.code)}</code></pre>`:''}
     ${d.lab?labLink+'<p>解压后按 README.md 安装依赖，运行脚本并与 results.json 核对。</p>':''}</section>
     <div class="trap"><strong>易错点</strong><p>${escape(d.trap)}</p></div>
     ${hasDemo?'<section id="demo"></section>':''}
+    ${explanations(d,escape)}
     <section id="quiz"></section>
     ${d.related.length?`<h2>关联学习</h2><div class="related">${d.related.map(x=>`<a class="line" href="#${x}"><small>${x.toUpperCase()}</small> ${escape(index[x].title)} ↗</a>`).join('')}</div>`:''}
     <h2>阅读依据</h2><ul class="refs">${d.refs.map(([name,url])=>`<li><a target="_blank" rel="noopener" href="${escape(url)}">${escape(name)} ↗</a></li>`).join('')}</ul>
@@ -188,11 +202,14 @@ async function render(){
       }
       if(mine!==stamp)return;
       const d=cache[b.id].lessons.find(x=>x.id===id);
-      if(app.dataset.current!==id||!anchor)read(b,d);
-      document.title=d.title+' · '+b.id.toUpperCase();
+      const guide=d.primer && (anchor==='start'||anchor==='fit');
+      if(guide){if(!$('.beginner')||app.dataset.current!==id)start(b,d)}
+      else if(app.dataset.current!==id||!anchor||$('.beginner'))read(b,d);
+      document.title=guide?'用六批订单训练第一个模型 · ML':d.title+' · '+b.id.toUpperCase();
     }else{app.innerHTML='<div class="wrap"><h1>未找到章节</h1><a href="#">返回学习中心</a></div>'}
     app.dataset.current=id;update();
-    if(anchor&&/^(demo|quiz|case|ch-\d+)$/.test(anchor)&&document.getElementById(anchor)){
+    if(anchor==='fit'&&$('.beginner'))$('#fit-lab').scrollIntoView({behavior:'instant',block:'start'});
+    else if(anchor&&/^(demo|quiz|case|deep-[12]|ch-\d+)$/.test(anchor)&&document.getElementById(anchor)){
       document.getElementById(anchor).scrollIntoView({behavior:'instant',block:'start'});
     }else{scrollTo({top:0,behavior:'instant'});app.focus({preventScroll:true})}
   }catch(e){if(mine===stamp)error(e,b)}

@@ -60,8 +60,17 @@ def orders():
               'both': full, 'invalid_future_label': predict(np.column_stack([X,y]))}
     cuts = {k:float(min(grid, key=lambda t: losses(p,val,t).sum()))
             for k,p in models.items()}
+    def confusion(p, part, cut):
+        observed, flag = y[part] == 1, p[part] >= cut
+        counts = dict(TP=int((flag & observed).sum()), FP=int((flag & ~observed).sum()),
+                      TN=int((~flag & ~observed).sum()), FN=int((~flag & observed).sum()))
+        assert sum(counts.values()) == len(observed)
+        assert counts["FP"] + 5*counts["FN"] == losses(p,part,cut).sum()
+        return counts
+    validation = {f"{t:.2f}":confusion(full,val,t) for t in grid}
     def evaluate(k, p):
-        return dict(threshold=cuts[k], auc=roc_auc_score(y[te],p[te]),
+        return dict(threshold=cuts[k], test_counts=confusion(p,te,cuts[k]),
+                    auc=roc_auc_score(y[te],p[te]),
                     brier=brier_score_loss(y[te],p[te]),
                     cost=int(losses(p,te,cuts[k]).sum()))
     results = {k:evaluate(k,p) for k,p in models.items()}
@@ -69,6 +78,7 @@ def orders():
     delta = losses(full,te,cuts['both'])-losses(models['constant'],te,cuts['constant'])
     reps = np.random.default_rng(513).choice(delta, (2000,len(delta))).mean(1)
     return dict(positives=[int(y[s].sum()) for s in (tr,val,te)], models=results,
+                both_validation_counts=validation,
                 mean_cost_change=float(delta.mean()),
                 percentile95=np.quantile(reps,[.025,.975]).tolist())
 
@@ -89,6 +99,8 @@ def attention():
     h = 1e-5
     fd = [(forward(q+h*b)[1]-forward(q-h*b)[1])/(2*h) for b in np.eye(2)]
     assert p[2] == 0 and np.allclose(grad, fd, rtol=0, atol=1e-7)
+    V[2] = 0.
+    assert forward(q)[1] == out
     return dict(weights=p.tolist(), value=out, gradient=grad.tolist(), finite_diff=fd)
 
 
