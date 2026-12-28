@@ -150,10 +150,25 @@ function read(b,d){
   const nav=side.querySelector('.toc');
   nav.scrollTop=Math.max(0,nav.querySelector('.selected').offsetTop-nav.clientHeight*.52);
 }
-async function json(name){
-  const r=await fetch('books/'+name+'.json');
-  if(!r.ok)throw new Error(r.status);
-  return r.json();
+// Retry only static book reads. A dropped connection should not strand the reader.
+const pending=new Map();
+async function requestBook(name){
+  for(let attempt=0;attempt<3;attempt++){
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),[5500,8500,15000][attempt]);
+    try{
+      const r=await fetch('books/'+name+'.json',{signal:controller.signal});
+      if(!r.ok)throw new Error(r.status);
+      return await r.json();
+    }catch(e){
+      if(attempt===2)throw e;
+      await new Promise(resolve=>setTimeout(resolve,250*(attempt+1)));
+    }finally{clearTimeout(timeout)}
+  }
+}
+function json(name){
+  if(!pending.has(name))pending.set(name,requestBook(name).finally(()=>pending.delete(name)));
+  return pending.get(name);
 }
 async function render(){
   const mine=++stamp;
@@ -165,7 +180,12 @@ async function render(){
     if(!id){shelf();document.title=title}
     else if(id===b?.id){directory(b);document.title=b.title+' · '+title}
     else if(b && Object.hasOwn(index,id)){
-      if(!cache[b.id])cache[b.id]=await json(b.id);
+      if(!cache[b.id]){
+        delete app.dataset.current;
+        app.innerHTML=`<div class="wrap" role="status">正在载入 ${b.id.toUpperCase()}…　<a href="books/${b.id}.pdf" download>下载 PDF ↓</a></div>`;
+        scrollTo({top:0,behavior:'instant'});
+        cache[b.id]=await json(b.id);
+      }
       if(mine!==stamp)return;
       const d=cache[b.id].lessons.find(x=>x.id===id);
       if(app.dataset.current!==id||!anchor)read(b,d);
@@ -175,12 +195,15 @@ async function render(){
     if(anchor&&/^(demo|quiz|case|ch-\d+)$/.test(anchor)&&document.getElementById(anchor)){
       document.getElementById(anchor).scrollIntoView({behavior:'instant',block:'start'});
     }else{scrollTo({top:0,behavior:'instant'});app.focus({preventScroll:true})}
-  }catch(e){if(mine===stamp)error(e)}
+  }catch(e){if(mine===stamp)error(e,b)}
 }
-function error(e){
+function error(e,b){
   console.error(e);
-  app.innerHTML='<div class="wrap"><p>教材加载遇到问题。请检查网络后重试。</p><button class="thin">重新加载</button></div>';
-  app.querySelector('button').onclick=()=>location.reload();
+  delete app.dataset.current;
+  const ids=b?[b.id]:['cdt513','cdt516','cdt519','ml'];
+  app.innerHTML=`<div class="wrap"><p role="alert">教材暂时无法载入。请检查网络，或直接下载阅读版。</p>
+    <div class="actions"><button class="thin">重新加载</button>${ids.map(id=>`<a href="books/${id}.pdf" download>${id.toUpperCase()} PDF ↓</a>`).join(' ')}</div></div>`;
+  app.querySelector('button').onclick=()=>b?render():location.reload();
 }
 try{
   catalog=await json('catalog');
