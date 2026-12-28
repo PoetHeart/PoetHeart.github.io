@@ -9,8 +9,7 @@
   } catch {}
   const labels = {
     brandSub: 'Alec’s Notes', works: 'Projects', learn: 'Study',
-    langBtn: '中文', heroEpithet: 'Independent developer · macOS & AI agents',
-    heroManifesto: 'I’m a master’s student at Lingnan University in Hong Kong. I build Mac apps in Swift and AI teammates in Python and C#. Two of my projects help me read English documents and keep my Stardew Valley farm running while I explore the mines.'
+    langBtn: '中文', heroEpithet: 'Master’s Student · Computer Science'
   };
   const copy = [...document.querySelectorAll('[data-i18n]')].map(el => [el,el.textContent,labels[el.dataset.i18n]]);
   const art = document.querySelector('.hero-art-backdrop'), alt = art.getAttribute('aria-label');
