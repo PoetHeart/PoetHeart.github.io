@@ -1,4 +1,4 @@
-import {explanations,trainingLab} from './reading.js';
+import {explanations,trainingLab,exercises} from './reading.js?v=motion1';
 import {experiment} from './steps.js';
 
 const $=s=>document.querySelector(s);
@@ -60,7 +60,7 @@ review.addEventListener('click',e=>{if(e.target.closest('a')){delete app.dataset
 const downloads=b=>`<div class="downloads"><a download href="books/${b.id}.pdf">PDF ↓</a><a download href="books/${b.id}.zip">Markdown ↓</a><a download href="books/${b.id}.json">JSON ↓</a>${b.id==='ml'?'<a href="labs.zip" download>Python 实验 ↓</a>':''}</div>`;
 const crumbs=b=>`<div class="crumbs"><a href="#">学习中心</a><span> / </span><a href="#${b.id}">${b.id.toUpperCase()} 目录</a></div>`;
 function list(d,current=''){
-  return `<a href="#${d.id}" class="row ${d.id===current?'selected':''}" ${d.id===current?'aria-current="location"':''}><span class="num">${d.id.split('-')[1]}</span><span>${escape(d.title)}${d.demo?'<i title="分步实验" aria-label="有分步实验"> ▷</i>':''}</span><b data-badge="${d.id}"></b></a>`;
+  return `<a href="#${d.id}" class="row ${d.id===current?'selected':''}" ${d.id===current?'aria-current="location"':''}><span class="num">${d.id.split('-')[1]}</span><span>${escape(d.title)}${d.id.startsWith('ml-')?'<i title="原理动画" aria-label="原理动画"> ▷</i>':d.demo?'<i title="分步实验" aria-label="有分步实验"> ▷</i>':''}</span><b data-badge="${d.id}"></b></a>`;
 }
 function toc(b,current=''){
   return b.chapters.map((c,i)=>`<section id="ch-${i+1}"><h3><a href="#${b.id}/ch-${i+1}">${n2(i+1)}　${escape(c.title)}</a></h3>${c.lessons.map(d=>list(d,current)).join('')}</section>`).join('');
@@ -96,10 +96,10 @@ function directory(b){
     <div class="actions"><a class="solid" href="#${(flat(b).find(d=>!state.done.includes(d.id))||flat(b)[0]).id}">${count(b)?'继续学习':'开始学习'} →</a>${downloads(b)}</div></div>
   </div>
   ${b.primerFile?`<a class="first-lesson" href="#ml-01/start"><div><div class="kicker">从零开始　/　导学</div><strong>用六批订单训练第一个模型</strong><p>从一个车间问题出发，亲手调一条直线。训练时隐藏后两批的用时，再对照预测。</p></div><span aria-hidden="true">→</span></a>`:''}
-  <div class="columns"><div><h2>章节目录</h2>${meter(b)}<p class="meta">▷　含分步实验</p><div class="toc">${toc(b)}</div></div>
+  <div class="columns"><div><h2>章节目录</h2>${meter(b)}<p class="meta">▷　${b.id==='ml'?'39 节原理动画 · 点进章节即可播放':'含分步实验'}</p><div class="toc">${toc(b)}</div></div>
   <aside class="scope"><h3>${b.label}</h3><p>${b.scope}</p><p>${b.boundary}</p><p>${b.dataNote}</p>
-  ${b.source?`<a href="${b.source}">核对校方简介 ↗</a>`:labLink+'<p>内含九章 Jupyter Notebook、独立脚本和参考输出。点击正文中的“查看解题过程”即可核对推理题。只有节末自测计入学习进度。</p>'}
-  <h3>试一试</h3>${flat(b).filter(d=>d.demo).map(d=>`<a class="demo-link" href="#${d.id}/demo">▷　${d.title}</a>`).join('')}</aside></div></div>`;
+  ${b.source?`<a href="${b.source}">核对校方简介 ↗</a>`:labLink+'<p>内含九章 Jupyter Notebook、独立脚本和参考输出。点击节末的“查看解题过程”即可核对推理题。只有节末自测计入学习进度。</p>'}
+  ${b.id==='ml'?'<h3>动画选读</h3>'+['06','07','21','27','38'].map(num=>`<a class="demo-link" href="#ml-${num}/motion">▷　${index['ml-'+num].title}</a>`).join(''):''}<h3>分步实验</h3>${flat(b).filter(d=>d.demo).map(d=>`<a class="demo-link" href="#${d.id}/demo">▷　${d.title}</a>`).join('')}</aside></div></div>`;
 }
 function quiz(d){
   const node=$('#quiz');
@@ -136,28 +136,32 @@ function start(b,d){
 function read(b,d){
   const lessons=flat(b),i=lessons.findIndex(x=>x.id===d.id);
   const link=(x,label)=>x?`<a href="#${x.id}"><small>${label}</small>${x.title}</a>`:`<a href="#${b.id}">返回目录</a>`;
-  const hasDemo=!!d.demo;
+  const hasDemo=!!d.demo,ml=b.id==='ml';
   app.innerHTML=`<div class="reader wrap">
     <aside class="side">${crumbs(b)}<h2>${b.title}</h2>${meter(b)}${downloads(b)}<nav class="toc">${toc(b,d.id)}</nav></aside>
     <article class="paper">
     <div class="mobilecrumb">${crumbs(b)}</div>
     <div class="kicker">${d.id.toUpperCase()}　/　${d.group}　<b data-badge="${d.id}"></b></div>
     <h1>${escape(d.title)}</h1><p class="term">${escape(d.en)}</p>
-    <div class="jump"><a href="#${d.id}/case">算例</a>${hasDemo?`<a href="#${d.id}/demo">▷ 分步实验</a>`:''}<a href="#${d.id}/quiz">自测</a><a href="books/${b.id}.pdf" download>PDF ↓</a></div>
+    <div class="jump">${ml?`<a class="to-motion" href="#${d.id}/motion">▶ 原理动画</a>`:''}<a href="#${d.id}/case">算例</a>${hasDemo?`<a href="#${d.id}/demo">▷ 分步实验</a>`:''}<a href="#${d.id}/quiz">自测</a><a href="books/${b.id}.pdf" download>PDF ↓</a></div>
     ${d.deep?`<nav class="reading-map" aria-label="本节详解">${d.primer?'<a href="#ml-01/start"><span>导学</span>用六批订单训练第一个模型</a>':''}${d.deep.map((v,i)=>`<a href="#${d.id}/deep-${i+1}"><span>详解 0${i+1}</span>${escape(v.title)}</a>`).join('')}</nav>`:''}
     <p class="lead">${escape(d.idea)}</p><h2>原理与条件</h2><p>${escape(d.theory)}</p>
-    <section id="case" class="case"><h2>案例推演</h2><small>${d.lab?'本地实测 · 自主研究':['ml-34','cdt519-19'].includes(d.id)?'论文数据 · 来源见阅读依据':'自主练习 · 模拟数据，引用资料另注'}</small><p>${escape(d.case)}</p>
+    ${ml?`<div class="motion-slot" id="${hasDemo?'animation':'demo'}"><section id="motion" aria-label="原理动画"><p class="m-wait">正在准备动画，正文及练习可继续阅读。</p></section></div>`:''}
+    <section id="case"  class="case"><h2>案例推演</h2><small>${d.lab?'本地实测 · 自主研究':['ml-34','cdt519-19'].includes(d.id)?'论文数据 · 来源见阅读依据':'自主练习 · 模拟数据，引用资料另注'}</small><p>${escape(d.case)}</p>
     ${d.code?`<pre><code>${escape(d.code)}</code></pre>`:''}
     ${d.lab?labLink+'<p>解压后按 README.md 安装依赖，运行脚本并与 results.json 核对。</p>':''}</section>
     <div class="trap"><strong>易错点</strong><p>${escape(d.trap)}</p></div>
     ${hasDemo?'<section id="demo"></section>':''}
+    ${hasDemo&&ml?`<a class="to-motion" href="#${d.id}/motion">↑ 切换到原理动画</a>`:''}
     ${explanations(d,escape)}
+    ${ml?exercises(d,escape):''}
     <section id="quiz"></section>
     ${d.related.length?`<h2>关联学习</h2><div class="related">${d.related.map(x=>`<a class="line" href="#${x}"><small>${x.toUpperCase()}</small> ${escape(index[x].title)} ↗</a>`).join('')}</div>`:''}
     <h2>阅读依据</h2><ul class="refs">${d.refs.map(([name,url])=>`<li><a target="_blank" rel="noopener" href="${escape(url)}">${escape(name)} ↗</a></li>`).join('')}</ul>
     <div class="turn">${link(lessons[i-1],'← 上一节')}${link(lessons[i+1],'下一节 →')}</div>
     </article></div>`;
   quiz(d);
+  if(ml)attachMotion($('#motion'),d);
   if(hasDemo)experiment($('#demo'),d.demo,escape);
   if(d.id==='cdt516-12')$('#demo').insertAdjacentHTML('beforeend','<a class="line" href="#ml-12">下一站 · ML-12 分类阈值与决策成本 →</a>');
   const side=$('.side');
@@ -184,11 +188,30 @@ function json(name){
   if(!pending.has(name))pending.set(name,requestBook(name).finally(()=>pending.delete(name)));
   return pending.get(name);
 }
+let activePlayer;
+async function attachMotion(node,d){
+  const num=d.id.slice(3);
+  try{
+    const [{mount},{default:scene}]=await Promise.all([
+      import('./motion/player.js'),import('./motion/'+num+'.js')
+    ]);
+    if(!node.isConnected)return;
+    const top=node.getBoundingClientRect().bottom;
+    activePlayer=mount(node,scene,d,escape);
+    const offset=node.getBoundingClientRect().bottom-top;
+    if(top<=70)scrollBy({top:offset,behavior:'instant'});
+  }catch(e){
+    if(node.isConnected)node.innerHTML='<p class="m-wait" role="status">动画未能载入，可继续阅读原文或完成节末练习。 <button onclick="location.reload()">重新载入</button></p>';
+  }
+}
 async function render(){
   const mine=++stamp;
   if(review.open)review.close();
   const [id,anchor]=location.hash.slice(1).split('/');
   const b=catalog.find(x=>x.id===id.split('-')[0]);
+  if(activePlayer && (id!==app.dataset.current || !anchor || ['fit','start'].includes(anchor))){
+    activePlayer.destroy();activePlayer=null;
+  }else activePlayer?.pause();
   const title='学习中心 · Alec 的手记';
   try{
     if(!id){shelf();document.title=title}
@@ -209,7 +232,7 @@ async function render(){
     }else{app.innerHTML='<div class="wrap"><h1>未找到章节</h1><a href="#">返回学习中心</a></div>'}
     app.dataset.current=id;update();
     if(anchor==='fit'&&$('.beginner'))$('#fit-lab').scrollIntoView({behavior:'instant',block:'start'});
-    else if(anchor&&/^(demo|quiz|case|deep-[12]|ch-\d+)$/.test(anchor)&&document.getElementById(anchor)){
+    else if(anchor&&/^(motion|demo|quiz|case|deep-[12]|ch-\d+)$/.test(anchor)&&document.getElementById(anchor)){
       document.getElementById(anchor).scrollIntoView({behavior:'instant',block:'start'});
     }else{scrollTo({top:0,behavior:'instant'});app.focus({preventScroll:true})}
   }catch(e){if(mine===stamp)error(e,b)}

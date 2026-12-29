@@ -11,9 +11,7 @@ export function explanations(d, escape, intro=false){
       ${page.parts.map(([title,text],j)=>`<h3><span>0${j+1}</span>${escape(title)}</h3><p>${escape(text)}</p>`).join('')}
       ${page.code?`<div class="code-sample"><div>Python 核对　<a href="labs.zip" download>下载实验包 ↓</a></div><pre><code>${escape(page.code)}</code></pre></div>`:''}
       ${intro&&i===1?'<div id="fit-lab"></div>':''}
-      <div class="practice"><b>试着回答</b><p>${escape(page.q)}</p>
-        <details><summary>查看解题过程</summary><p>${escape(page.solution)}</p></details>
-      </div>
+      ${intro?practice(page,escape):'<a class="to-motion" href="#'+d.id+'/motion">↖ 回看本节动画</a>'}
       ${refs?`<div class="further">延伸阅读　${refs}</div>`:''}
     </section>`;
   }).join('');
@@ -79,4 +77,14 @@ export function trainingLab(node){
     draw();
   };
   draw();
+}
+
+function practice(page,escape,num=''){
+  return `<div class="practice"><b>${num||"试着回答"}</b><p>${escape(page.q)}</p>
+        <details><summary>查看解题过程</summary><p>${escape(page.solution)}</p></details>
+      </div>`;
+}
+export function exercises(d,escape){
+  if(!d.deep?.length)return '';
+  return '<section class="end-practice"><h2>节末练习</h2>'+d.deep.map((page,i)=>practice(page,escape,'推理题 0'+(i+1)+' · '+escape(page.title))).join('')+'</section>';
 }

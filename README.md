@@ -13,6 +13,8 @@ Master’s Student at Lingnan University, Hong Kong (Computer Science Concentrat
 
 初学者可先用[六批模拟订单训练一个模型](https://poetheart.github.io/learn/#ml-01/start)，再读 39 节机器学习手记。每节附两篇深入讲解，链接末尾加 /deep-1 或 /deep-2 可直接定位。[实验包](https://poetheart.github.io/learn/labs.zip)收录九章 Jupyter Notebook、Python 脚本与参考输出。
 
+每节机器学习手记都可在编号后加 /motion 直达原理动画，如[线性回归](https://poetheart.github.io/learn/#ml-06/motion)、[梯度下降](https://poetheart.github.io/learn/#ml-07/motion)、[注意力](https://poetheart.github.io/learn/#ml-27/motion)。播放时可切换智能分步、手动逐步与连续播放。点击进度条上的分段可跳步，圆点标出讲解停顿。修改参数默认对比重算，梯度下降、梯度提升和 Adam 也支持从当前步骤起调整学习率。公式在浏览器内用 [KaTeX](learn/motion/katex/LICENSE.txt) 排版。新增场景可沿用 [绘图函数](learn/motion/pen.js) 与[第 6 节的结构](learn/motion/06.js)。
+
 课程选题依据[岭南大学研究生院科目简介](https://www.ln.edu.hk/sgs/f/page/114332/CDT_TPG.pdf)。这些中文学习手记和自测由 AI 辅助编写，为个人学习资料。机器学习是独立进阶路线。每本手记附分章 Markdown、JSON 与 PDF。题库与解析公开，学习进度与错题仅保存在当前浏览器。
 
 学习中心使用静态目录 [catalog.json](learn/books/catalog.json)，按需加载课程。每节使用稳定编号，例如 [cdt516-12](https://poetheart.github.io/learn/#cdt516-12)。可在编号后追加 /case、/demo 或 /quiz 直达相应部分。新增课程时更新目录、教材文件和封面，保留原编号。作品清单位于 app.js，首页保留旧项目链接的跳转。
