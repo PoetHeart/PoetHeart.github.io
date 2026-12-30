@@ -9,15 +9,15 @@
       langBtn: "EN", works: "作品", learn: "学习",
       atlasEyebrow: "SELECTED WORKS",
       atlasTitle: "作品图鉴",
-      atlasSub: "选一个作品，查看演示、源码和下载方式。",
+      details: "项目详情", download: "下载",
       home: "首页",
       searchLabel: "检索作品",
-      searchHint: "输入项目名、功能或技术栈",
+      searchHint: "搜索作品、功能或技术栈",
       noMatch: "没有匹配的作品",
-      preview: "预览",
+      preview: "查看演示",
       source: "源码",
-      guide: "安装",
-      live: "看板",
+      guide: "安装说明",
+      live: "打开看板",
       statLang: "技术栈",
       statRealm: "运行平台",
       statVersion: "版本",
@@ -36,15 +36,15 @@
       langBtn: "中文", works: "Works", learn: "Learn",
       atlasEyebrow: "PROJECT INDEX",
       atlasTitle: "Selected Works",
-      atlasSub: "Choose a project to see demos, source code and downloads.",
+      details: "Details", download: "Download",
       home: "Home",
       searchLabel: "Search projects",
       searchHint: "Name, feature or technology",
       noMatch: "No matching projects",
-      preview: "Demo",
+      preview: "View demo",
       source: "Code",
-      guide: "Setup",
-      live: "Live",
+      guide: "Setup guide",
+      live: "Open board",
       statLang: "Stack",
       statRealm: "Platform",
       statVersion: "Release",
@@ -457,9 +457,11 @@
   try { userPaused = localStorage.getItem("alec-still") === "yes"; } catch {}
 
   const isStill = () => userPaused || reduced.matches;
+  const sky = startSky(document.getElementById("sky"));
 
   function syncMotion() {
     const paused = isStill();
+    sky(paused);
     document.documentElement.toggleAttribute("data-still", paused);
     const label = currentLang === "zh"
       ? (paused ? "播放动效" : "暂停动效")
@@ -474,7 +476,7 @@
   function refreshMotion() {
     syncMotion();
     if (isStill()) {
-      document.querySelectorAll(".tome-right, #tome-portrait, #preview-stage-img").forEach((element) => {
+      document.querySelectorAll(".showcase-copy, #showcase-image, #preview-stage-img").forEach((element) => {
         element.getAnimations?.().forEach((animation) => animation.cancel());
       });
     }
@@ -505,34 +507,40 @@
   const hits = document.getElementById("hits");
 
   function renderCrests() {
-    const labels = I18N[currentLang];
     crestGridEl.innerHTML = PROJECTS.map((project, index) => {
       const copy = project[currentLang];
-      // GPT-Assistant ships in its repository and links separately to setup instructions.
-      const inRepo = project.id === "gpt-assistant";
-      const source = inRepo ? copy.primaryUrl : copy.secondaryUrl;
-      const action = inRepo ? copy.secondaryUrl : copy.primaryUrl;
-      const actionLabel = project.file ? project.file + " ↓" : (inRepo ? labels.guide : labels.live) + " ↗";
       return `
-        <article class="card cover-${project.id}">
-          <div class="card-main">
-            <img src="/works/covers/${project.id}.svg" alt="" width="320" height="180" />
-            <div class="pad">
-              <div class="kicker">${number(index + 1)}　/　${copy.job} <span aria-hidden="true">↗</span></div>
-              <h2><button type="button" class="crest-item" data-project="${project.id}"
-                aria-pressed="${project.id === activeId}" aria-controls="chronicle-tome">${copy.name}</button></h2>
-              <p>${copy.brief}</p>
-              <div class="stack">${project.lang}</div>
-            </div>
-          </div>
-          <div class="downloads">
-            <a href="#${project.id}-preview" aria-label="${copy.name} · ${labels.preview}">${labels.preview} ↗</a>
-            <a href="${source}" target="_blank" rel="noopener" aria-label="${copy.name} · ${labels.source}">${labels.source} ↗</a>
-            <a href="${action}" target="_blank" rel="noopener" aria-label="${copy.name} · ${inRepo ? copy.secondaryLabel : copy.primaryLabel}">${actionLabel}</a>
-          </div>
-        </article>
-      `;
+        <button type="button" class="crest-item" data-project="${project.id}"
+          aria-pressed="${project.id === activeId}" aria-controls="showcase chronicle-tome"
+          aria-label="${copy.name} · ${copy.job}">
+          <span class="crest-no">${number(index + 1)}</span>
+          <img src="${cover(project)}" width="68" height="60" alt="" />
+          <span class="crest-info"><strong>${copy.name}</strong><small>${copy.job}</small></span>
+          <svg width="14" height="18" viewBox="0 0 14 18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 3 6 6-6 6"/></svg>
+        </button>`;
     }).join("");
+  }
+
+  function renderShowcase(project, index) {
+    const copy = project[currentLang];
+    const labels = I18N[currentLang];
+    const inRepo = project.id === "gpt-assistant";
+    const link = document.getElementById("showcase-link");
+    const image = document.getElementById("showcase-image");
+    image.src = cover(project);
+    document.getElementById("showcase").dataset.art = project.id;
+    document.querySelector(".file-number").textContent = "PROJECT  /  " + number(index + 1);
+    document.getElementById("showcase-job").textContent = copy.job;
+    document.getElementById("showcase-name").textContent = copy.name;
+    document.getElementById("showcase-summary").textContent = copy.brief;
+    document.getElementById("showcase-details").href = "#" + project.id;
+    document.getElementById("showcase-source").href = inRepo ? copy.primaryUrl : copy.secondaryUrl;
+    link.href = inRepo ? copy.secondaryUrl : copy.primaryUrl;
+    link.querySelector(".down-icon").toggleAttribute("hidden", !project.file);
+    link.querySelector("span").textContent = project.file ? labels.download + " " + project.file :
+      (inRepo ? labels.guide : labels.live) + " ↗";
+    document.querySelector(".screen-count strong").textContent = number(index + 1);
+    document.querySelector(".screen-count span").textContent = " / " + number(PROJECTS.length);
   }
 
   function searchProjects() {
@@ -581,7 +589,6 @@
     const button = event.target.closest("[data-project]");
     if (button) {
       selectProject(button.dataset.project);
-      document.getElementById("chronicle-tome").focus({ preventScroll: true });
       return;
     }
     const link = event.target.closest('a[href^="#"]');
@@ -603,6 +610,7 @@
     const meta = liveMeta[project.repo] ??= {};
 
     const index = projectIndex();
+    renderShowcase(project, index);
     document.getElementById("project-position").textContent = number(index + 1) + " / " + number(PROJECTS.length);
     document.getElementById("tome-portrait").src = cover(project);
     const icon = document.getElementById("tome-icon");
@@ -703,6 +711,8 @@
 
     const lb = document.getElementById("preview-lightbox");
     if (lb && !lb.hidden) {
+      document.getElementById("slide-position").textContent =
+        number(activePreviewIdx + 1) + " / " + number(slides.length) + "　" + curCopy.tab;
       showSlide(document.getElementById("lightbox-img"), cur);
       document.getElementById("lightbox-img").alt = curCopy.tab;
       document.getElementById("lightbox-caption").textContent = curCopy.caption;
@@ -714,6 +724,8 @@
     prev.setAttribute("aria-label", currentLang === "zh" ? "上一个项目" : "Previous project");
     next.setAttribute("aria-label", currentLang === "zh" ? "下一个项目" : "Next project");
     document.getElementById("preview-lightbox").setAttribute("aria-label", I18N[currentLang].previewSectionTitle);
+    document.getElementById("slide-prev").setAttribute("aria-label", currentLang === "zh" ? "上一张" : "Previous slide");
+    document.getElementById("slide-next").setAttribute("aria-label", currentLang === "zh" ? "下一张" : "Next slide");
     const dict = I18N[currentLang];
     search.placeholder = dict.searchHint;
     hits.hidden = true;
@@ -740,14 +752,13 @@
     });
     renderTome();
     if (changed && !isStill()) {
-      const pane = document.querySelector(".tome-right");
+      const pane = document.querySelector(".showcase-copy");
       pane.animate?.([
         { opacity: .42, transform: "translateY(6px)", transformOrigin: "left" },
         { opacity: 1, transform: "none", transformOrigin: "left" }
       ], { duration: 240, easing: "cubic-bezier(.22,.8,.25,1)" });
-      document.getElementById("tome-portrait").animate?.([{ opacity: .4 }, { opacity: 1 }], { duration: 270 });
+      document.getElementById("showcase-image").animate?.([{ opacity: .4 }, { opacity: 1 }], { duration: 270 });
     }
-    document.getElementById("chronicle-tome").scrollIntoView({ block: "start" });
   }
 
   langBtnEl.addEventListener("click", () => {
@@ -813,19 +824,18 @@
   /* Lightbox interactions */
   function initLightbox() {
     const trigger = document.getElementById("preview-zoom-trigger");
+    const demo = document.getElementById("showcase-demo");
     const lb = document.getElementById("preview-lightbox");
     const closeBtn = document.getElementById("lightbox-close");
-    if (!trigger || !lb || !closeBtn) return;
+    const back = document.getElementById("slide-prev");
+    const forward = document.getElementById("slide-next");
+    let opener;
 
-    function openLightbox() {
-      const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
-      const cur = (project.previews || [])[activePreviewIdx];
-      if (!cur) return;
-      const curCopy = cur[currentLang];
-      showSlide(document.getElementById("lightbox-img"), cur);
-      document.getElementById("lightbox-img").alt = curCopy.tab;
-      document.getElementById("lightbox-caption").textContent = curCopy.caption;
+    function openLightbox(event) {
+      opener = event.currentTarget;
+      if (opener === demo) activePreviewIdx = 0;
       lb.hidden = false;
+      renderPreviews(PROJECTS[projectIndex()]);
       closeBtn.focus({ preventScroll: true });
     }
 
@@ -834,10 +844,20 @@
       const large = document.getElementById("lightbox-img");
       delete large.dataset.slide;
       large.removeAttribute("src");
-      trigger.focus({ preventScroll: true });
+      opener.focus({ preventScroll: true });
+    }
+
+    function slideBy(delta) {
+      const project = PROJECTS[projectIndex()];
+      const len = project.previews.length;
+      activePreviewIdx = (activePreviewIdx + delta + len) % len;
+      renderPreviews(project);
     }
 
     trigger.addEventListener("click", openLightbox);
+    demo.addEventListener("click", openLightbox);
+    back.addEventListener("click", () => slideBy(-1));
+    forward.addEventListener("click", () => slideBy(1));
     closeBtn.addEventListener("click", closeLightbox);
     lb.addEventListener("click", (e) => {
       if (e.target === lb) closeLightbox();
@@ -846,16 +866,14 @@
       if (lb.hidden) return;
       if (e.key === "Escape") closeLightbox();
       if (e.key === "Tab") {
+        const controls = [closeBtn, back, forward];
+        const i = controls.indexOf(document.activeElement);
         e.preventDefault();
-        closeBtn.focus();
+        controls[(i + (e.shiftKey ? -1 : 1) + controls.length) % controls.length].focus();
       }
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-        const project = PROJECTS.find((p) => p.id === activeId) || PROJECTS[0];
-        const len = (project.previews || []).length;
-        if (len > 1) {
-          activePreviewIdx = (activePreviewIdx + (e.key === "ArrowRight" ? 1 : len - 1)) % len;
-          renderPreviews(project);
-        }
+        e.preventDefault();
+        slideBy(e.key === "ArrowRight" ? 1 : -1);
       }
     });
   }
