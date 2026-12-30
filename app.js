@@ -4,20 +4,20 @@
   const I18N = {
     zh: {
       brandSub: "Alec 的手记",
-      navAtlas: "作品图鉴",
-      navTome: "项目详情",
       navWaystones: "快捷下载",
-      navGithub: "GitHub",
+      navGithub: "GitHub ↗",
       langBtn: "EN", works: "作品", learn: "学习",
-      about: "关于我",
-      heroEpithet: "独立开发者\u00a0· macOS 应用与 AI 智能体",
-      heroManifesto:
-        "我在香港岭南大学读硕士，平时用 Swift 做 Mac 应用，也用 Python 和 C# 开发游戏里的 AI 队友。读英文时，我让译文跟着鼠标走。下矿前，我把农场交给大肥鱼。",
-      ctaAtlas: "浏览作品图鉴",
-      ctaGithub: "GitHub 主页",
       atlasEyebrow: "SELECTED WORKS",
       atlasTitle: "作品图鉴",
-      atlasSub: "选择项目，查看预览、版本与下载",
+      atlasSub: "选一个作品，查看演示、源码和下载方式。",
+      home: "首页",
+      searchLabel: "检索作品",
+      searchHint: "输入项目名、功能或技术栈",
+      noMatch: "没有匹配的作品",
+      preview: "预览",
+      source: "源码",
+      guide: "安装",
+      live: "看板",
       statLang: "技术栈",
       statRealm: "运行平台",
       statVersion: "版本",
@@ -26,38 +26,25 @@
       previewZoomHint: "点击放大",
       waystoneEyebrow: "QUICK ACCESS",
       waystoneTitle: "下载与主页",
-      waystoneSub: "直接获取最新 Mac 安装包，或前往 GitHub 查看全部源码",
-      ws1Sub: "MACOS APP · DMG",
-      ws1Title: "下载 Transter 实时翻译",
-      ws1Desc: "悬停查词，按 ⌘⇧T 翻译屏幕选区，或把系统音频实时转成双语字幕。",
-      ws1Go: "前往 Releases 下载",
-      ws2Sub: "MACOS APP · DMG",
-      ws2Title: "下载 MacIsland 灵动岛分屏",
-      ws2Desc: "拖动窗口到屏幕顶部即刻预览分屏，菜单栏一个图标查看电量、Wi-Fi 与音量。",
-      ws2Go: "前往 Releases 下载",
-      ws3Sub: "GITHUB PROFILE",
-      ws3Title: "前往 Alec 的 GitHub 主页",
-      ws3Desc: "浏览全部开源仓库源码、版本更新记录，或通过 Issues 反馈使用问题。",
-      ws3Go: "打开 github.com/PoetHeart",
       backTop: "返回顶部",
       footerText: "Alec (@PoetHeart) · 独立开发者 · macOS 应用与 AI 智能体"
     },
     en: {
       brandSub: "Alec’s Notes",
-      navAtlas: "Works",
-      navTome: "Details",
       navWaystones: "Downloads",
-      navGithub: "GitHub",
+      navGithub: "GitHub ↗",
       langBtn: "中文", works: "Works", learn: "Learn",
-      about: "About me",
-      heroEpithet: "Independent Developer\u00a0· macOS & AI Agents",
-      heroManifesto:
-        "I’m a master’s student at Lingnan University in Hong Kong. I build Mac apps in Swift and AI teammates in Python and C#. Two of my projects help me read English documents and keep my Stardew Valley farm running while I explore the mines.",
-      ctaAtlas: "Browse Works",
-      ctaGithub: "GitHub",
       atlasEyebrow: "PROJECT INDEX",
       atlasTitle: "Selected Works",
-      atlasSub: "Select a project for previews, releases and downloads.",
+      atlasSub: "Choose a project to see demos, source code and downloads.",
+      home: "Home",
+      searchLabel: "Search projects",
+      searchHint: "Name, feature or technology",
+      noMatch: "No matching projects",
+      preview: "Demo",
+      source: "Code",
+      guide: "Setup",
+      live: "Live",
       statLang: "Stack",
       statRealm: "Platform",
       statVersion: "Release",
@@ -66,19 +53,6 @@
       previewZoomHint: "Click to enlarge",
       waystoneEyebrow: "QUICK ACCESS",
       waystoneTitle: "Downloads & GitHub",
-      waystoneSub: "Grab the latest prebuilt Mac installers or browse full source code on GitHub",
-      ws1Sub: "MACOS APP · DMG",
-      ws1Title: "Download Transter for Mac",
-      ws1Desc: "Look up words on hover, translate a screen region with ⌘⇧T, or watch a video with live bilingual subtitles.",
-      ws1Go: "Go to Releases",
-      ws2Sub: "MACOS APP · DMG",
-      ws2Title: "Download MacIsland for Mac",
-      ws2Desc: "Drag windows to the top screen edge to snap with live preview, plus a 3-in-1 battery, Wi-Fi, and volume menu icon.",
-      ws2Go: "Go to Releases",
-      ws3Sub: "GITHUB PROFILE",
-      ws3Title: "Visit Alec on GitHub",
-      ws3Desc: "Browse open-source repositories, release changelogs, and issue trackers.",
-      ws3Go: "Open github.com/PoetHeart",
       backTop: "Back to top",
       footerText: "Alec (@PoetHeart) · Independent Developer · macOS & AI Agents"
     }
@@ -90,6 +64,7 @@
       repo: "transter",
       lang: "Swift 6",
       realm: "macOS 15+ (arm64)",
+      file: "DMG",
       defaultVersion: "v1.2.0",
       defaultStars: "MIT License",
       tags: ["Swift 6", "ScreenCaptureKit", "Vision OCR", "AXUIElement", "SpeechAnalyzer", "Ollama / LLM"],
@@ -128,7 +103,7 @@
       zh: {
         name: "Transter",
         job: "macOS 翻译工具",
-        brief: "菜单栏实时屏幕与音频翻译",
+        brief: "悬停查词、框选翻译，看视频时还能同步显示双语字幕。",
         tagline: "macOS 菜单栏实时屏幕与系统音频双语翻译工具",
         lore: "把鼠标停在英文单词上就能看释义，框一块屏幕就能实时看译文，播视频或开会时屏幕底部直接出双语字幕。",
         highlights: [
@@ -143,8 +118,8 @@
       },
       en: {
         name: "Transter",
-        job: "macOS Translator",
-        brief: "Live Screen & Audio Translator",
+        job: "Translator",
+        brief: "Look up words on hover, translate a screen region or watch with live bilingual subtitles.",
         tagline: "Word lookup, screen translation and live bilingual subtitles for macOS",
         lore: "Hover over any English word for an instant definition, frame any screen region for live translation, or turn speaker audio directly into floating bilingual subtitles.",
         highlights: [
@@ -163,6 +138,7 @@
       repo: "farmguard-stardew",
       lang: "C# & Python",
       realm: "Stardew 1.6 (SMAPI 4)",
+      file: "ZIP",
       defaultVersion: "v1.0.0",
       defaultStars: "MIT License",
       tags: ["C#", "Python", "SMAPI 4.x", "Game Mod", "State Verification", "DeepSeek / OpenAI"],
@@ -201,7 +177,7 @@
       zh: {
         name: "FarmGuard",
         job: "星露谷 AI 模组",
-        brief: "星露谷存档驱动 AI 队友",
+        brief: "让 AI 队友照料农场、采购种子，陪你下矿战斗。",
         tagline: "大肥鱼 ×《星露谷物语 1.6》基于真实存档状态校验的 AI 队友 Mod",
         lore: "比如你说「帮我买 20 个防风草种子」，她会先看当前存档里皮埃尔的店开没开门、金币够不够，校验通过才真正动手。",
         highlights: [
@@ -216,8 +192,8 @@
       },
       en: {
         name: "FarmGuard",
-        job: "Stardew AI Mod",
-        brief: "Save-Grounded Stardew Companion",
+        job: "Stardew mod",
+        brief: "Ask an AI teammate to tend crops, buy seeds or join you in the mines in Stardew Valley.",
         tagline: "Save-State Verified LLM Co-Op Companion Mod for Stardew Valley 1.6",
         lore: "Ask her to buy 20 parsnip seeds and she checks your actual save file first—whether Pierre's shop is open and whether you have enough gold—before acting.",
         highlights: [
@@ -237,6 +213,7 @@
       icon: "/assets/macisland-icon.png",
       lang: "Swift",
       realm: "macOS 14+ (Universal)",
+      file: "DMG",
       defaultVersion: "v0.7.1",
       defaultStars: "MIT License",
       tags: ["Swift", "SwiftUI", "AppKit", "Window Snapping", "CoreWLAN", "IOBluetooth"],
@@ -274,8 +251,8 @@
       ],
       zh: {
         name: "MacIsland",
-        job: "macOS 窗口与连接",
-        brief: "灵动岛分屏与原生连接面板",
+        job: "macOS 分屏工具",
+        brief: "拖动窗口到屏幕顶部即可分屏，在菜单栏管理无线连接。",
         tagline: "灵动岛分屏与无线连接管理",
         lore: "把窗口拖到屏幕顶部即可分屏，点击菜单栏图标就能管理 Wi-Fi 和蓝牙。支持登录时自动启动。",
         highlights: [
@@ -290,8 +267,8 @@
       },
       en: {
         name: "MacIsland",
-        job: "macOS Utility",
-        brief: "Notch Window Snap & Connectivity",
+        job: "Mac utility",
+        brief: "Snap windows at the top of the screen and manage Wi-Fi and Bluetooth from the menu bar.",
         tagline: "Window snapping and wireless controls for Mac",
         lore: "Drag a window to the top of the screen, preview the layout, then release to snap it into place. Click the menu bar icon to manage Wi-Fi and Bluetooth. You can also set MacIsland to launch at login.",
         highlights: [
@@ -360,7 +337,7 @@
       zh: {
         name: "GPT-Assistant",
         job: "macOS 桌面伴侣",
-        brief: "跟随 Codex 状态的小龙娘桌宠",
+        brief: "小龙娘跟着 Codex 敲键盘，等你确认时就抬头看你。",
         tagline: "跟随 Codex 工作状态切换动作的 macOS 桌宠",
         lore: "跑任务时持续认真敲键盘，停下来等你确认时托腮抬眼看着你，闲着的时候偶尔眨眼走动。",
         highlights: [
@@ -375,8 +352,8 @@
       },
       en: {
         name: "GPT-Assistant",
-        job: "Desktop Companion",
-        brief: "Codex-Synced macOS Companion",
+        job: "Desktop pet",
+        brief: "A desktop pet types while Codex works and looks up when it needs your reply.",
         tagline: "A macOS desktop pet that responds to Codex activity",
         lore: "Types away while tasks are running, rests her chin and looks up when waiting for your answer, and blinks or wanders quietly while idle.",
         highlights: [
@@ -433,7 +410,7 @@
       zh: {
         name: "501busweb",
         job: "实时通勤网页",
-        brief: "城巴 B3A 深圳湾实时到站看板",
+        brief: "选好上车站，查看往深圳湾口岸的三班 B3A 还有多久到。",
         tagline: "香港城巴 B3A（山景邨 → 深圳湾口岸）零依赖实时到站预测看板",
         lore: "打开网页就能看所选车站接下来三班 B3A 还有几分钟到站，不用装依赖，也不用填任何 API 密钥。",
         highlights: [
@@ -448,8 +425,8 @@
       },
       en: {
         name: "501busweb",
-        job: "Live Transit Web",
-        brief: "Citybus B3A Live ETA Board",
+        job: "Bus tracker",
+        brief: "Pick a stop to see when the next three B3A buses to Shenzhen Bay Port will arrive.",
         tagline: "Zero-Dependency Real-Time Arrival Board for Hong Kong Citybus B3A to Shenzhen Bay",
         lore: "Open the page to check arrival minutes for the next three B3A buses at your stop—no dependencies to install and no API keys required.",
         highlights: [
@@ -511,16 +488,6 @@
   });
   reduced.addEventListener?.("change", refreshMotion);
 
-  const route = document.querySelector(".atlas-route");
-  if ("IntersectionObserver" in window) {
-    const observer = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      observer.disconnect();
-      if (!isStill()) route.classList.add("tracing");
-    });
-    observer.observe(route);
-  }
-
   const number = value => String(value).padStart(2, "0");
   const cover = project => "/assets/field/" + project.id + ".jpg";
   const prev = document.getElementById("prev-project");
@@ -534,28 +501,93 @@
   prev.addEventListener("click", () => stepProject(-1));
   next.addEventListener("click", () => stepProject(1));
 
+  const search = document.getElementById("search");
+  const hits = document.getElementById("hits");
+
   function renderCrests() {
+    const labels = I18N[currentLang];
     crestGridEl.innerHTML = PROJECTS.map((project, index) => {
       const copy = project[currentLang];
+      // GPT-Assistant ships in its repository and links separately to setup instructions.
+      const inRepo = project.id === "gpt-assistant";
+      const source = inRepo ? copy.primaryUrl : copy.secondaryUrl;
+      const action = inRepo ? copy.secondaryUrl : copy.primaryUrl;
+      const actionLabel = project.file ? project.file + " ↓" : (inRepo ? labels.guide : labels.live) + " ↗";
       return `
-        <button type="button" class="crest-item" data-project="${project.id}"
-                aria-pressed="${project.id === activeId}" aria-controls="chronicle-tome">
-          <span class="cover">
-            <img src="${cover(project)}" alt="" width="800" height="800" loading="lazy" />
-            <span class="cover-no" aria-hidden="true">${number(index + 1)}</span>
-          </span>
-          <span class="cover-info">
-            <span class="cover-title">${copy.name} <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 5l14 14M5 19h14V5"/></svg></span>
-            <span class="cover-brief">${copy.brief}</span>
-          </span>
-        </button>
+        <article class="card cover-${project.id}">
+          <div class="card-main">
+            <img src="/works/covers/${project.id}.svg" alt="" width="320" height="180" />
+            <div class="pad">
+              <div class="kicker">${number(index + 1)}　/　${copy.job} <span aria-hidden="true">↗</span></div>
+              <h2><button type="button" class="crest-item" data-project="${project.id}"
+                aria-pressed="${project.id === activeId}" aria-controls="chronicle-tome">${copy.name}</button></h2>
+              <p>${copy.brief}</p>
+              <div class="stack">${project.lang}</div>
+            </div>
+          </div>
+          <div class="downloads">
+            <a href="#${project.id}-preview" aria-label="${copy.name} · ${labels.preview}">${labels.preview} ↗</a>
+            <a href="${source}" target="_blank" rel="noopener" aria-label="${copy.name} · ${labels.source}">${labels.source} ↗</a>
+            <a href="${action}" target="_blank" rel="noopener" aria-label="${copy.name} · ${inRepo ? copy.secondaryLabel : copy.primaryLabel}">${actionLabel}</a>
+          </div>
+        </article>
       `;
     }).join("");
   }
 
-  crestGridEl.addEventListener("click", event => {
+  function searchProjects() {
+    const query = search.value.trim().toLowerCase();
+    hits.hidden = !query;
+    if (!query) return;
+    const found = PROJECTS.filter(p => {
+      const terms = [p.repo, p.lang, p.realm, ...p.tags];
+      for (const copy of [p.zh, p.en]) terms.push(copy.name, copy.job, copy.brief, copy.tagline, copy.lore, ...copy.highlights);
+      return terms.join(" ").toLowerCase().includes(query);
+    });
+    hits.innerHTML = found.map(p =>
+      `<a href="#${p.id}"><small>${p[currentLang].name}</small>　${p[currentLang].job}</a>`
+    ).join("") || `<p>${I18N[currentLang].noMatch}</p>`;
+  }
+
+  search.addEventListener("input", searchProjects);
+  search.addEventListener("focus", searchProjects);
+  const finder = search.closest(".finder");
+  // WebKit blurs the input before a pointer click on a result can complete.
+  hits.addEventListener("mousedown", event => {
+    if (event.button === 0 && event.target.closest("a")) event.preventDefault();
+  });
+  finder.addEventListener("focusout", event => {
+    if (!finder.contains(event.relatedTarget)) hits.hidden = true;
+  });
+  finder.addEventListener("keydown", event => {
+    if (event.isComposing) return;
+    if (hits.hidden && event.key === "ArrowDown") searchProjects();
+    if (hits.hidden) return;
+    if (event.key === "Escape") {
+      event.preventDefault();
+      search.focus();
+      hits.hidden = true;
+    } else if (event.key === "Enter" && event.target === search) {
+      hits.querySelector("a")?.click();
+    } else if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      const links = [search, ...hits.querySelectorAll("a")];
+      const step = event.key === "ArrowDown" ? 1 : -1;
+      links[(links.indexOf(event.target) + step + links.length) % links.length].focus();
+    }
+  });
+
+  document.getElementById("atlas").addEventListener("click", event => {
     const button = event.target.closest("[data-project]");
-    if (button) selectProject(button.dataset.project);
+    if (button) {
+      selectProject(button.dataset.project);
+      document.getElementById("chronicle-tome").focus({ preventScroll: true });
+      return;
+    }
+    const link = event.target.closest('a[href^="#"]');
+    if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    hits.hidden = true;
+    if (location.hash === link.hash) checkHashRoute();
   });
 
   function renderLicense(project, meta) {
@@ -572,9 +604,7 @@
 
     const index = projectIndex();
     document.getElementById("project-position").textContent = number(index + 1) + " / " + number(PROJECTS.length);
-    route.querySelectorAll("i").forEach((node, i) => node.classList.toggle("selected", index === i));
     document.getElementById("tome-portrait").src = cover(project);
-    document.getElementById("tome-job").textContent = copy.job;
     const icon = document.getElementById("tome-icon");
     icon.hidden = !project.icon;
     if (project.icon) icon.src = project.icon;
@@ -685,6 +715,8 @@
     next.setAttribute("aria-label", currentLang === "zh" ? "下一个项目" : "Next project");
     document.getElementById("preview-lightbox").setAttribute("aria-label", I18N[currentLang].previewSectionTitle);
     const dict = I18N[currentLang];
+    search.placeholder = dict.searchHint;
+    hits.hidden = true;
     document.documentElement.lang = currentLang === "zh" ? "zh-CN" : "en";
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");
@@ -701,9 +733,7 @@
       activePreviewIdx = 0;
     }
     activeId = id;
-    if (history.replaceState) {
-      history.replaceState(null, "", "#" + id);
-    }
+    history.replaceState(null, "", "#" + id);
     crestGridEl.querySelectorAll(".crest-item").forEach((button) => {
       const selected = button.dataset.project === activeId;
       button.setAttribute("aria-pressed", String(selected));
@@ -774,7 +804,8 @@
       setTimeout(() => {
         if (window.location.hash.toLowerCase() !== "#" + raw) return;
         const el = document.getElementById(wantPreview ? "gallery" : "chronicle-tome");
-        if (el) el.scrollIntoView({ block: "start" });
+        el.focus({ preventScroll: true });
+        el.scrollIntoView({ block: "start" });
       }, 150);
     }
   }

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 320 180">
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#443312" stroke-opacity=".14" stroke-width=".75"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><path stroke="#443312" d="M0 0V4"/></pattern></defs>
+<path fill="#ffedb0" d="M0 0H320V180H0Z"/><path fill="url(#grid)" d="M0 0H320V180H0Z"/>
+<g stroke="#443312" stroke-linejoin="round" stroke-width="1.7" fill="none">
+<circle cx="160" cy="90" r="77" fill="white" fill-opacity=".22" stroke-dasharray="2 4" stroke-width=".85"/>
+<path d="M16 20h10m-5-5v10m273 135h10m-5-5v10" stroke-width="1"/>
+<path d="M15 145h23m-23 5h12m255-120h23m-12 5h12" stroke-width="1"/>
+
+<ellipse cx="154" cy="142" rx="100" ry="13" fill="url(#hatch)" stroke="none"/>
+<path d="M38 112h30l25-23h116l40-43h34" stroke-dasharray="5 4"/>
+<circle cx="38" cy="112" r="5" fill="white"/><circle cx="283" cy="46" r="5" fill="#ffbc2b"/>
+<path d="M244 95v45m-10 0h20" stroke-width="3"/>
+<circle cx="244" cy="85" r="17" fill="white"/>
+<path d="M235 85h18m-7-7 7 7-7 7" stroke-width="2.5"/>
+<rect x="97" y="115" width="19" height="28" rx="6" fill="#443312"/>
+<rect x="171" y="115" width="19" height="28" rx="6" fill="#443312"/>
+<path d="m183 32 28 18q5 3 5 11v58l-24 13V51Z" fill="#ffbc2b"/>
+<path d="m192 49 24 14v25l-24-6Z" fill="white"/>
+<path d="m192 89 24 5v17l-24 5Z" fill="#443312"/>
+<path d="M205 57v28m0 8v20"/>
+<rect x="91" y="30" width="102" height="103" rx="11" fill="#ffbc2b"/>
+<path d="M99 49v-5q0-7 7-7h72q7 0 7 7v5Z" fill="#443312"/>
+<path d="M99 49h86v30H99Zm0 38h86v25H99Z" fill="white"/>
+<path d="M142 50v29m0 8v25m-36-42 13-13m-5 14 13-13m33 46 10-10" stroke-width="2"/>
+<path d="M90 93h-8v13h4m108-13h8v13h-4M130 122h24" stroke-width="3"/>
+<path d="M99 119h14v7H99zm72 0h14v7h-14z" fill="white"/>
+<path d="M129 39.5v7h5q3-1.5 0-3.5 3-2 0-3.5ZM129 43h5m5-3.5h6V43h-5 5v3.5h-6m10 0 3-7h1l3 7m-5-2h4" stroke="white" stroke-width="1.4"/>
+<path d="M54 57h22m-14 9h19m-41 9h28"/>
+
+</g></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 320 180">
+<defs><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#452816" stroke-opacity=".14" stroke-width=".75"/></pattern>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(33)"><path stroke="#452816" d="M0 0V4"/></pattern></defs>
+<path fill="#ffe3c5" d="M0 0H320V180H0Z"/><path fill="url(#grid)" d="M0 0H320V180H0Z"/>
+<g stroke="#452816" stroke-linejoin="round" stroke-width="1.7" fill="none">
+<circle cx="160" cy="90" r="77" fill="white" fill-opacity=".22" stroke-dasharray="2 4" stroke-width=".85"/>
+<path d="M16 20h10m-5-5v10m273 135h10m-5-5v10" stroke-width="1"/>
+<path d="M15 145h23m-23 5h12m255-120h23m-12 5h12" stroke-width="1"/>
+
+<ellipse cx="162" cy="142" rx="85" ry="13" fill="url(#hatch)" stroke="none"/>
+<path d="M39 83h14l4-11 6 24 6-36 5 23h26m125 10h22l5-12 6 23 4-11h17"/>
+<circle cx="39" cy="83" r="4" fill="white"/><circle cx="279" cy="93" r="4" fill="#ff995c"/>
+<path d="M106 109v13h29m-6-6 6 6-6 6m81-62V50h-28m6 6-6-6 6-6"/>
+<path d="M88 40h86v60h-53l-22 15v-15H88z" fill="#452816"/>
+<path d="M84 36h86v60h-53l-22 15V96H84z" fill="white"/>
+<path d="m110 82 14-34h6l14 34h-7l-3-8h-14l-3 8Zm12-14h10l-5-13Z" fill="#452816" stroke="none" fill-rule="evenodd"/>
+<path d="M153 76h86v59h-11v14l-22-14h-53Z" fill="#452816"/>
+<path d="M149 72h86v59h-11v14l-22-14h-53Z" fill="#ff995c"/>
+<path d="M191 83l3 6m-23 3h42m-33 0q2 19 31 29m-8-29q-2 19-30 29" stroke-width="4.2"/>
+<path d="m252 34 3 9 9 3-9 3-3 9-3-9-9-3 9-3Z" fill="#452816"/>
+
+</g></svg>
